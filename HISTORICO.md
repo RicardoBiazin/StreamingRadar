@@ -1,5 +1,11 @@
 # Histórico
 
+## 0.6.1 — 29/11/2026
+
+- Contagem anônima de visitas com o **Cloudflare Web Analytics** (sem cookies), no site `streamingradar.biazin.com.br`. O beacon sai em todas as páginas HTML (Padrão e temas), por `src/layout.mjs`, e a CSP do `netlify.toml` libera só `static.cloudflareinsights.com` (script) e `cloudflareinsights.com` (conexão), sem `unsafe-*`.
+- `testar` exige o beacon uma vez, com o token certo, em toda página HTML de `public/`, e confere a CSP.
+- A 0.6.0 (catálogo em cada tema; pôster nos detalhes do Apple) não tem entrada neste histórico; ver o log do git.
+
 ## 0.5.0 — 26/11/2026
 
 - Temas do site: o menu superior ganhou **Tema: Padrão · Instagram · Lens**. O Padrão (raiz) continua como era; Instagram (`/instagram/`) e Lens (`/lens/`) mostram a mesma página da semana, com os dados reais, em outro visual, uma página para cada uma das 28 semanas (`/instagram/semana/AAAA-wNN.html`), com anterior/próxima e "todas as semanas" dentro do tema. O seletor aparece também no Catálogo e nos temas, e troca para a mesma semana.

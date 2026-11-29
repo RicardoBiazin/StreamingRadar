@@ -51,6 +51,21 @@ const paginas = existsSync(pub + '/semana') ? readdirSync(pub + '/semana').filte
 ok(paginas.length >= 8, `poucas páginas de semana (${paginas.length})`);
 
 const todas = [['index.html', index], ...paginas.map((f) => [`semana/${f}`, lerPag(`semana/${f}`)])];
+
+// Contagem de visitas: todas as páginas HTML (Padrão e temas) levam o beacon do Cloudflare, uma vez, e a CSP libera só ele.
+const TOKEN_CF = 'b55396fc825b4e9c816414ffa9b472c4';
+const BEACON = `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${TOKEN_CF}"}'></script>`;
+const htmls = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? htmls(`${dir}/${e.name}`) : e.name.endsWith('.html') ? [`${dir}/${e.name}`] : []));
+const todosHtml = existsSync(pub) ? htmls(pub) : [];
+ok(todosHtml.length >= 8, `poucas páginas HTML em public (${todosHtml.length})`);
+for (const arq of todosHtml) {
+  const h = readFileSync(arq, 'utf8');
+  const n = h.split('beacon.min.js').length - 1;
+  ok(n === 1 && h.includes(BEACON), `${arq.slice(pub.length + 1)}: beacon do Cloudflare ausente, repetido ou com token errado (${n})`);
+}
+const toml = readFileSync(caminho('netlify.toml'), 'utf8');
+ok(/script-src 'self' https:\/\/static\.cloudflareinsights\.com;/.test(toml) && /connect-src 'self' https:\/\/cloudflareinsights\.com;/.test(toml), 'netlify.toml: CSP sem os domínios do beacon');
+ok(!/unsafe-inline|unsafe-eval/.test(toml), 'netlify.toml: CSP com unsafe-*');
 const sitemap = lerPag('sitemap.xml') || '';
 ok(sitemap.includes('<urlset'), 'sitemap.xml ausente');
 

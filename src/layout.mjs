@@ -5,6 +5,11 @@ import { REDES } from './redes.mjs';
 import { sitePlataforma } from './plataformas.mjs';
 import { seletorTemas } from './temas.mjs';
 
+// Contagem anônima de visitas (Cloudflare Web Analytics, sem cookies). Token público do site
+// streamingradar.biazin.com.br; a CSP do netlify.toml libera só esses dois domínios.
+export const CLOUDFLARE_TOKEN = 'b55396fc825b4e9c816414ffa9b472c4';
+export const BEACON = `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${CLOUDFLARE_TOKEN}"}'></script>`;
+
 // Plataformas citadas no rodapé (o link vem de plataformas.mjs).
 const PLATAFORMAS_RODAPE = ['Netflix', 'Amazon Prime Video', 'Disney Plus', 'HBO Max', 'Apple TV', 'Globoplay', 'Paramount Plus', 'Telecine', 'Mercado Play', 'Crunchyroll', 'Claro video', 'Pluto TV']
   .map((n) => [n === 'Disney Plus' ? 'Disney+' : n === 'Paramount Plus' ? 'Paramount+' : n, sitePlataforma(n)]).filter(([, h]) => h);
@@ -85,6 +90,7 @@ ${corpo}
 <script src="/assets/app.js?v=${VERSAO}" defer></script>
 <script src="/assets/detalhe.js?v=${VERSAO}" defer></script>
 ${scripts.map((s) => `<script src="${s}?v=${VERSAO}" defer></script>`).join('\n')}
+${BEACON}
 </body>
 </html>
 `, caminho);

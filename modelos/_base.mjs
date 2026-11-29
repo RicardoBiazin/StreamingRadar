@@ -2,6 +2,7 @@
 // para cada modelo desenhar a página do seu jeito. Os modelos NÃO alteram public/.
 
 import { lerJSON, esc, slug, cortar, hojeBR, segunda, somarDias, slugSemana, faixa, diaLongo, diaMini, VERSAO, SITE } from '../scripts/util.mjs';
+import { BEACON } from '../src/layout.mjs';
 import { REDES, linkRede } from '../src/redes.mjs';
 import { sitePlataforma } from '../src/plataformas.mjs';
 import { seletorTemas, urlTema, urlCatalogo } from '../src/temas.mjs';
@@ -157,7 +158,8 @@ export function head(id, d, { titulo = 'Streaming Radar', extra = '' } = {}) {
 <title>${esc(titulo)}</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1f1c'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%234fd1bd' stroke-width='4'/%3E%3Cpath d='M32 32 L48 20' stroke='%234fd1bd' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%234fd1bd'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="/${id}/estilo.css?v=${d.versao}">
-${extra}</head>`;
+${extra}${BEACON}
+</head>`;
 }
 
 /** Rodapé de créditos padrão (cada modelo pode estilizar a classe .creditos). */
