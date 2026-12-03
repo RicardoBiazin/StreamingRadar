@@ -42,6 +42,10 @@ Regras: cinema = estreia teatral (tipos 2 e 3 do TMDB) no Brasil; filme no strea
 
 O menu superior tem **Tema: Padrão · Instagram · Lens · Apple**. O Padrão é o site da raiz; Instagram (`/instagram/`), Lens (`/lens/`) e Apple (`/apple/`) mostram a mesma página da semana, com os mesmos dados, em outro visual. A escolha fica salva no navegador (`sr-tema`) e a página da semana do Padrão leva ao tema salvo; o Catálogo também sai em cada tema (`/<tema>/catalogo/`), com o skin `modelos/<tema>/catalogo.css` sobre a página do Padrão. Os temas saem de `modelos/<tema>/` (o `gerar` renderiza cada semana em cada tema; o seletor está em `src/temas.mjs`). Os temas ficam com `noindex` e fora do sitemap. Outros modelos de layout (Google, LinkedIn, WhatsApp, TikTok): `npm run modelos`, ver `modelos/CONTRATO.md`.
 
+## Compartilhamento e site principal
+
+A imagem de prévia (`src/og.png`, 1200x630) sai em `/og.png` e alimenta `og:image` e `twitter:image` (cartão grande). O rodapé liga ao site principal, [biazin.com.br](https://biazin.com.br/). Versão atual: 0.6.2.
+
 ## Estatísticas de acesso
 
 O site usa o Cloudflare Web Analytics, que conta visitas sem cookies e sem identificar a pessoa. O beacon (`src/layout.mjs`) é a única requisição a outro domínio além do TMDB (pôsteres) e a CSP do `netlify.toml` libera só os dois domínios dele. O painel fica em Cloudflare → Observability → Análise → Web Analytics.

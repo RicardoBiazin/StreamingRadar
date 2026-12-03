@@ -114,6 +114,30 @@ for (const [nome, html] of todas) {
   ok(!/\bundefined\b|\bNaN\b|\[object Object\]/.test(html), `${nome}: texto quebrado (undefined/NaN/[object Object])`);
 }
 
+// ---------- compartilhamento e site principal (páginas indexáveis = Padrão) ----------
+{
+  const png = pub + '/og.png';
+  ok(existsSync(png), 'public/og.png não existe');
+  if (existsSync(png)) {
+    const b = readFileSync(png);
+    ok(b.subarray(1, 4).toString() === 'PNG', 'og.png não é PNG');
+    ok(b.readUInt32BE(16) === 1200 && b.readUInt32BE(20) === 630, `og.png deveria ter 1200x630 (tem ${b.readUInt32BE(16)}x${b.readUInt32BE(20)})`);
+    ok(b.length < 300 * 1024, `og.png com ${Math.round(b.length / 1024)} KB (limite 300 KB)`);
+  }
+  let indexaveis = 0;
+  for (const arq of todosHtml) {
+    const nome = arq.slice(pub.length + 1);
+    const h = readFileSync(arq, 'utf8');
+    if (/<meta name="robots" content="noindex/.test(h) || nome === '404.html') continue; // temas e 404 não são indexáveis
+    indexaveis++;
+    ok(h.includes('<meta property="og:image" content="https://streamingradar.biazin.com.br/og.png">'), `${nome}: sem og:image absoluta`);
+    ok(/og:image:width" content="1200"/.test(h) && /og:image:height" content="630"/.test(h) && /og:image:alt" content="[^"]+"/.test(h), `${nome}: faltam og:image:width/height/alt`);
+    ok(h.includes('<meta name="twitter:card" content="summary_large_image">') && h.includes('<meta name="twitter:image" content="https://streamingradar.biazin.com.br/og.png">'), `${nome}: twitter:card/image ausentes`);
+    ok(h.includes('href="https://biazin.com.br/"') && h.includes('href="https://biazin.com.br/ferramentas/streamingradar/"'), `${nome}: faltam os links para biazin.com.br no rodapé`);
+  }
+  ok(indexaveis >= 8, `poucas páginas indexáveis conferidas (${indexaveis})`);
+}
+
 // ---------- detalhe (modal) ----------
 {
   const amostraTv = montarDetalhe('tv', { id: 1, name: 'S', original_name: 'S', overview: 'x', first_air_date: '2026-01-02', created_by: [{ name: 'Criador' }], genres: [{ name: 'Drama' }], vote_average: 7.46, vote_count: 10, number_of_seasons: 2, number_of_episodes: 16, credits: { cast: [{ name: 'A', character: 'B', profile_path: '/a.jpg' }] }, 'watch/providers': { results: { BR: { link: 'https://x', flatrate: [{ provider_name: 'Netflix', logo_path: '/n.jpg' }, { provider_name: 'Netflix Standard with Ads', logo_path: '/n2.jpg' }] } } }, external_ids: { imdb_id: 'tt1' } });

@@ -10,6 +10,12 @@ import { seletorTemas } from './temas.mjs';
 export const CLOUDFLARE_TOKEN = 'b55396fc825b4e9c816414ffa9b472c4';
 export const BEACON = `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${CLOUDFLARE_TOKEN}"}'></script>`;
 
+// Imagem de compartilhamento (src/og.png, copiada para /og.png pelo gerar). URL absoluta: as redes não resolvem caminho relativo.
+export const OG_IMAGEM = `${SITE}/og.png`;
+export const OG_ALT = 'Streaming Radar: lançamentos da semana no cinema e no streaming, grátis';
+export const SITE_PRINCIPAL = 'https://biazin.com.br/';
+export const SITE_FERRAMENTA = 'https://biazin.com.br/ferramentas/streamingradar/';
+
 // Plataformas citadas no rodapé (o link vem de plataformas.mjs).
 const PLATAFORMAS_RODAPE = ['Netflix', 'Amazon Prime Video', 'Disney Plus', 'HBO Max', 'Apple TV', 'Globoplay', 'Paramount Plus', 'Telecine', 'Mercado Play', 'Crunchyroll', 'Claro video', 'Pluto TV']
   .map((n) => [n === 'Disney Plus' ? 'Disney+' : n === 'Paramount Plus' ? 'Paramount+' : n, sitePlataforma(n)]).filter(([, h]) => h);
@@ -48,7 +54,12 @@ export function pagina({ titulo, descricao, caminho, corpo, json = null, scripts
 <meta property="og:title" content="${esc(titulo)}">
 <meta property="og:description" content="${esc(descricao)}">
 <meta property="og:url" content="${esc(url)}">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="${OG_IMAGEM}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${OG_ALT}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="${OG_IMAGEM}">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/estilo.css?v=${VERSAO}">
@@ -81,6 +92,7 @@ ${corpo}
       <ul class="rodape-links">${PLATAFORMAS_RODAPE.map(([n, href]) => `<li><a href="${href}" rel="noopener">${n}</a></li>`).join('')}</ul>
     </section>
   </div>
+  <p class="rodape-biazin"><a href="${SITE_PRINCIPAL}" rel="noopener">Mais ferramentas gratuitas</a> · <a href="${SITE_FERRAMENTA}" rel="noopener">Sobre o Streaming Radar</a></p>
   <p>Este produto usa a API do TMDB, mas não é endossado nem certificado pelo TMDB. Marcas e logotipos pertencem aos seus donos.</p>
   <p>Datas e catálogos mudam sem aviso: confira no link da plataforma ou da rede antes de sair de casa. Site gerado de forma autônoma todo dia.
   Código aberto sob a <a href="https://github.com/RicardoBiazin/StreamingRadar/blob/main/LICENSE" rel="noopener">licença MIT</a>:

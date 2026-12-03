@@ -2,7 +2,7 @@
 // para cada modelo desenhar a página do seu jeito. Os modelos NÃO alteram public/.
 
 import { lerJSON, esc, slug, cortar, hojeBR, segunda, somarDias, slugSemana, faixa, diaLongo, diaMini, VERSAO, SITE } from '../scripts/util.mjs';
-import { BEACON } from '../src/layout.mjs';
+import { BEACON, SITE_PRINCIPAL } from '../src/layout.mjs';
 import { REDES, linkRede } from '../src/redes.mjs';
 import { sitePlataforma } from '../src/plataformas.mjs';
 import { seletorTemas, urlTema, urlCatalogo } from '../src/temas.mjs';
@@ -145,6 +145,7 @@ export function carregar({ slug: pedido = null, tema = null } = {}) {
       omdb: 'Notas do IMDb, Rotten Tomatoes e Metacritic via OMDb API, quando disponíveis.',
       licenca: { txt: 'licença MIT', href: 'https://github.com/RicardoBiazin/StreamingRadar/blob/main/LICENSE' },
       github: 'https://github.com/RicardoBiazin/StreamingRadar',
+      principal: SITE_PRINCIPAL,
     },
   };
 }
@@ -166,5 +167,5 @@ ${extra}${BEACON}
 export function creditos(d) {
   const c = d.creditos;
   return `<div class="creditos"><p>Dados do <a href="https://www.themoviedb.org/" rel="noopener">TMDB</a> e do <a href="https://www.justwatch.com/br" rel="noopener">JustWatch</a>. ${esc(c.tmdb)} ${esc(c.omdb)}</p>
-<p>Código aberto sob a <a href="${c.licenca.href}" rel="noopener">${c.licenca.txt}</a>: <a href="${c.github}" rel="noopener">GitHub</a>. v${d.versao}. ${d.tema ? 'Tema do Streaming Radar: mesmos dados do tema Padrão.' : 'Modelo de layout: não é o site oficial.'}</p></div>`;
+<p>Código aberto sob a <a href="${c.licenca.href}" rel="noopener">${c.licenca.txt}</a>: <a href="${c.github}" rel="noopener">GitHub</a>. v${d.versao}. <a href="${c.principal}" rel="noopener">Mais ferramentas gratuitas</a>. ${d.tema ? 'Tema do Streaming Radar: mesmos dados do tema Padrão.' : 'Modelo de layout: não é o site oficial.'}</p></div>`;
 }

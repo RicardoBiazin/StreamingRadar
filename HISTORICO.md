@@ -1,5 +1,11 @@
 # Histórico
 
+## 0.6.2 — 03/12/2026
+
+- Imagem de compartilhamento (`og.png`, 1200x630, ~250 KB, em `src/og.png`, copiada para `/og.png` pelo `gerar`): `og:image` (URL absoluta) com largura, altura e texto alternativo; `twitter:card` passou de `summary` para `summary_large_image`, com `twitter:image`, em `src/layout.mjs`. Os temas continuam `noindex`.
+- Rodapé com links para o site principal (`https://biazin.com.br/`, "Mais ferramentas gratuitas") e para a página do Streaming Radar nele (`/ferramentas/streamingradar/`); os modelos (`modelos/_base.mjs`) citam o site principal nos créditos.
+- `testar` exige, em toda página indexável, `og:image` com PNG 1200x630 existente em `public/`, `twitter:card` grande e os dois links para `biazin.com.br`.
+
 ## 0.6.1 — 29/11/2026
 
 - Contagem anônima de visitas com o **Cloudflare Web Analytics** (sem cookies), no site `streamingradar.biazin.com.br`. O beacon sai em todas as páginas HTML (Padrão e temas), por `src/layout.mjs`, e a CSP do `netlify.toml` libera só `static.cloudflareinsights.com` (script) e `cloudflareinsights.com` (conexão), sem `unsafe-*`.

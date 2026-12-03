@@ -158,6 +158,7 @@ rmSync(caminho('public'), { recursive: true, force: true });
 mkdirSync(caminho('public'), { recursive: true });
 cpSync(caminho('src/assets'), caminho('public/assets'), { recursive: true });
 cpSync(caminho('src/favicon.svg'), caminho('public/favicon.svg'));
+cpSync(caminho('src/og.png'), caminho('public/og.png')); // imagem de compartilhamento (1200x630)
 
 semanas.forEach((w, k) => gravarTexto(`public${url(w)}`, paginaSemana(w, k, url(w))));
 gravarTexto('public/index.html', paginaSemana(atual, semanas.indexOf(atual), '/'));
