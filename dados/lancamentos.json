@@ -1,6 +1,6 @@
 {
  "fonte": "tmdb",
- "coletadoEm": "2026-12-15T04:15:09.145Z",
+ "coletadoEm": "2026-12-16T03:19:56.620Z",
  "de": "2026-12-07",
  "ate": "2027-06-20",
  "itens": [
@@ -21,11 +21,11 @@
     "Drama"
    ],
    "nota": 8.1,
-   "votos": 218,
+   "votos": 219,
    "sinopse": "Detetives do presente e um detetive do passado se comunicam através de walkie-talkie para resolver um caso não solucionado há muito tempo.",
    "poster": "/xURGDl0GdHVdoKbxwh3HmZKPilR.jpg",
    "trailer": "JnX9ctyNrAI",
-   "popularidade": 47.7795,
+   "popularidade": 46.9858,
    "plataformas": [
     {
      "id": 8,
@@ -70,7 +70,7 @@
    "sinopse": "Um debate cultural que aborda principalmente o cinema, mas não se furta de debruçar seu olhar em outros aspectos da cultura pop. A atração é composta pelos maiores nomes do transporte alternativo brasileiro: apresentado por Rogerinho do Ingá (depois de ser revelado aos olhos do público graças às suas intervenções n'O Último Programa do Mundo) e com comentários de Maurílio dos Anjos, Julinho da Van e Renan.",
    "poster": "/gBzm8P5VUmgdUmehxuAWnBIZwvp.jpg",
    "trailer": null,
-   "popularidade": 6.0006,
+   "popularidade": 6.2556,
    "plataformas": [
     {
      "id": 307,
@@ -124,6 +124,30 @@
    ]
   },
   {
+   "id": "filme-1873133",
+   "tmdb": 1873133,
+   "imdb": "tt53111975",
+   "tipo": "filme",
+   "titulo": "A Divina Comédia: Inferno",
+   "original": null,
+   "data": "2026-12-07",
+   "semana": "2026-w50",
+   "segunda": "2026-12-07",
+   "generos": [
+    "Animação"
+   ],
+   "nota": 7.3,
+   "votos": 3,
+   "sinopse": "Inspirada na obra de Dante Alighieri, a história acompanha Dante perdido em uma floresta escura até encontrar o poeta romano Virgílio, que vira seu guia. Juntos, eles percorrem os círculos do Inferno—com esta primeira parte indo do início da jornada até o sétimo círculo—em meio a figuras históricas, criaturas mitológicas e castigos ligados às escolhas feitas em vida.",
+   "poster": "/f8RoxARtZqIDFHKFsFKLZ9vvcU0.jpg",
+   "trailer": null,
+   "popularidade": 1.4933,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 54,
+   "classificacao": null
+  },
+  {
    "id": "serie-308530",
    "tmdb": 308530,
    "imdb": "tt38840344",
@@ -141,7 +165,7 @@
    "sinopse": "",
    "poster": "/2Qs62U0zCdE5bJ2wfdb0vrp7ys1.jpg",
    "trailer": null,
-   "popularidade": 1.5823,
+   "popularidade": 1.3791,
    "plataformas": [
     {
      "id": null,
@@ -164,64 +188,6 @@
     "Citytv",
     "Prime Video",
     "Apple TV"
-   ]
-  },
-  {
-   "id": "filme-1873133",
-   "tmdb": 1873133,
-   "imdb": "tt53111975",
-   "tipo": "filme",
-   "titulo": "A Divina Comédia: Inferno",
-   "original": null,
-   "data": "2026-12-07",
-   "semana": "2026-w50",
-   "segunda": "2026-12-07",
-   "generos": [
-    "Animação"
-   ],
-   "nota": 7.3,
-   "votos": 3,
-   "sinopse": "Inspirada na obra de Dante Alighieri, a história acompanha Dante perdido em uma floresta escura até encontrar o poeta romano Virgílio, que vira seu guia. Juntos, eles percorrem os círculos do Inferno—com esta primeira parte indo do início da jornada até o sétimo círculo—em meio a figuras históricas, criaturas mitológicas e castigos ligados às escolhas feitas em vida.",
-   "poster": "/f8RoxARtZqIDFHKFsFKLZ9vvcU0.jpg",
-   "trailer": null,
-   "popularidade": 1.446,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 54,
-   "classificacao": null
-  },
-  {
-   "id": "serie-340420",
-   "tmdb": 340420,
-   "imdb": null,
-   "tipo": "serie",
-   "titulo": "Niels & Martijn Leren Vrouwen Begrijpen",
-   "original": null,
-   "data": "2026-12-07",
-   "semana": "2026-w50",
-   "segunda": "2026-12-07",
-   "generos": [
-    "Reality"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "",
-   "poster": null,
-   "trailer": null,
-   "popularidade": 0.4934,
-   "plataformas": [
-    {
-     "id": null,
-     "nome": "Amazon Prime Video",
-     "logo": null,
-     "tipo": "assinatura",
-     "inferido": true
-    }
-   ],
-   "justwatch": null,
-   "temporada": 1,
-   "canais": [
-    "Prime Video"
    ]
   },
   {
@@ -248,6 +214,65 @@
    "justwatch": null,
    "duracao": 9,
    "classificacao": "10"
+  },
+  {
+   "id": "serie-340420",
+   "tmdb": 340420,
+   "imdb": null,
+   "tipo": "serie",
+   "titulo": "Niels & Martijn Leren Vrouwen Begrijpen",
+   "original": null,
+   "data": "2026-12-07",
+   "semana": "2026-w50",
+   "segunda": "2026-12-07",
+   "generos": [
+    "Reality"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "",
+   "poster": null,
+   "trailer": null,
+   "popularidade": 0.3701,
+   "plataformas": [
+    {
+     "id": null,
+     "nome": "Amazon Prime Video",
+     "logo": null,
+     "tipo": "assinatura",
+     "inferido": true
+    }
+   ],
+   "justwatch": null,
+   "temporada": 1,
+   "canais": [
+    "Prime Video"
+   ]
+  },
+  {
+   "id": "filme-1866895",
+   "tmdb": 1866895,
+   "imdb": null,
+   "tipo": "filme",
+   "titulo": "Varginha: A cidade que virou manchete",
+   "original": null,
+   "data": "2026-12-07",
+   "semana": "2026-w50",
+   "segunda": "2026-12-07",
+   "generos": [
+    "Documentário",
+    "História"
+   ],
+   "nota": 10,
+   "votos": 1,
+   "sinopse": "Em janeiro de 1996, relatos sobre uma suposta criatura extraterrestre colocaram Varginha no centro das atenções do país. O que começou como uma história local atravessou redações, ganhou espaço na imprensa nacional e se transformou para sempre a imagem da cidade. Trinta anos depois, o documentário revisita o caso pelo olhar dos jornalistas que participaram de sua cobertura. Entre lembranças, contradições e bastidores, investiga como a imprensa ajudou a construir um dos maiores especificados do imaginário popular brasileiro e como uma notícia se tornou parte da identidade de uma cidade.",
+   "poster": "/tyttaUxkfDxtJ7LKycdAjitnCz6.jpg",
+   "trailer": null,
+   "popularidade": 0.3678,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 33,
+   "classificacao": "L"
   },
   {
    "id": "cinema-1870053",
@@ -313,11 +338,11 @@
     "Ficção científica"
    ],
    "nota": 7.7,
-   "votos": 1049,
+   "votos": 1075,
    "sinopse": "A queda de uma estrela de Hollywood em ascensão que se torna um homem monstruoso movido pela vingança, explorando a perda da identidade e da humanidade, o amor corrosivo e o lado sombrio da ambição científica.",
    "poster": "/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
    "trailer": "f7jlCqdtwdM",
-   "popularidade": 224.6656,
+   "popularidade": 209.6415,
    "plataformas": [
     {
      "id": 484,
@@ -358,7 +383,7 @@
     "Crime"
    ],
    "nota": 8.4,
-   "votos": 2384,
+   "votos": 2385,
    "sinopse": "Três desconhecidos que compartilham uma obsessão por crimes e de repente, se veem envolvidos em um quando investigam a misteriosa morte de um vizinho no prédio em que moram em Nova York.",
    "poster": "/cpwpCgSadr6BFSyY7PGs74PbiV9.jpg",
    "trailer": null,
@@ -392,8 +417,8 @@
     "Crime",
     "Thriller"
    ],
-   "nota": 6.6,
-   "votos": 224,
+   "nota": 6.7,
+   "votos": 234,
    "sinopse": "Um grupo de assaltantes de banco habilidosos transmite seus ousados roubos ao vivo, sem perceber que sua crescente fama viral os colocou na mira de um veterano agente do FBI e de uma brilhante engenheira de software. Mesmo com a dupla se aproximando cada vez mais, a quadrilha ultrapassa todos os limites, arriscando tudo por aquilo em que acredita — e por seu assalto mais ambicioso até então.",
    "poster": "/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
    "trailer": "MVvWKh336m4",
@@ -426,11 +451,11 @@
     "Thriller"
    ],
    "nota": 6.7,
-   "votos": 301,
+   "votos": 304,
    "sinopse": "Frances Haugen, uma jovem engenheira do Facebook, conta com a ajuda de Jeff Horwitz, repórter do The Wall Street Journal, para embarcar em uma jornada arriscada que acaba revelando alguns dos segredos mais bem guardados da rede social.",
    "poster": "/51AEphEZ5JXaV0FL5PGITjLQE0m.jpg",
    "trailer": "R8ANzYpaZaY",
-   "popularidade": 20.6103,
+   "popularidade": 18.6893,
    "plataformas": [
     {
      "id": 484,
@@ -473,7 +498,7 @@
    "sinopse": "Após uma série de infortúnios, Fleur decide pegar a filha e voltar para a cidade onde nasceu em busca de um novo propósito na vida.",
    "poster": "/7wQJtLkG1T208bH0zUAKwrzs3LS.jpg",
    "trailer": "c0YyNLCxGWw",
-   "popularidade": 12.5622,
+   "popularidade": 13.2764,
    "plataformas": [
     {
      "id": 8,
@@ -506,7 +531,7 @@
    "sinopse": "A Elite acompanha soldados na Escola Ranger do Exército Americano, onde testes físicos e mentais severos levam ao limite a resiliência, o trabalho em equipe e a liderança rumo à cobiçada Insígnia Ranger.",
    "poster": "/gDvoChBWfrJd6pf5aK2YrZAvFOT.jpg",
    "trailer": "xP9SWwZRiu0",
-   "popularidade": 6.1086,
+   "popularidade": 4.751,
    "plataformas": [
     {
      "id": 531,
@@ -539,7 +564,7 @@
    "sinopse": "",
    "poster": "/6FUCSYJwvXAdFVh4kN5poChdCpv.jpg",
    "trailer": null,
-   "popularidade": 3.8378,
+   "popularidade": 3.442,
    "plataformas": [
     {
      "id": 337,
@@ -573,7 +598,7 @@
    "sinopse": "",
    "poster": "/8EZ7I6RFVhEgJGKv2dL03Omn5Zk.jpg",
    "trailer": null,
-   "popularidade": 0.8438,
+   "popularidade": 0.9259,
    "plataformas": [
     {
      "id": 531,
@@ -605,11 +630,36 @@
    "sinopse": "Thomas e Camargo comandam um laboratório nada convencional: suas fórmulas prometem ajustar corpos e talentos de quem tiver coragem de beber. O problema é que seus experimentos nem sempre saem como planejado, especialmente quando Lucinda aparece em busca da poção perfeita para se tornar uma estrela.",
    "poster": "/8KDnFGEVzrKpgoXNDImCkdHr1Sx.jpg",
    "trailer": null,
-   "popularidade": 0.293,
+   "popularidade": 0.3319,
    "plataformas": [],
    "justwatch": null,
    "duracao": 9,
    "classificacao": null
+  },
+  {
+   "id": "filme-1870304",
+   "tmdb": 1870304,
+   "imdb": null,
+   "tipo": "filme",
+   "titulo": "Ao Master! Com Carinho...",
+   "original": null,
+   "data": "2026-12-08",
+   "semana": "2026-w50",
+   "segunda": "2026-12-07",
+   "generos": [
+    "Comédia",
+    "Documentário"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "",
+   "poster": "/sxPCIjWY70g36XTa6W5MeelYt3L.jpg",
+   "trailer": null,
+   "popularidade": 0.2633,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 6,
+   "classificacao": "L"
   },
   {
    "id": "cinema-1739622",
@@ -630,7 +680,7 @@
    "sinopse": "No silêncio do seu quarto e de seus pensamentos, uma garota tenta lidar com a solidão e o fim da adolescência enquanto observa com outros olhos o mundo real e virtual.",
    "poster": "/c9G1UmV4xgJoffHe27hwb1eSP1B.jpg",
    "trailer": null,
-   "popularidade": 0.2354,
+   "popularidade": 0.1809,
    "plataformas": [],
    "justwatch": null,
    "duracao": 6,
@@ -650,8 +700,8 @@
     "Drama",
     "Crime"
    ],
-   "nota": 5.4,
-   "votos": 9,
+   "nota": 5.7,
+   "votos": 10,
    "sinopse": "Cansado do perrengue e afundado em dívidas familiares, Gabriel é tentado pelo estilo de vida dos Rauls, uma galera jovem que comete crimes digitais.",
    "poster": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
    "trailer": null,
@@ -684,11 +734,11 @@
     "Drama"
    ],
    "nota": 8.3,
-   "votos": 701,
+   "votos": 702,
    "sinopse": "Quando Ruby testemunha, sem querer, um segredo explosivo na escola particular de Maxton Hall, o arrogante e milionário herdeiro James Beaufort tem que lidar, para seu desgosto, com a perspicaz estudante bolsista, e está determinado a silenciar Ruby. A apaixonada troca de insultos entre eles surpreendentemente acende uma faísca...",
    "poster": "/vTZ7BZfySG7yL05q6mLKnrkz0YM.jpg",
    "trailer": null,
-   "popularidade": 46.3868,
+   "popularidade": 42.3638,
    "plataformas": [
     {
      "id": 119,
@@ -716,12 +766,12 @@
    "generos": [
     "Drama"
    ],
-   "nota": 7.4,
-   "votos": 14,
+   "nota": 7.5,
+   "votos": 17,
    "sinopse": "Na Polônia recém-democrática de 1989, um presidiário e um político em ascensão precisam evitar um banho de sangue em uma prisão de Mroki, onde velhos hábitos se recusam a morrer.",
    "poster": "/9QbOaqffaOBJ56oa3oBaVQPQbU3.jpg",
    "trailer": null,
-   "popularidade": 22.8594,
+   "popularidade": 22.0063,
    "plataformas": [
     {
      "id": 8,
@@ -751,12 +801,12 @@
     "Thriller",
     "Mistério"
    ],
-   "nota": 5.9,
-   "votos": 157,
+   "nota": 5.8,
+   "votos": 162,
    "sinopse": "Elliot, um jovem novato, consegue um emprego para a renomada artista, ícone e provocadora Erika Tracy. Suas fantasias se tornam realidade quando Erika o convoca para se tornar sua musa sexual. No entanto, Elliot logo se vê fora de seu alcance quando a artista o leva em uma jornada mais profunda do que ele jamais havia imaginado, em um mundo de sexo, obsessão, poder, traição e assassinato.",
    "poster": "/jeBeg5Xvt0fAfTrE1KNgaEdgJWD.jpg",
    "trailer": "hLodJYxS50E",
-   "popularidade": 13.4258,
+   "popularidade": 13.9919,
    "plataformas": [
     {
      "id": 2,
@@ -794,7 +844,7 @@
    "sinopse": "Inspirada na infância de Kevin Hart, Pequeno Kev é uma comédia animada que retrata, com humor e sátira, o cotidiano da comunidade negra. Uma mistura de \"Os Simpsons\" com \"The Wire\".",
    "poster": "/rnWr6Xr72Lsqf2JH52BdticR3Dc.jpg",
    "trailer": "XjK8gozeTbg",
-   "popularidade": 5.9977,
+   "popularidade": 5.0947,
    "plataformas": [
     {
      "id": 531,
@@ -858,12 +908,12 @@
     "Reality",
     "Kids"
    ],
-   "nota": null,
-   "votos": 0,
+   "nota": 0.5,
+   "votos": 1,
    "sinopse": "Segue jovens duplas de padeiros e fabricantes enquanto competem em desafios de panificação e artesanato que dão vida à Dollhouse.",
    "poster": "/ereBYNlP2ZtxYmfU564ZKcEG14C.jpg",
    "trailer": "FMZmwkRp2wM",
-   "popularidade": 3.3481,
+   "popularidade": 3.1415,
    "plataformas": [
     {
      "id": 8,
@@ -896,7 +946,7 @@
    "sinopse": "",
    "poster": "/2VX67iqaKFrlTz2Z51wqxaplCBL.jpg",
    "trailer": null,
-   "popularidade": 0.1547,
+   "popularidade": 0.1417,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -916,12 +966,12 @@
     "Ação",
     "Comédia"
    ],
-   "nota": 6.6,
-   "votos": 33,
+   "nota": 6.7,
+   "votos": 38,
    "sinopse": "Um vírus mortal cai em mãos erradas, levando uma dupla de policiais que não combinam em nada a se unir para impedir um ataque durante a cerimônia do Prêmio Nobel em Estocolmo.",
-   "poster": "/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+   "poster": "/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
    "trailer": "G18Dztgn81c",
-   "popularidade": 53.1647,
+   "popularidade": 49.0213,
    "plataformas": [
     {
      "id": 8,
@@ -948,12 +998,12 @@
     "Drama",
     "Crime"
    ],
-   "nota": 7.4,
-   "votos": 16,
+   "nota": 7.2,
+   "votos": 19,
    "sinopse": "Patsy e John Ramsey enfrentam o luto e a exposição após o assassinato da filha, em meio a uma investigação cheia de falhas que gera conflitos e deixa a mídia em frenesi.",
    "poster": "/rFcjOMqDKumxow33dXVsV79wQVf.jpg",
    "trailer": "3cSNBmJxHhg",
-   "popularidade": 40.2323,
+   "popularidade": 38.2796,
    "plataformas": [
     {
      "id": 8,
@@ -983,7 +1033,7 @@
     "Romance"
    ],
    "nota": 7.1,
-   "votos": 5935,
+   "votos": 5937,
    "sinopse": "Amanda Woods e Iris Simpkins estão desesperadas por mudanças de ares depois de uma série de problemas com os homens. Numa troca de residências temporária, Amanda viaja para Londres, enquanto Iris parte para Los Angeles, cidades que não conhecem, mas onde rapidamente se integram.",
    "poster": "/4TvrnjDdIACRp9Jy4KWO3VxrUrg.jpg",
    "trailer": "NLVLsyE4uUA",
@@ -1011,11 +1061,11 @@
     "Família"
    ],
    "nota": 7.8,
-   "votos": 19757,
+   "votos": 19758,
    "sinopse": "Em um pântano distante vive Shrek, um ogro solitário que vê, sem mais nem menos, sua vida ser invadida por uma série de personagens de contos de fada. Todos eles foram expulsos de suas casas pelo maligno Lorde Farquaad. Determinado a recuperar a tranquilidade, Shrek faz um acordo com Farquaad: todos os personagens poderão retornar aos seus lares se ele e seu amigo Burro resgatarem uma princesa que foi aprisionada por um dragão.",
    "poster": "/wxeqfC221YMptRRdzxlijAh7q8l.jpg",
    "trailer": "ppDwfm6e498",
-   "popularidade": 29.8769,
+   "popularidade": 27.8696,
    "plataformas": [],
    "justwatch": null,
    "duracao": 90,
@@ -1036,7 +1086,7 @@
     "Drama"
    ],
    "nota": 7.9,
-   "votos": 13156,
+   "votos": 13158,
    "sinopse": "Na década de 40, o operário Noah Calhoun e a rica Allie estão desesperadamente apaixonados, mas os pais da jovem não aprovam o namoro. Quando Noah vai para a Segunda Guerra Mundial, parece ser o fim do romance. Enquanto isso, Allie se envolve com outro homem. Mas quando Noah retorna para a pequena cidade anos mais tarde, próximo ao casamento de Allie, logo se torna claro que a paixão ainda não acabou.",
    "poster": "/hO6k34ZNDwWzgcnzFbqYf2Rjg5W.jpg",
    "trailer": "FC6biTjEyZw",
@@ -1064,7 +1114,7 @@
    "sinopse": "Após 30 anos de sucesso extraordinário e exposição constante, Justin Timberlake reflete sobre sua vida atual e encara as polêmicas, as manchetes e o preço de nunca parar.",
    "poster": "/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
    "trailer": "sDMNuKvCXOc",
-   "popularidade": 15.7466,
+   "popularidade": 16.2197,
    "plataformas": [
     {
      "id": 350,
@@ -1132,7 +1182,7 @@
    "sinopse": "As últimas 12 horas da vida de Jesus de Nazaré. No meio da noite, Jesus é traído por Judas e preso por soldados no Monte das Oliveiras, sob o comando de religiosos hebreus, liderados por Caifás. Após ser severamente espancado pelos seus captores, Jesus é entregue para o governador romano na Judéia, Poncio Pilatos, que não entende o que aquele homem possa ter feito de tão horrível para pedirem a pena máxima.",
    "poster": "/ptGYQgdYCR8GVMVjpJ8QNJSxlkf.jpg",
    "trailer": "ezOafmA21NY",
-   "popularidade": 12.9301,
+   "popularidade": 12.4007,
    "plataformas": [],
    "justwatch": null,
    "duracao": 127,
@@ -1153,7 +1203,7 @@
     "Comédia"
    ],
    "nota": 7.3,
-   "votos": 7051,
+   "votos": 7053,
    "sinopse": "Will, pacato dono de livraria especializada em guias de viagem, recebe a inesperada visita de uma cliente muito especial: a estrela de cinema americana Anna Scott. Dois ou três encontros fortuitos mais tarde, Will e Anna iniciam um relacionamento tenro, engraçado e cheio de idas e vindas.",
    "poster": "/9yFgNvFK870icK6SvTdeVyEjXN4.jpg",
    "trailer": "sn-m50RUf_Q",
@@ -1259,7 +1309,7 @@
    "sinopse": "Este reality acompanha Yolanthe Cabau em sua nova vida cheia de glamour em Los Angeles, enfrentando desafios inesperados e fantasmas do passado.",
    "poster": "/yI2Z70b4vHfQWUFUY3rdZcTxqes.jpg",
    "trailer": "TCyEj441wDo",
-   "popularidade": 3.5718,
+   "popularidade": 3.5579,
    "plataformas": [
     {
      "id": 8,
@@ -1294,7 +1344,7 @@
    "sinopse": "Chopper chega a uma ilha habitada por animais extraordinários e é proclamado rei deles, enquanto um grupo de caçadores tenta obter chifres valiosos capazes de conceder um poder imenso. Luffy e seus amigos precisam proteger os habitantes da ilha antes que seja tarde demais.",
    "poster": "/oUMaaYH3Dr7B79XlrMsB8W1nxki.jpg",
    "trailer": null,
-   "popularidade": 3.3514,
+   "popularidade": 3.0409,
    "plataformas": [],
    "justwatch": null,
    "duracao": 56,
@@ -1318,7 +1368,7 @@
    "sinopse": "",
    "poster": "/hSGIC2obS67qRXqu2a0ODiVOu8V.jpg",
    "trailer": "vKDkWbSkfcU",
-   "popularidade": 1.4032,
+   "popularidade": 1.4801,
    "plataformas": [
     {
      "id": null,
@@ -1353,7 +1403,7 @@
    "sinopse": "Um pastor da Sardenha desafia um poderoso grupo imobiliário que oferece milhões por sua terra. A intenção é construir um resort de luxo, mas ele se recusa a vender e acaba colocando toda a comunidade em pé de guerra, dividida entre a promessa de prosperidade e o medo de perder seu território e seu modo de vida.",
    "poster": "/iwXvHcXoZ3LdgaYJTNa4mrFtSbB.jpg",
    "trailer": null,
-   "popularidade": 1.3113,
+   "popularidade": 1.3108,
    "plataformas": [],
    "justwatch": null,
    "duracao": 118,
@@ -1377,7 +1427,7 @@
    "sinopse": "A intensa vida do autor de \"Aquarela do Brasil,\" Ary Barroso, é narrada em primeira pessoa pelo ator Lima Duarte. Da infância mineira aos dias de glória no Rio de Janeiro, passando pela parceria com os estúdios Disney, o filme mistura ficção e imagens de arquivo raras, embaladas por clássicos como ​No Rancho Fundo e No Tabuleiro da Baiana. Um ensaio cinematográfico íntimo sobre a mente criativa do homem que inventou o \"Brasil brasileiro.\"",
    "poster": "/mPN35ZXTU1l64zJj9ZKmXUtbptR.jpg",
    "trailer": null,
-   "popularidade": 1.1205,
+   "popularidade": 1.0731,
    "plataformas": [],
    "justwatch": null,
    "duracao": 71,
@@ -1402,7 +1452,7 @@
    "sinopse": "Depois que seu pai sofre um ataque cardíaco, Tereza se muda com a filha Pina, de 6 anos, do Rio de Janeiro para o Rio Grande do Sul. Dançarina talentosa, mas que nunca recebeu reconhecimento, ela entra em crise quando a menina entra numa competição de talentos e começa a fazer sucesso.",
    "poster": "/kQVBAFzvQZm2WfXbFQK6DNgGhU6.jpg",
    "trailer": null,
-   "popularidade": 0.7774,
+   "popularidade": 0.6915,
    "plataformas": [],
    "justwatch": null,
    "duracao": 80,
@@ -1427,7 +1477,7 @@
    "sinopse": "Cássia Rejane Eller. Cássia Eller. Cássia. Uma poderosa força inquieta no palco, a timidez em pessoa fora dele. Um dos grandes nomes da música brasileira, Cássia Eller marcou a década de 1990 e chocou o país com sua morte precoce, em 2001. Um filme sobre a cantora, a mãe, a mulher que expôs sua vida pessoal e rompeu barreiras, deixando um belo legado social e artístico.",
    "poster": "/fTdz32TNQB6CazvvsTEdOg05WDc.jpg",
    "trailer": "rpeKsgJ31bs",
-   "popularidade": 0.7002,
+   "popularidade": 0.6305,
    "plataformas": [],
    "justwatch": null,
    "duracao": 120,
@@ -1458,6 +1508,39 @@
    "classificacao": "12"
   },
   {
+   "id": "serie-345400",
+   "tmdb": 345400,
+   "imdb": null,
+   "tipo": "serie",
+   "titulo": "Gary Medel: Coração de Pitbull",
+   "original": "Gary Medel: Corazón de Pitbull",
+   "data": "2026-12-10",
+   "semana": "2026-w50",
+   "segunda": "2026-12-07",
+   "generos": [
+    "Documentário"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "Nesta série documental, o jogador de futebol chileno Gary Medel retorna ao seu país e ao clube onde iniciou sua carreira, após anos de trajetória internacional, e abre as portas de sua casa para mostrar seu lado mais íntimo fora de campo.",
+   "poster": "/wOVsmYx1r77IGNKzbXkuLWjmorh.jpg",
+   "trailer": null,
+   "popularidade": 0.4977,
+   "plataformas": [
+    {
+     "id": 1825,
+     "nome": "HBO Max Amazon Channel",
+     "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+     "tipo": "assinatura"
+    }
+   ],
+   "justwatch": "https://www.themoviedb.org/tv/345400-gary-medel-corazon-de-pitbull/watch?locale=BR",
+   "temporada": 1,
+   "canais": [
+    "HBO Max"
+   ]
+  },
+  {
    "id": "cinema-1784668",
    "tmdb": 1784668,
    "imdb": "tt46787215",
@@ -1482,6 +1565,30 @@
    "classificacao": null
   },
   {
+   "id": "filme-1875914",
+   "tmdb": 1875914,
+   "imdb": null,
+   "tipo": "filme",
+   "titulo": "Paloma Lei 2 - O Inimigo Agora É O Mesmo",
+   "original": null,
+   "data": "2026-12-10",
+   "semana": "2026-w50",
+   "segunda": "2026-12-07",
+   "generos": [
+    "Comédia"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "A trama acompanha novamente o excêntrico advogado Paloma, o autointitulado \"Príncipe da Lei\", enfrentando novas confusões e disputas absurdas em seu escritório.",
+   "poster": "/hrZKGSIcyCAGThMZEqBeD5bRp1x.jpg",
+   "trailer": null,
+   "popularidade": 0.4072,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 47,
+   "classificacao": null
+  },
+  {
    "id": "filme-1770122",
    "tmdb": 1770122,
    "imdb": null,
@@ -1502,35 +1609,11 @@
    "sinopse": "“Além de um Segredo”, uma história baseada em fatos reais,  acompanha a trajetória de Maurício, um homem dividido entre a vida familiar estável com esposa e uma filha e um amor inesperado que surge pela internet com outro homem. Vivendo o dilema entre assumir sua bissexualidade ou manter as aparências, ele enfrenta medos, dilemas morais e o peso das escolhas que podem transformar não só sua vida, mas a de todos ao seu redor.  O curta-metragem foi exibido no Egito, Canadá, Estados Unidos e África do Sul.",
    "poster": "/igHGlgO26K4wv0yH2JuOVuCiyCI.jpg",
    "trailer": null,
-   "popularidade": 0.4391,
+   "popularidade": 0.4059,
    "plataformas": [],
    "justwatch": null,
    "duracao": 22,
    "classificacao": "14"
-  },
-  {
-   "id": "filme-1875914",
-   "tmdb": 1875914,
-   "imdb": null,
-   "tipo": "filme",
-   "titulo": "Paloma Lei 2 - O Inimigo Agora É O Mesmo",
-   "original": null,
-   "data": "2026-12-10",
-   "semana": "2026-w50",
-   "segunda": "2026-12-07",
-   "generos": [
-    "Comédia"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "A trama acompanha novamente o excêntrico advogado Paloma, o autointitulado \"Príncipe da Lei\", enfrentando novas confusões e disputas absurdas em seu escritório.",
-   "poster": "/hrZKGSIcyCAGThMZEqBeD5bRp1x.jpg",
-   "trailer": null,
-   "popularidade": 0.2188,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 47,
-   "classificacao": null
   },
   {
    "id": "filme-1515392",
@@ -1546,11 +1629,11 @@
     "Comédia"
    ],
    "nota": 6.1,
-   "votos": 121,
+   "votos": 137,
    "sinopse": "Nesta comédia estrelada por Cameron Diaz, a mãe solo Joy faz de tudo para cumprir uma promessa que fez à filha ao longo de um dia horrível e totalmente caótico.",
    "poster": "/9o5Mqm63VXfqZBoBzMwaFO9sNPl.jpg",
    "trailer": "zHSYXDLH4io",
-   "popularidade": 188.8364,
+   "popularidade": 186.7734,
    "plataformas": [
     {
      "id": 8,
@@ -1579,7 +1662,7 @@
     "Crime"
    ],
    "nota": 8,
-   "votos": 118,
+   "votos": 138,
    "sinopse": "Um homem entra em uma delegacia com uma confissão, mas logo revela um plano muito mais complexo que dá início a um jogo perverso ligado a um assassinato impossível.",
    "poster": "/8GvhqilazqYzMXhpOGKIbYOb0xt.jpg",
    "trailer": "drVqSxPSa6w",
@@ -1609,12 +1692,12 @@
    "generos": [
     "Drama"
    ],
-   "nota": 6.3,
-   "votos": 9,
+   "nota": 7.8,
+   "votos": 15,
    "sinopse": "O mundo do entretenimento coreano manteve as luzes acesas e o sonho vivo mesmo diante de obstáculos. Aqui, todos querem alcançar a glória.",
    "poster": "/s1GE1D1xccQMhPVfhlCP87CbuQa.jpg",
    "trailer": "jotnnMcKTBU",
-   "popularidade": 64.3026,
+   "popularidade": 69.3038,
    "plataformas": [
     {
      "id": 8,
@@ -1645,11 +1728,11 @@
     "Romance"
    ],
    "nota": 7.2,
-   "votos": 1116,
+   "votos": 1122,
    "sinopse": "O casamento de Joe e Angela está por um fio. Quando eles convidam seus enigmáticos vizinhos do andar de cima para um jantar, a noite toma rumos inesperados e o que prometia ser uma noite tranquila rapidamente descarrila. Os vizinhos trazem uma proposta inesperada e provocativa que obriga os dois casais a confrontarem seus desejos, intimidades e crises existenciais",
    "poster": "/yXLx87GoPrM1ofZyIdFJOaqCjKP.jpg",
    "trailer": "nelkiuezJxg",
-   "popularidade": 26.2088,
+   "popularidade": 24.5175,
    "plataformas": [
     {
      "id": 119,
@@ -1695,8 +1778,8 @@
     "Comédia",
     "Família"
    ],
-   "nota": 8.5,
-   "votos": 4,
+   "nota": 8.8,
+   "votos": 5,
    "sinopse": "Segue Garfield, o gato laranja amante de lasanha, junto com seu dono Jon Arbuckle e o cachorro Odie, enquanto eles navegam pela vida cotidiana e por várias aventuras.",
    "poster": "/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
    "trailer": "QL-Z4fYqEYc",
@@ -1731,11 +1814,11 @@
     "Romance"
    ],
    "nota": 7.3,
-   "votos": 45,
+   "votos": 46,
    "sinopse": "Em meio à cultura de sol e surfe do sul da Califórnia, um casal apaixonado de adolescentes enfrenta uma tragédia, mas encontra força nos amigos e no mar.",
    "poster": "/ljaDojilwsjffJvHSDAj1cSq2Wd.jpg",
    "trailer": "pzg0OkKku2M",
-   "popularidade": 13.3343,
+   "popularidade": 12.3253,
    "plataformas": [
     {
      "id": 8,
@@ -1766,7 +1849,7 @@
    "sinopse": "",
    "poster": "/ya84NwhfY3kwSgxnCc10BENBhcz.jpg",
    "trailer": null,
-   "popularidade": 3.0066,
+   "popularidade": 4.4766,
    "plataformas": [
     {
      "id": 119,
@@ -1798,7 +1881,7 @@
    "sinopse": "Seis funcionários de uma loja de colchões se juntam em um bolão da loteria acumulada e ganham o prêmio. Mas, quando o bilhete da aposta some na firma, a procura instaura o caos coletivo.",
    "poster": "/3B4ZFKHIPWeTR33DgOVd8bBhd8a.jpg",
    "trailer": null,
-   "popularidade": 1.5253,
+   "popularidade": 1.2626,
    "plataformas": [
     {
      "id": 307,
@@ -1830,10 +1913,34 @@
    "sinopse": "Após assistir impotentemente à falência de sua pequena indústria de cigarros, Fausto mergulha no interior de si mesmo. Rompe com Doris, a esposa infiel, rouba o revólver do zelador do prédio em que mora e sai pela noite de São Paulo em busca de Mira-Celi, seu paraíso imaginário. Em seu trajeto suicida, encontra personagens emblemáticos de sua existência obscura.",
    "poster": "/takeB7ONduNVZqWrdCHZhH8gJyo.jpg",
    "trailer": "f3hc-Nprkaw",
-   "popularidade": 0.873,
+   "popularidade": 0.8485,
    "plataformas": [],
    "justwatch": null,
    "duracao": 92,
+   "classificacao": "16"
+  },
+  {
+   "id": "cinema-121294",
+   "tmdb": 121294,
+   "imdb": "tt0071757",
+   "tipo": "cinema",
+   "titulo": "Lilian M: Relatório Confidencial",
+   "original": null,
+   "data": "2026-12-11",
+   "semana": "2026-w50",
+   "segunda": "2026-12-07",
+   "generos": [
+    "Drama"
+   ],
+   "nota": 6.7,
+   "votos": 11,
+   "sinopse": "Uma mulher abandona o marido lavrador e os dois filhos ao se envolver com um caixeiro-viajante. Após um trágico acidente de carro, segue sozinha para São Paulo, onde cruza com diferentes tipos humanos e relembra os caminhos de sua vida.",
+   "poster": "/eoqfaMEGSeL5ka1HQ1AiMs5vq6E.jpg",
+   "trailer": null,
+   "popularidade": 0.6983,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 120,
    "classificacao": "16"
   },
   {
@@ -1859,55 +1966,6 @@
    "justwatch": null,
    "duracao": 10,
    "classificacao": "14"
-  },
-  {
-   "id": "cinema-121294",
-   "tmdb": 121294,
-   "imdb": "tt0071757",
-   "tipo": "cinema",
-   "titulo": "Lilian M: Relatório Confidencial",
-   "original": null,
-   "data": "2026-12-11",
-   "semana": "2026-w50",
-   "segunda": "2026-12-07",
-   "generos": [
-    "Drama"
-   ],
-   "nota": 6.7,
-   "votos": 11,
-   "sinopse": "Uma mulher abandona o marido lavrador e os dois filhos ao se envolver com um caixeiro-viajante. Após um trágico acidente de carro, segue sozinha para São Paulo, onde cruza com diferentes tipos humanos e relembra os caminhos de sua vida.",
-   "poster": "/eoqfaMEGSeL5ka1HQ1AiMs5vq6E.jpg",
-   "trailer": null,
-   "popularidade": 0.689,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 120,
-   "classificacao": "16"
-  },
-  {
-   "id": "cinema-183023",
-   "tmdb": 183023,
-   "imdb": "tt0109084",
-   "tipo": "cinema",
-   "titulo": "Alma Corsária",
-   "original": null,
-   "data": "2026-12-11",
-   "semana": "2026-w50",
-   "segunda": "2026-12-07",
-   "generos": [
-    "Comédia",
-    "Drama"
-   ],
-   "nota": 6.2,
-   "votos": 15,
-   "sinopse": "Rivaldo Torres e Teodoro Xavier são poetas e amigos de infância, que lançam um livro numa pastelaria no centro de São Paulo e convidam pessoas dos mais variados estilos para o evento, incluindo um suicida que Torres salvou, prostitutas e desocupados.",
-   "poster": "/1T2OsjUWv0dRAsN5Oo2FlPGQqQi.jpg",
-   "trailer": null,
-   "popularidade": 0.6213,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 112,
-   "classificacao": "16"
   },
   {
    "id": "cinema-1506980",
@@ -1936,6 +1994,31 @@
    "classificacao": "16"
   },
   {
+   "id": "cinema-183023",
+   "tmdb": 183023,
+   "imdb": "tt0109084",
+   "tipo": "cinema",
+   "titulo": "Alma Corsária",
+   "original": null,
+   "data": "2026-12-11",
+   "semana": "2026-w50",
+   "segunda": "2026-12-07",
+   "generos": [
+    "Comédia",
+    "Drama"
+   ],
+   "nota": 6.2,
+   "votos": 15,
+   "sinopse": "Rivaldo Torres e Teodoro Xavier são poetas e amigos de infância, que lançam um livro numa pastelaria no centro de São Paulo e convidam pessoas dos mais variados estilos para o evento, incluindo um suicida que Torres salvou, prostitutas e desocupados.",
+   "poster": "/1T2OsjUWv0dRAsN5Oo2FlPGQqQi.jpg",
+   "trailer": null,
+   "popularidade": 0.5162,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 112,
+   "classificacao": "16"
+  },
+  {
    "id": "cinema-163076",
    "tmdb": 163076,
    "imdb": "tt0063735",
@@ -1953,7 +2036,7 @@
    "sinopse": "Cenas da Rua Augusta em 1967. Apresentação do comércio local, de transeuntes e de aspectos do trânsito. Mostra também a Galeria Ouro Fino e cenas de Waldomiro de Deus expondo seus quadros na calçada. Focaliza a Jovem Guarda nos tempos do Teatro Record e as músicas da época.",
    "poster": "/r62PBnVNntSScVd1PeQBTnRZc5q.jpg",
    "trailer": null,
-   "popularidade": 0.4789,
+   "popularidade": 0.4015,
    "plataformas": [],
    "justwatch": null,
    "duracao": 11,
@@ -1985,6 +2068,31 @@
    "classificacao": "L"
   },
   {
+   "id": "cinema-1870230",
+   "tmdb": 1870230,
+   "imdb": null,
+   "tipo": "cinema",
+   "titulo": "Retratos de Você",
+   "original": null,
+   "data": "2026-12-11",
+   "semana": "2026-w50",
+   "segunda": "2026-12-07",
+   "generos": [
+    "Documentário",
+    "Drama"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "Aos 8 anos, Helena tenta compreender a ausência de sua mãe, Gabriela, enquanto as lembranças e a saudade passam a fazer parte de sua infância. Entre fotografias, objetos e memórias, ela encontra sua própria maneira de expressar o que sente. Ao lado do pai, Gustavo, que assume o papel de amparo para as duas filhas, Helena aprende a conviver com a perda e a reconstruir sua relação com a mãe por meio das lembranças.",
+   "poster": "/ykzTiiQEkLvjJush33xeoi58JLM.jpg",
+   "trailer": null,
+   "popularidade": 0.2877,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 20,
+   "classificacao": "L"
+  },
+  {
    "id": "filme-1874761",
    "tmdb": 1874761,
    "imdb": null,
@@ -2010,31 +2118,6 @@
    "classificacao": null
   },
   {
-   "id": "cinema-1870230",
-   "tmdb": 1870230,
-   "imdb": null,
-   "tipo": "cinema",
-   "titulo": "Retratos de Você",
-   "original": null,
-   "data": "2026-12-11",
-   "semana": "2026-w50",
-   "segunda": "2026-12-07",
-   "generos": [
-    "Documentário",
-    "Drama"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "Aos 8 anos, Helena tenta compreender a ausência de sua mãe, Gabriela, enquanto as lembranças e a saudade passam a fazer parte de sua infância. Entre fotografias, objetos e memórias, ela encontra sua própria maneira de expressar o que sente. Ao lado do pai, Gustavo, que assume o papel de amparo para as duas filhas, Helena aprende a conviver com a perda e a reconstruir sua relação com a mãe por meio das lembranças.",
-   "poster": "/ykzTiiQEkLvjJush33xeoi58JLM.jpg",
-   "trailer": null,
-   "popularidade": 0.2567,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 20,
-   "classificacao": "L"
-  },
-  {
    "id": "cinema-282488",
    "tmdb": 282488,
    "imdb": "tt0110723",
@@ -2050,36 +2133,11 @@
    "sinopse": "Voo livre na direção da memória, do instinto, do olhar e das sensações. Busca obsessiva de ângulos inesperados do Vale do Anhangabaú. A cidade incógnita através da pupila do animal enjaulado. Autor e criança mergulham além de suas janelas. Todos os caminhos acabam num túnel. A herança de Ló no olhar de pedra do ser inerte, onde abelhas fizeram sua colmeia. Cinema aspirando à pintura e ao traço; rascunhos as relação amor-ódio entre o artista e sua cidade.",
    "poster": "/82AwZ81TmSZRXk5u9nqfgmhLEsk.jpg",
    "trailer": null,
-   "popularidade": 0.2368,
+   "popularidade": 0.2182,
    "plataformas": [],
    "justwatch": null,
    "duracao": 10,
    "classificacao": "L"
-  },
-  {
-   "id": "filme-1873230",
-   "tmdb": 1873230,
-   "imdb": null,
-   "tipo": "filme",
-   "titulo": "Gravekeeper",
-   "original": null,
-   "data": "2026-12-11",
-   "semana": "2026-w50",
-   "segunda": "2026-12-07",
-   "generos": [
-    "Comédia",
-    "Terror"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "",
-   "poster": "/rU340tzSizb50nVQiLcL2xOEt5z.jpg",
-   "trailer": null,
-   "popularidade": 0.2046,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": null,
-   "classificacao": null
   },
   {
    "id": "cinema-26606",
@@ -2125,35 +2183,37 @@
    "sinopse": "Silmara é uma operária de fábrica de couro que sustenta o pai, um ex-presidiário, e enfrenta as dificuldades do cotidiano ao lado de suas colegas de trabalho. Conhecida pelo temperamento explosivo, ela ajuda a tímida Briducha a ganhar confiança e apoia o irmão, Tetê, que sonha em conquistar Tito. Ao se envolver com Bruno, vocalista de uma banda em ascensão, Silmara é humilhada pelo músico por sua condição social. De volta à fábrica, porém, o episódio lhe rende uma inesperada fama entre as colegas, colocando-a diante das contradições entre ascensão social, aparência e realidade.",
    "poster": "/L2dOCvyvMnXGhgIt2kjnkKw6cU.jpg",
    "trailer": null,
-   "popularidade": 0.9877,
+   "popularidade": 0.896,
    "plataformas": [],
    "justwatch": null,
    "duracao": 105,
    "classificacao": "14"
   },
   {
-   "id": "filme-1874673",
-   "tmdb": 1874673,
-   "imdb": null,
-   "tipo": "filme",
-   "titulo": "Amazon Music presents: J. Cole live from Johannesburg",
+   "id": "cinema-77707",
+   "tmdb": 77707,
+   "imdb": "tt0327451",
+   "tipo": "cinema",
+   "titulo": "Garotas do ABC",
    "original": null,
    "data": "2026-12-12",
    "semana": "2026-w50",
    "segunda": "2026-12-07",
    "generos": [
-    "Música"
+    "Drama",
+    "Crime",
+    "Comédia"
    ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "",
-   "poster": "/jHqwFQMC0MikbSh4jfTxmxICqdL.jpg",
-   "trailer": null,
-   "popularidade": 0.8157,
+   "nota": 6.1,
+   "votos": 23,
+   "sinopse": "Em São Bernardo do Campo, cidade do ABC paulista, região de fábricas têxteis e metalúrgicas, um grupo de operárias vive seu cotidiano de intenso trabalho, sonhos e ilusões. Entre elas, destaca-se a operária negra Aurélia. Seus problemas começam quando ela se apaixona por Fábio, jovem enturmado em um grupo neonazista que pratica atentados racistas.",
+   "poster": "/cS1w8I26EmrDh6juav14YYjWAfq.jpg",
+   "trailer": "UgPbkw2mUlQ",
+   "popularidade": 0.6997,
    "plataformas": [],
    "justwatch": null,
-   "duracao": null,
-   "classificacao": null
+   "duracao": 130,
+   "classificacao": "16"
   },
   {
    "id": "cinema-1802656",
@@ -2180,30 +2240,28 @@
    "classificacao": null
   },
   {
-   "id": "cinema-77707",
-   "tmdb": 77707,
-   "imdb": "tt0327451",
-   "tipo": "cinema",
-   "titulo": "Garotas do ABC",
+   "id": "filme-1874673",
+   "tmdb": 1874673,
+   "imdb": null,
+   "tipo": "filme",
+   "titulo": "Amazon Music presents: J. Cole live from Johannesburg",
    "original": null,
    "data": "2026-12-12",
    "semana": "2026-w50",
    "segunda": "2026-12-07",
    "generos": [
-    "Drama",
-    "Crime",
-    "Comédia"
+    "Música"
    ],
-   "nota": 6.1,
-   "votos": 23,
-   "sinopse": "Em São Bernardo do Campo, cidade do ABC paulista, região de fábricas têxteis e metalúrgicas, um grupo de operárias vive seu cotidiano de intenso trabalho, sonhos e ilusões. Entre elas, destaca-se a operária negra Aurélia. Seus problemas começam quando ela se apaixona por Fábio, jovem enturmado em um grupo neonazista que pratica atentados racistas.",
-   "poster": "/cS1w8I26EmrDh6juav14YYjWAfq.jpg",
-   "trailer": "UgPbkw2mUlQ",
-   "popularidade": 0.544,
+   "nota": null,
+   "votos": 0,
+   "sinopse": "",
+   "poster": "/jHqwFQMC0MikbSh4jfTxmxICqdL.jpg",
+   "trailer": null,
+   "popularidade": 0.4687,
    "plataformas": [],
    "justwatch": null,
-   "duracao": 130,
-   "classificacao": "16"
+   "duracao": null,
+   "classificacao": null
   },
   {
    "id": "cinema-1758819",
@@ -2224,62 +2282,11 @@
    "sinopse": "Um porto-indústria privado, com investimentos americanos e chineses voltados à exploração de petróleo e minério, instala-se no interior do Brasil, entre as divisas do Espírito Santo e do Rio de Janeiro. Em meio a paisagens industriais e rurais, HOPE - 希望 se constrói através da ficção e do documentário, revelando tensões entre promessas e transformações, enquanto o território é atravessado por fluxos globais de extração e circulação.",
    "poster": "/dl5rTKB1QtqwteIfLNl540iW3jj.jpg",
    "trailer": null,
-   "popularidade": 0.5042,
+   "popularidade": 0.46,
    "plataformas": [],
    "justwatch": null,
    "duracao": 20,
    "classificacao": "L"
-  },
-  {
-   "id": "filme-1867101",
-   "tmdb": 1867101,
-   "imdb": "tt53113086",
-   "tipo": "filme",
-   "titulo": "Pedra no Sapato",
-   "original": null,
-   "data": "2026-12-12",
-   "semana": "2026-w50",
-   "segunda": "2026-12-07",
-   "generos": [
-    "Comédia",
-    "Música"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "",
-   "poster": "/e5b90Kgn6GwYIcYxyROUVxXT6QV.jpg",
-   "trailer": "7cHViUl847g",
-   "popularidade": 0.3744,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 16,
-   "classificacao": null
-  },
-  {
-   "id": "filme-1870706",
-   "tmdb": 1870706,
-   "imdb": null,
-   "tipo": "filme",
-   "titulo": "A Existência da Inexistência",
-   "original": null,
-   "data": "2026-12-12",
-   "semana": "2026-w50",
-   "segunda": "2026-12-07",
-   "generos": [
-    "Drama",
-    "Thriller",
-    "Terror"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "Um filme experimental que explora o que de fato significa existir ou não existir. Com um homem viajando em seus vários pensamentos, enquanto tenta entender a realidade de uma forma abstrata.",
-   "poster": "/nBtZrGNqxWptOLv0GRrxLD0mmUC.jpg",
-   "trailer": null,
-   "popularidade": 0.3109,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 5,
-   "classificacao": "16"
   },
   {
    "id": "cinema-422131",
@@ -2331,6 +2338,32 @@
    "justwatch": null,
    "duracao": 3,
    "classificacao": null
+  },
+  {
+   "id": "filme-1870706",
+   "tmdb": 1870706,
+   "imdb": null,
+   "tipo": "filme",
+   "titulo": "A Existência da Inexistência",
+   "original": null,
+   "data": "2026-12-12",
+   "semana": "2026-w50",
+   "segunda": "2026-12-07",
+   "generos": [
+    "Drama",
+    "Thriller",
+    "Terror"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "Um filme experimental que explora o que de fato significa existir ou não existir. Com um homem viajando em seus vários pensamentos, enquanto tenta entender a realidade de uma forma abstrata.",
+   "poster": "/nBtZrGNqxWptOLv0GRrxLD0mmUC.jpg",
+   "trailer": null,
+   "popularidade": 0.2675,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 5,
+   "classificacao": "16"
   },
   {
    "id": "cinema-1858173",
@@ -2399,7 +2432,7 @@
    "sinopse": "Sandra, viúva de um milionário, viaja a Ilhabela para reaver a casa de praia deixada pelo marido, ocupada ilegalmente. No caminho, dá carona a um casal de hippies, que convida para cuidar da propriedade após recuperá-la. A casa passa a reunir uma galeria de personagens insólitos, enquanto acontecimentos estranhos e a notícia de um assassino à solta movimentam a região.",
    "poster": "/qFmiDaH3PWtN317mMGsPutvt4M8.jpg",
    "trailer": null,
-   "popularidade": 1.1175,
+   "popularidade": 1.0371,
    "plataformas": [],
    "justwatch": null,
    "duracao": 110,
@@ -2423,7 +2456,7 @@
    "sinopse": "Fernando, professor desempregado, vive às custas de Rita, sua companheira e operária têxtil. Durante um fim de semana na represa Billings, os dois se encontram com Luiz Carlos, ex-aluno de Fernando, e sua namorada, Lilita. Entre divergências políticas, tensões amorosas e jogos de sedução, os quatro se deparam com o cadáver de um homem enforcado.",
    "poster": "/fZmd2eIV7qbSfgOXokEQOekmB99.jpg",
    "trailer": null,
-   "popularidade": 0.6409,
+   "popularidade": 0.5775,
    "plataformas": [],
    "justwatch": null,
    "duracao": 95,
@@ -2470,11 +2503,36 @@
    "sinopse": "",
    "poster": "/gaO2zYnlbjyn5UQntKtvt1GRSvW.jpg",
    "trailer": null,
-   "popularidade": 0.1685,
+   "popularidade": 0.1873,
    "plataformas": [],
    "justwatch": null,
    "duracao": 63,
    "classificacao": null
+  },
+  {
+   "id": "filme-1437396",
+   "tmdb": 1437396,
+   "imdb": "tt35856037",
+   "tipo": "filme",
+   "titulo": "Sua Mãe, Sua Mãe, Sua Mãe",
+   "original": "Your Mother Your Mother Your Mother",
+   "data": "2026-12-14",
+   "semana": "2026-w51",
+   "segunda": "2026-12-14",
+   "generos": [
+    "Crime",
+    "Thriller"
+   ],
+   "nota": 6.6,
+   "votos": 131,
+   "sinopse": "Após a morte de sua esposa, muçulmano devoto, pai de três filhos e matador de aluguel guiado por um rígido código decide abandonar o crime e se dedicar à família. Mas o antigo patrão e uma guerra entre grupos religiosos de Houston frustram seus planos.",
+   "poster": "/avrOrnSFpFyJXCeH2YSrmiYbPaP.jpg",
+   "trailer": "uEcoV-ngH38",
+   "popularidade": 16.9826,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 112,
+   "classificacao": "14"
   },
   {
    "id": "serie-334105",
@@ -2529,17 +2587,16 @@
    "sinopse": "De segunda a sexta, diferentes artistas da STARTO se reúnem no café da manhã para contar histórias inéditas do Countdown Concert na contagem regressiva para o réveillon de 2026.",
    "poster": "/aJVfBvaepXNJsgSEFmYdoULpN6h.jpg",
    "trailer": null,
-   "popularidade": 0.9201,
+   "popularidade": 1.2958,
    "plataformas": [
     {
-     "id": null,
+     "id": 8,
      "nome": "Netflix",
-     "logo": null,
-     "tipo": "assinatura",
-     "inferido": true
+     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+     "tipo": "assinatura"
     }
    ],
-   "justwatch": null,
+   "justwatch": "https://www.themoviedb.org/tv/344150-starto/watch?locale=BR",
    "temporada": 1,
    "canais": [
     "Netflix"
@@ -2610,12 +2667,12 @@
     "Ficção científica",
     "Aventura"
    ],
-   "nota": 5.6,
-   "votos": 38,
+   "nota": 6.5,
+   "votos": 79,
    "sinopse": "Na qualidade de Imperador, Paul Atreides debate-se com as consequências da sua ascensão ao poder, enquanto conspirações políticas e uma guerra santa que se estende por toda a galáxia ameaçam o futuro que só ele consegue prever.",
    "poster": "/1vqK5KEGbD8ItrxHZnvuvvdBhKe.jpg",
    "trailer": "uJqaGLmZpGo",
-   "popularidade": 444.4001,
+   "popularidade": 313.0291,
    "plataformas": [],
    "justwatch": null,
    "duracao": 150,
@@ -2635,8 +2692,8 @@
     "Action & Adventure",
     "Crime"
    ],
-   "nota": 9.5,
-   "votos": 4,
+   "nota": 9,
+   "votos": 24,
    "sinopse": "",
    "poster": "/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
    "trailer": "McbQb0OTFLI",
@@ -2654,6 +2711,65 @@
    "temporada": 1,
    "canais": [
     "Prime Video"
+   ]
+  },
+  {
+   "id": "filme-1620662",
+   "tmdb": 1620662,
+   "imdb": "tt39385923",
+   "tipo": "filme",
+   "titulo": "Os Campeões",
+   "original": "Campioni",
+   "data": "2026-12-15",
+   "semana": "2026-w51",
+   "segunda": "2026-12-14",
+   "generos": [
+    "Comédia",
+    "Drama"
+   ],
+   "nota": 5.5,
+   "votos": 2,
+   "sinopse": "Um treinador de basquete egocêntrico precisa treinar um time amador de jogadores com deficiência intelectual e acaba aprendendo o verdadeiro significado do sucesso.",
+   "poster": "/drP9mZNl71RjIkQC5ga5OQzKEdK.jpg",
+   "trailer": null,
+   "popularidade": 19.7721,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 107,
+   "classificacao": "14"
+  },
+  {
+   "id": "serie-331822",
+   "tmdb": 331822,
+   "imdb": "tt44230388",
+   "tipo": "serie",
+   "titulo": "Sunshine Girls",
+   "original": null,
+   "data": "2026-12-15",
+   "semana": "2026-w51",
+   "segunda": "2026-12-14",
+   "generos": [
+    "Drama"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "Uma mudança repentina de Nova York para a Califórnia leva a determinada Olivia à Escola Valley, onde a influencer Riley e Taylor, que ama cavalos, agitam seu primeiro ano.",
+   "poster": "/pgaPV8v5HKoLU9oGyLOIUu9YUkM.jpg",
+   "trailer": "K6QAxqjr_0s",
+   "popularidade": 11.7331,
+   "plataformas": [
+    {
+     "id": null,
+     "nome": "Netflix",
+     "logo": null,
+     "tipo": "assinatura",
+     "inferido": true
+    }
+   ],
+   "justwatch": null,
+   "temporada": 1,
+   "canais": [
+    "Netflix"
    ]
   },
   {
@@ -2691,40 +2807,6 @@
    ]
   },
   {
-   "id": "serie-331822",
-   "tmdb": 331822,
-   "imdb": "tt44230388",
-   "tipo": "serie",
-   "titulo": "Sunshine Girls",
-   "original": null,
-   "data": "2026-12-15",
-   "semana": "2026-w51",
-   "segunda": "2026-12-14",
-   "generos": [
-    "Drama"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "Uma mudança repentina de Nova York para a Califórnia leva a determinada Olivia à Escola Valley, onde a influencer Riley e Taylor, que ama cavalos, agitam seu primeiro ano.",
-   "poster": "/pgaPV8v5HKoLU9oGyLOIUu9YUkM.jpg",
-   "trailer": "K6QAxqjr_0s",
-   "popularidade": 2.801,
-   "plataformas": [
-    {
-     "id": null,
-     "nome": "Netflix",
-     "logo": null,
-     "tipo": "assinatura",
-     "inferido": true
-    }
-   ],
-   "justwatch": null,
-   "temporada": 1,
-   "canais": [
-    "Netflix"
-   ]
-  },
-  {
    "id": "cinema-50254",
    "tmdb": 50254,
    "imdb": "tt0074462",
@@ -2744,7 +2826,7 @@
    "sinopse": "A infância de Edvard Munch é ofuscada pela morte: ele sofre a perda da irmã e da mãe, enquanto ele próprio sofre uma doença grave, quase morrendo. Na universidade, Munch descobre seu talento como pintor. Ao mergulhar no mundo da arte, ele se torna parte de uma revolução cultural liderada por gente como o niilista Hans Jæger.",
    "poster": "/aXAkJld5UTIa0nijWvDm7DcyBe0.jpg",
    "trailer": null,
-   "popularidade": 0.7556,
+   "popularidade": 0.7661,
    "plataformas": [],
    "justwatch": null,
    "duracao": 212,
@@ -2770,7 +2852,7 @@
    "sinopse": "",
    "poster": "/h9wGwLLFQztknv7QaXwF6Evyw0c.jpg",
    "trailer": null,
-   "popularidade": 0.6459,
+   "popularidade": 0.6164,
    "plataformas": [],
    "justwatch": null,
    "duracao": 75,
@@ -2819,7 +2901,7 @@
    "sinopse": "Todos os dias, pessoas visitam um cemitério para se despedir de alguém. Enquanto algumas vivem um dos momentos mais difíceis de suas vidas, outras cumprem mais um dia de trabalho. Inter Mortuos volta seu olhar para os sepultadores, acompanhando suas rotinas, histórias e experiências em uma profissão marcada pelo contato cotidiano com a morte.",
    "poster": "/5hJzx8C6xx4pMy3nmIWNLaAvcAi.jpg",
    "trailer": null,
-   "popularidade": 0.2924,
+   "popularidade": 0.3795,
    "plataformas": [],
    "justwatch": null,
    "duracao": 15,
@@ -2871,7 +2953,7 @@
    "sinopse": "Eric após mais uma amostra do seu egocentrismo, é humilhado por sua melhor amiga. Após esse conflito ele terá uma longa noite sem conseguir dormir.",
    "poster": "/oSLdUDgjMLKvFV96eIz7wncAp67.jpg",
    "trailer": null,
-   "popularidade": 0.2336,
+   "popularidade": 0.2207,
    "plataformas": [],
    "justwatch": null,
    "duracao": 10,
@@ -2902,6 +2984,53 @@
    "classificacao": "L"
   },
   {
+   "id": "cinema-1881179",
+   "tmdb": 1881179,
+   "imdb": null,
+   "tipo": "cinema",
+   "titulo": "Olhos de Abutre",
+   "original": null,
+   "data": "2026-12-15",
+   "semana": "2026-w51",
+   "segunda": "2026-12-14",
+   "generos": [
+    "Drama",
+    "Terror"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "Vinícius vive em uma casa antiga e isolada, onde passa os dias cuidando de seu pai idoso, cada vez mais debilitado e confuso. À medida que pequenos incidentes domésticos se tornam perturbadores, a rotina de cuidados transforma-se em uma experiência de horror psicológico. Entre a culpa, o medo e a exaustão, Vinícius vê sua sanidade ameaçada, enquanto os limites entre o amor, a obrigação e o desespero começam a desaparecer.",
+   "poster": "/nC9ctMbhlFfmZhf1bzMP2o4dXJt.jpg",
+   "trailer": null,
+   "popularidade": 0.0776,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 15,
+   "classificacao": "14"
+  },
+  {
+   "id": "cinema-1880994",
+   "tmdb": 1880994,
+   "imdb": null,
+   "tipo": "cinema",
+   "titulo": "Todos os Sons que nos Faltam",
+   "original": null,
+   "data": "2026-12-15",
+   "semana": "2026-w51",
+   "segunda": "2026-12-14",
+   "generos": [],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "Crianças imersas em um universo tecnológico abundante e passageiro são convidadas a se atentarem à presença da natureza. Por meio de chamados musicais são guiados até uma praia deserta, onde aprendem a brincar por meio dos sons que seus corpos emitem ao entrar em relação com a natureza ao seu redor. Formando um coletivo que pertence e pulsa junto.",
+   "poster": "/nRcvmGI5uyIJNZnv9WJ9A2eK2rr.jpg",
+   "trailer": null,
+   "popularidade": 0.0776,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 13,
+   "classificacao": "L"
+  },
+  {
    "id": "cinema-1003596",
    "tmdb": 1003596,
    "imdb": "tt21357150",
@@ -2916,12 +3045,12 @@
     "Ação",
     "Aventura"
    ],
-   "nota": 7.8,
-   "votos": 41,
+   "nota": 7.3,
+   "votos": 48,
    "sinopse": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
-   "poster": "/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
+   "poster": "/j8ThEXgdGWYg1uWdSqygOSnlIA2.jpg",
    "trailer": "Wb8Tq_HD4E8",
-   "popularidade": 410.705,
+   "popularidade": 771.7777,
    "plataformas": [],
    "justwatch": null,
    "duracao": 150,
@@ -2995,30 +3124,6 @@
    ]
   },
   {
-   "id": "filme-1760714",
-   "tmdb": 1760714,
-   "imdb": null,
-   "tipo": "filme",
-   "titulo": "Os Crentes",
-   "original": null,
-   "data": "2026-12-16",
-   "semana": "2026-w51",
-   "segunda": "2026-12-14",
-   "generos": [
-    "Comédia"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "Nesta comédia que mistura stand-up e ficção, um jovem casal abre sua casa para uma célula religiosa que vira uma baita confusão.",
-   "poster": "/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
-   "trailer": null,
-   "popularidade": 1.4695,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 65,
-   "classificacao": "10"
-  },
-  {
    "id": "cinema-36265",
    "tmdb": 36265,
    "imdb": "tt0059719",
@@ -3038,7 +3143,7 @@
    "sinopse": "Simão, é um fanático religioso que passa sua vida no alto de sua coluna, no meio do deserto, rezando, pregando pela salvação, abençoando os peregrinos e ditando regras de conduta. O demônio, disfarçado, tenta seduzi-lo o tempo todo...",
    "poster": "/dKnBlUJpMFFaZKPuZV0FkCY146C.jpg",
    "trailer": "iNrIUANm50s",
-   "popularidade": 1.397,
+   "popularidade": 1.5007,
    "plataformas": [],
    "justwatch": null,
    "duracao": 45,
@@ -3058,15 +3163,39 @@
     "Documentário"
    ],
    "nota": 7.1,
-   "votos": 182,
+   "votos": 183,
    "sinopse": "Documentário mostra de forma crua e extremamente realista a pobreza e miséria da região do norte da Espanha. Denúncia pungente de 1932, esse curta-metragem de Buñuel reflete suas preocupações sociais e forte personalidade.",
    "poster": "/3SbSd2vqXwIaS1ihh1OE2AShQ0k.jpg",
    "trailer": null,
-   "popularidade": 1.014,
+   "popularidade": 1.3142,
    "plataformas": [],
    "justwatch": null,
    "duracao": 27,
    "classificacao": "18"
+  },
+  {
+   "id": "filme-1760714",
+   "tmdb": 1760714,
+   "imdb": null,
+   "tipo": "filme",
+   "titulo": "Os Crentes",
+   "original": null,
+   "data": "2026-12-16",
+   "semana": "2026-w51",
+   "segunda": "2026-12-14",
+   "generos": [
+    "Comédia"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "Nesta comédia que mistura stand-up e ficção, um jovem casal abre sua casa para uma célula religiosa que vira uma baita confusão.",
+   "poster": "/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
+   "trailer": null,
+   "popularidade": 1.227,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 65,
+   "classificacao": "10"
   },
   {
    "id": "cinema-167452",
@@ -3112,7 +3241,7 @@
    "sinopse": "",
    "poster": "/gdlkE3jJcxSTW8zHJzGaJKv3e7Y.jpg",
    "trailer": null,
-   "popularidade": 0.2487,
+   "popularidade": 0.333,
    "plataformas": [
     {
      "id": null,
@@ -3146,7 +3275,7 @@
    "sinopse": "Este documentário explora a prática do hóquei na cidade de São Paulo, com foco nas modalidades no gelo e em linha, analisando a rotina, os desafios e as trajetórias esportivas dos atletas.",
    "poster": "/6ezLfSsvcOA1d0J5sxVgKmYK37J.jpg",
    "trailer": null,
-   "popularidade": 0.1338,
+   "popularidade": 0.1639,
    "plataformas": [],
    "justwatch": null,
    "duracao": 24,
@@ -3172,11 +3301,47 @@
    "sinopse": "Em 1916, em plena Primeira Guerra Mundial, o jovem soldado belga Pierre é enviado para o brutal fronte de batalha das trincheiras. Para tentar manter a sanidade, ele decide juntar-se a uma trupe de teatro improvisada nos bastidores da linha inimiga. Lá, Pierre conhece Francis, o líder criativo do grupo, e os dois acabam desenvolvendo uma intensa e secreta história de amor.",
    "poster": "/pePsTAhnEc7w7jUU3lI7l1SNnN9.jpg",
    "trailer": "T1SAZTIZnrQ",
-   "popularidade": 13.1212,
+   "popularidade": 12.7964,
    "plataformas": [],
    "justwatch": null,
    "duracao": 128,
    "classificacao": "16"
+  },
+  {
+   "id": "serie-283220",
+   "tmdb": 283220,
+   "imdb": "tt35609216",
+   "tipo": "serie",
+   "titulo": "Quiztopia",
+   "original": "国民クイズ",
+   "data": "2026-12-17",
+   "semana": "2026-w51",
+   "segunda": "2026-12-14",
+   "generos": [
+    "Sci-Fi & Fantasy",
+    "Action & Adventure",
+    "Drama"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "Em um Japão alternativo, um apresentador comanda um teste letal, em que os vencedores fazem pedidos e os perdedores pagam caro. Até que ele vira alvo de rebeldes.",
+   "poster": "/3L8El6VH4CL1pdz9JgnGsHXeGra.jpg",
+   "trailer": null,
+   "popularidade": 5.6433,
+   "plataformas": [
+    {
+     "id": null,
+     "nome": "Netflix",
+     "logo": null,
+     "tipo": "assinatura",
+     "inferido": true
+    }
+   ],
+   "justwatch": null,
+   "temporada": 1,
+   "canais": [
+    "Netflix"
+   ]
   },
   {
    "id": "serie-238108",
@@ -3213,42 +3378,6 @@
    ]
   },
   {
-   "id": "serie-283220",
-   "tmdb": 283220,
-   "imdb": "tt35609216",
-   "tipo": "serie",
-   "titulo": "Quiztopia",
-   "original": "国民クイズ",
-   "data": "2026-12-17",
-   "semana": "2026-w51",
-   "segunda": "2026-12-14",
-   "generos": [
-    "Sci-Fi & Fantasy",
-    "Action & Adventure",
-    "Drama"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "Em um Japão alternativo, um apresentador comanda um teste letal, em que os vencedores fazem pedidos e os perdedores pagam caro. Até que ele vira alvo de rebeldes.",
-   "poster": "/3L8El6VH4CL1pdz9JgnGsHXeGra.jpg",
-   "trailer": null,
-   "popularidade": 4.4854,
-   "plataformas": [
-    {
-     "id": null,
-     "nome": "Netflix",
-     "logo": null,
-     "tipo": "assinatura",
-     "inferido": true
-    }
-   ],
-   "justwatch": null,
-   "temporada": 1,
-   "canais": [
-    "Netflix"
-   ]
-  },
-  {
    "id": "serie-289729",
    "tmdb": 289729,
    "imdb": "tt36634761",
@@ -3266,7 +3395,7 @@
    "sinopse": "Uma doença obriga uma mãe dedicada e sua família a voltarem aos EUA, onde ela confronta desejos ocultos que abalam sua comunidade de origem indiana.",
    "poster": "/fqX0KJie80Rj8f0pZS0Pzzaf5yv.jpg",
    "trailer": "2UUB54kGsKM",
-   "popularidade": 3.5797,
+   "popularidade": 3.7103,
    "plataformas": [
     {
      "id": null,
@@ -3301,7 +3430,7 @@
    "sinopse": "Um caso de assassinato cai nas mãos de uma jornalista destemida. Agora, os segredos enterrados e as relações complexas de uma cidade pacata ameaçam revelar verdades devastadoras.",
    "poster": "/fWrRHSbvFeZXlycUTpvNemoYMOC.jpg",
    "trailer": null,
-   "popularidade": 3.1529,
+   "popularidade": 2.9716,
    "plataformas": [
     {
      "id": null,
@@ -3335,7 +3464,7 @@
    "sinopse": "Malu, uma jovem tatu-mulita, desafia regras para salvar sua comunidade da seca. Determinada a provar seu valor como construtora, ela enfrenta seu chefe e um perigoso caçador humano. Em sua jornada pelo mundo exterior, faz alianças improváveis e lidera um plano ousado de resgate e reconstrução da toca dos tatus.",
    "poster": "/QhO07Xgu5YwCcwHkbFNpwr5qWU.jpg",
    "trailer": null,
-   "popularidade": 0.9047,
+   "popularidade": 1.074,
    "plataformas": [],
    "justwatch": null,
    "duracao": 76,
@@ -3385,7 +3514,7 @@
    "sinopse": "Helena é filha do fazendeiro Sinval e irmã de João Donato, renomado campeão internacional de rodeios. Seu sonho é ser uma grande peoa, apesar da resistência do pai, e por isso ela se divide entre treinos secretos de montaria e o trabalho como médica em Barretos.",
    "poster": "/ryE72jpPwARrdYDkFu00MtAnTdv.jpg",
    "trailer": null,
-   "popularidade": 0.7486,
+   "popularidade": 0.8428,
    "plataformas": [],
    "justwatch": null,
    "duracao": 100,
@@ -3409,11 +3538,35 @@
    "sinopse": "Três episódios abordam casamento, adultério e aventuras sexuais. Em \"Alice, \"um escritor divide-se entre a esposa e uma jovem, enquanto um fotógrafo procura modelos para fotos eróticas. Em \"Ana,\" um homem convence a mulher a seduzir outro para chantageá-lo com imagens comprometedoras. Em \"Angélica,\" uma mulher suspeita da infidelidade do marido e passa a confundir realidade e imaginação.",
    "poster": "/s9HyAPAzMEl8iht7utnroe0J7yt.jpg",
    "trailer": null,
-   "popularidade": 0.5401,
+   "popularidade": 0.5423,
    "plataformas": [],
    "justwatch": null,
    "duracao": 75,
    "classificacao": "16"
+  },
+  {
+   "id": "cinema-1398369",
+   "tmdb": 1398369,
+   "imdb": "tt33428316",
+   "tipo": "cinema",
+   "titulo": "Filhas da Noite",
+   "original": null,
+   "data": "2026-12-17",
+   "semana": "2026-w51",
+   "segunda": "2026-12-14",
+   "generos": [
+    "Documentário"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "Refletidas por um globo espelhado, seis ícones das noites pernambucanas revisitam seus passados e revivem suas mais íntimas memórias. Pioneiras de uma revolução ainda em curso, elas são e sempre serão Filhas da Noite.",
+   "poster": "/ig1MXAKSAOt45aqkXllH3CGIVwg.jpg",
+   "trailer": null,
+   "popularidade": 0.3735,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 110,
+   "classificacao": "14"
   },
   {
    "id": "filme-1780133",
@@ -3434,34 +3587,10 @@
    "sinopse": "Pietro Ximenes, através de uma antiga câmera Cyber-shot, registra seu último ano com Ana, João Matheus, Pedro, Antônia, Luiz Felipe, Arthur, Yan, Daniel e Laura estudando juntos",
    "poster": "/3uQdfPCSKX4KKje8EIGMQMWzZM5.jpg",
    "trailer": null,
-   "popularidade": 0.3348,
+   "popularidade": 0.147,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
-   "classificacao": "14"
-  },
-  {
-   "id": "cinema-1398369",
-   "tmdb": 1398369,
-   "imdb": "tt33428316",
-   "tipo": "cinema",
-   "titulo": "Filhas da Noite",
-   "original": null,
-   "data": "2026-12-17",
-   "semana": "2026-w51",
-   "segunda": "2026-12-14",
-   "generos": [
-    "Documentário"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "Refletidas por um globo espelhado, seis ícones das noites pernambucanas revisitam seus passados e revivem suas mais íntimas memórias. Pioneiras de uma revolução ainda em curso, elas são e sempre serão Filhas da Noite.",
-   "poster": "/ig1MXAKSAOt45aqkXllH3CGIVwg.jpg",
-   "trailer": null,
-   "popularidade": 0.3299,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 110,
    "classificacao": "14"
   },
   {
@@ -3483,7 +3612,7 @@
    "sinopse": "Super Wings leva as crianças em uma incrível viagem pela cultura de diferentes países a bordo do adorável aviãozinho Jett. Enquanto entrega pacotes para crianças na Europa, América, Japão ou Austrália, Jett vive uma série de aventuras e desafios.",
    "poster": "/gvHwUZOivDtwCUB48Wdnx5BO2Vp.jpg",
    "trailer": null,
-   "popularidade": 83.8501,
+   "popularidade": 77.2083,
    "plataformas": [
     {
      "id": 8,
@@ -3508,6 +3637,32 @@
    ]
   },
   {
+   "id": "filme-1377237",
+   "tmdb": 1377237,
+   "imdb": "tt31349844",
+   "tipo": "filme",
+   "titulo": "Três Horas Para Viver",
+   "original": "Runner",
+   "data": "2026-12-18",
+   "semana": "2026-w51",
+   "segunda": "2026-12-14",
+   "generos": [
+    "Ação",
+    "Comédia",
+    "Thriller"
+   ],
+   "nota": 8.1,
+   "votos": 953,
+   "sinopse": "Um transportador de elite embarca em uma missão urgente: entregar um órgão vital para salvar a vida de uma garotinha de sete anos. O que parecia ser uma tarefa objetiva logo se transforma em uma corrida frenética contra o tempo quando uma perigosa organização criminosa entra em cena para impedir o sucesso da entrega.",
+   "poster": "/vzb3bKOFtciIVSEIsLOZH4uJfxN.jpg",
+   "trailer": "B6Z9MM1LhEA",
+   "popularidade": 20.8092,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 98,
+   "classificacao": "16"
+  },
+  {
    "id": "filme-940009",
    "tmdb": 940009,
    "imdb": "tt18270542",
@@ -3528,37 +3683,11 @@
    "sinopse": "Em Metropia, uma cidade gigantesca em um futuro alternativo imaginado a partir de 1939, o detetive particular Raymond Gunn envolve-se em um caso que reúne alienígenas, assassinatos e uma estrela multimídia chamada Venus Nova.",
    "poster": "/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
    "trailer": "oAmCTknTA6I",
-   "popularidade": 22.6616,
+   "popularidade": 19.5189,
    "plataformas": [],
    "justwatch": null,
    "duracao": 119,
    "classificacao": "12"
-  },
-  {
-   "id": "filme-1377237",
-   "tmdb": 1377237,
-   "imdb": "tt31349844",
-   "tipo": "filme",
-   "titulo": "Três Horas Para Viver",
-   "original": "Runner",
-   "data": "2026-12-18",
-   "semana": "2026-w51",
-   "segunda": "2026-12-14",
-   "generos": [
-    "Ação",
-    "Comédia",
-    "Thriller"
-   ],
-   "nota": 8.1,
-   "votos": 950,
-   "sinopse": "Um transportador de elite embarca em uma missão urgente: entregar um órgão vital para salvar a vida de uma garotinha de sete anos. O que parecia ser uma tarefa objetiva logo se transforma em uma corrida frenética contra o tempo quando uma perigosa organização criminosa entra em cena para impedir o sucesso da entrega.",
-   "poster": "/vzb3bKOFtciIVSEIsLOZH4uJfxN.jpg",
-   "trailer": "B6Z9MM1LhEA",
-   "popularidade": 20.7702,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 98,
-   "classificacao": "16"
   },
   {
    "id": "serie-209504",
@@ -3579,7 +3708,7 @@
    "sinopse": "Um músico vai para uma ilha pitoresca com a tarefa de comandar um festival de música e acaba se envolvendo com a vida e os problemas dos moradores do local.",
    "poster": "/wH1gQp1xyR7ripxEIdPsOBlzUXP.jpg",
    "trailer": "RcmHsuZ9v1Y",
-   "popularidade": 8.8742,
+   "popularidade": 8.6571,
    "plataformas": [
     {
      "id": 8,
@@ -3615,7 +3744,7 @@
    "sinopse": "O gângster de Nova Orleans, Russell Lee Washington Jr., chega a Frisco, no Texas, onde transforma pequenos golpes em um grande negócio, com a ajuda de um protegido ambicioso, um motorista leal e uma rede crescente de parceiros excêntricos.",
    "poster": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
    "trailer": "s3EPaBCzwXM",
-   "popularidade": 8.4051,
+   "popularidade": 8.6166,
    "plataformas": [
     {
      "id": null,
@@ -3685,7 +3814,7 @@
    "sinopse": "Na primeira temporada, dez comediantes: Silvia Abril, Edu Soto, Yolanda Ramos, Mario Vaquerizo, El Monaguillo, David Fernández, Arévalo, Rossy de Palma, Paco Collado e Carolina Noriega se enfrentam por seis horas tentando fazer os adversários rirem, enquanto mantêm a cara séria. A competição é comandada por um apresentador excepcional, Santiago Segura, com a ajuda de Xavier Deltell.",
    "poster": "/zpa6hsmcErWfEtrIseGkReAFB7G.jpg",
    "trailer": null,
-   "popularidade": 3.565,
+   "popularidade": 3.4573,
    "plataformas": [
     {
      "id": 119,
@@ -3718,7 +3847,7 @@
    "sinopse": "O acidente aéreo nos Andes em 1972 foi só o começo. Neste documentário, sobreviventes e familiares das vítimas revelam a realidade da tragédia após o resgate.",
    "poster": "/mI0LygMjn0ke4tZi3kpgJiqaxGW.jpg",
    "trailer": null,
-   "popularidade": 2.2975,
+   "popularidade": 2.1957,
    "plataformas": [
     {
      "id": null,
@@ -3753,7 +3882,7 @@
    "sinopse": "Em uma empresa de alimentação sustentável situada em Londres, dois amigos sem grana se metem em altas confusões para ter sucesso na carreira e encontrar o amor.",
    "poster": "/jbLrXQiw8HBZ7x3gzNWOZLPuY1v.jpg",
    "trailer": null,
-   "popularidade": 1.5989,
+   "popularidade": 1.747,
    "plataformas": [
     {
      "id": null,
@@ -3788,7 +3917,7 @@
    "sinopse": "",
    "poster": "/9wukIvreiCuiKJU4mV59WUQ8pTj.jpg",
    "trailer": null,
-   "popularidade": 1.0554,
+   "popularidade": 0.9999,
    "plataformas": [
     {
      "id": null,
@@ -3802,40 +3931,6 @@
    "temporada": 1,
    "canais": [
     "Prime Video"
-   ]
-  },
-  {
-   "id": "serie-344510",
-   "tmdb": 344510,
-   "imdb": "tt51593681",
-   "tipo": "serie",
-   "titulo": "O Segredo de Um Milhão de Dólares: México",
-   "original": "Secreto Millonario",
-   "data": "2026-12-18",
-   "semana": "2026-w51",
-   "segunda": "2026-12-14",
-   "generos": [
-    "Reality"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "Nesta competição acirrada, 12 participantes precisam descobrir quem é o milionário escondido entre eles e fugir da eliminação para ficar com o dinheiro e vencer o jogo.",
-   "poster": "/cN26jthgkprVTUOtoQsafuhnQQ7.jpg",
-   "trailer": null,
-   "popularidade": 1.005,
-   "plataformas": [
-    {
-     "id": null,
-     "nome": "Netflix",
-     "logo": null,
-     "tipo": "assinatura",
-     "inferido": true
-    }
-   ],
-   "justwatch": null,
-   "temporada": 1,
-   "canais": [
-    "Netflix"
    ]
   },
   {
@@ -3873,6 +3968,72 @@
    ]
   },
   {
+   "id": "serie-342320",
+   "tmdb": 342320,
+   "imdb": null,
+   "tipo": "serie",
+   "titulo": "Les caméras cachées de François Damiens",
+   "original": null,
+   "data": "2026-12-18",
+   "semana": "2026-w51",
+   "segunda": "2026-12-14",
+   "generos": [],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "",
+   "poster": null,
+   "trailer": null,
+   "popularidade": 0.8269,
+   "plataformas": [
+    {
+     "id": null,
+     "nome": "Netflix",
+     "logo": null,
+     "tipo": "assinatura",
+     "inferido": true
+    }
+   ],
+   "justwatch": null,
+   "temporada": 1,
+   "canais": [
+    "Netflix"
+   ]
+  },
+  {
+   "id": "serie-344510",
+   "tmdb": 344510,
+   "imdb": "tt51593681",
+   "tipo": "serie",
+   "titulo": "O Segredo de Um Milhão de Dólares: México",
+   "original": "Secreto Millonario",
+   "data": "2026-12-18",
+   "semana": "2026-w51",
+   "segunda": "2026-12-14",
+   "generos": [
+    "Reality"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "Nesta competição acirrada, 12 participantes precisam descobrir quem é o milionário escondido entre eles e fugir da eliminação para ficar com o dinheiro e vencer o jogo.",
+   "poster": "/cN26jthgkprVTUOtoQsafuhnQQ7.jpg",
+   "trailer": null,
+   "popularidade": 0.8009,
+   "plataformas": [
+    {
+     "id": null,
+     "nome": "Netflix",
+     "logo": null,
+     "tipo": "assinatura",
+     "inferido": true
+    }
+   ],
+   "justwatch": null,
+   "temporada": 1,
+   "canais": [
+    "Netflix"
+   ]
+  },
+  {
    "id": "filme-1861774",
    "tmdb": 1861774,
    "imdb": "tt52718300",
@@ -3890,7 +4051,7 @@
    "sinopse": "Quando o Mundo Para é um documentário épico, uma jornada emocionante pelo maior evento esportivo do planeta: a Copa do Mundo da FIFA de 2026. Dos três países-sede a todos os cantos do mundo, o filme captura a paixão universal pelo futebol e revela por que ele é muito mais que um jogo. Uma experiência cinematográfica de tirar o fôlego que mergulha o público no poder extraordinário do futebol.",
    "poster": "/9NDk9wuvPjwXxB9oKS57t7MZbo9.jpg",
    "trailer": null,
-   "popularidade": 0.8903,
+   "popularidade": 0.7372,
    "plataformas": [],
    "justwatch": null,
    "duracao": 92,
@@ -3914,39 +4075,7 @@
    "sinopse": "Neste reality, o astro Nick Cannon revela os bastidores e as polêmicas da criação compartilhada com as seis mães de seus 12 filhos e filhas.",
    "poster": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
    "trailer": null,
-   "popularidade": 0.8263,
-   "plataformas": [
-    {
-     "id": null,
-     "nome": "Netflix",
-     "logo": null,
-     "tipo": "assinatura",
-     "inferido": true
-    }
-   ],
-   "justwatch": null,
-   "temporada": 1,
-   "canais": [
-    "Netflix"
-   ]
-  },
-  {
-   "id": "serie-342320",
-   "tmdb": 342320,
-   "imdb": null,
-   "tipo": "serie",
-   "titulo": "Les caméras cachées de François Damiens",
-   "original": null,
-   "data": "2026-12-18",
-   "semana": "2026-w51",
-   "segunda": "2026-12-14",
-   "generos": [],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "",
-   "poster": null,
-   "trailer": null,
-   "popularidade": 0.7822,
+   "popularidade": 0.6548,
    "plataformas": [
     {
      "id": null,
@@ -3982,7 +4111,7 @@
    "sinopse": "Em um final de tarde, uma mulher recebe uma visita.",
    "poster": "/ib0ij1ZQwoVEfnQQAgHNW8RdPaG.jpg",
    "trailer": null,
-   "popularidade": 0.6385,
+   "popularidade": 0.6049,
    "plataformas": [],
    "justwatch": null,
    "duracao": 20,
@@ -4023,31 +4152,6 @@
    ]
   },
   {
-   "id": "filme-1749065",
-   "tmdb": 1749065,
-   "imdb": null,
-   "tipo": "filme",
-   "titulo": "Meta(fora)ndo",
-   "original": null,
-   "data": "2026-12-18",
-   "semana": "2026-w51",
-   "segunda": "2026-12-14",
-   "generos": [
-    "Comédia",
-    "Drama"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "Um jovem é simplesmente viciado em tentar adivinhar o que as outras pessoas estão conversando, o problema é que ele nunca acerta...",
-   "poster": "/dYJAMbJ6ibvoaY8YL5A9MJypD0z.jpg",
-   "trailer": null,
-   "popularidade": 0.0694,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 18,
-   "classificacao": "12"
-  },
-  {
    "id": "serie-6480",
    "tmdb": 6480,
    "imdb": "tt0369117",
@@ -4066,7 +4170,7 @@
    "sinopse": "Esta série relata os desafios enfrentados pelos compradores de um imóvel. Cada episódio acompanha a jornada de indivíduos, casais e famílias que procuram uma nova casa para morar. Eles aprendem a selecionar imóveis e a reconhecer se uma casa é adequada ou não às suas necessidades, em uma experiência emocionante e repleta de aprendizados.",
    "poster": "/e8AgoOQ7nsb5BL6HcSZIF2g2HT3.jpg",
    "trailer": null,
-   "popularidade": 8.1179,
+   "popularidade": 8.4624,
    "plataformas": [
     {
      "id": 1899,
@@ -4080,6 +4184,35 @@
    "canais": [
     "HGTV"
    ]
+  },
+  {
+   "id": "filme-1877917",
+   "tmdb": 1877917,
+   "imdb": null,
+   "tipo": "filme",
+   "titulo": "O Quarto Rei Mago",
+   "original": null,
+   "data": "2026-12-20",
+   "semana": "2026-w51",
+   "segunda": "2026-12-14",
+   "generos": [],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "A animação acompanha Artaban, um mago da Pérsia que parte em busca de Jesus guiado por uma estrela.",
+   "poster": "/z3vM0mxVJuEMkISuLJKIIqSCYNF.jpg",
+   "trailer": null,
+   "popularidade": 0.5958,
+   "plataformas": [
+    {
+     "id": 499,
+     "nome": "Oldflix",
+     "logo": "/86Ja8MBdaS8Fkjsegy3fQsUgNMu.png",
+     "tipo": "assinatura"
+    }
+   ],
+   "justwatch": "https://www.themoviedb.org/movie/1877917-o-quarto-rei-mago/watch?locale=BR",
+   "duracao": null,
+   "classificacao": "L"
   },
   {
    "id": "cinema-196023",
@@ -4129,33 +4262,11 @@
    "sinopse": "Com o fim dos anos escolares, o Coven luta para preservar suas amizades para além da seita, enquanto segredos enterrados vêm à tona, confundindo os limites entre verdade e mentira à medida que o passado os alcança.",
    "poster": "/oQ4E0NfhpI0R6tuSmfK9uXnjh6f.jpg",
    "trailer": null,
-   "popularidade": 0.3345,
+   "popularidade": 0.2557,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
    "classificacao": "16"
-  },
-  {
-   "id": "filme-1877917",
-   "tmdb": 1877917,
-   "imdb": null,
-   "tipo": "filme",
-   "titulo": "O Quarto Rei Mago",
-   "original": null,
-   "data": "2026-12-20",
-   "semana": "2026-w51",
-   "segunda": "2026-12-14",
-   "generos": [],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "A animação acompanha Artaban, um mago da Pérsia que parte em busca de Jesus guiado por uma estrela.",
-   "poster": "/z3vM0mxVJuEMkISuLJKIIqSCYNF.jpg",
-   "trailer": null,
-   "popularidade": 0.097,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": null,
-   "classificacao": "L"
   },
   {
    "id": "serie-342075",
@@ -4177,7 +4288,7 @@
    "sinopse": "A empolgação toma conta do Colégio Night Raven com o próximo Torneio Intercasas de Disco-Mágico, e Leona Kingscholar, monitor da Casa Savanaclaw, está determinado a vencer a qualquer custo. Enquanto isso, uma série de acidentes misteriosos começa a atingir os estudantes. A pedido do grão-mago, Yu e Grim investigam o caso e acabam descobrindo uma verdade chocante.",
    "poster": "/daxNuL1MW3rNYhq8OO10AjwEvT9.jpg",
    "trailer": null,
-   "popularidade": 2.6349,
+   "popularidade": 2.638,
    "plataformas": [
     {
      "id": null,
@@ -4211,7 +4322,7 @@
    "sinopse": "No Pantanal, a onça-pintada Patrícia precisa proteger sua família de ameaças naturais e humanas que colocam seu lar em risco neste documentário sobre a vida selvagem.",
    "poster": "/bx23rldO3MwXvouP337iuzSJIpf.jpg",
    "trailer": null,
-   "popularidade": 0.4249,
+   "popularidade": 0.3999,
    "plataformas": [],
    "justwatch": null,
    "duracao": 75,
@@ -4252,6 +4363,41 @@
    "classificacao": "16"
   },
   {
+   "id": "serie-136342",
+   "tmdb": 136342,
+   "imdb": "tt28306749",
+   "tipo": "serie",
+   "titulo": "Disney Twisted-Wonderland: A Série - O Episódio de Heartslabyul",
+   "original": "ディズニー ツイステッドワンダーランド ザ アニメーション",
+   "data": "2026-12-23",
+   "semana": "2026-w52",
+   "segunda": "2026-12-21",
+   "generos": [
+    "Animação",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "nota": 8.2,
+   "votos": 70,
+   "sinopse": "O estudante Yuken é transportado de repente para o mundo mágico e encantado de Twisted Wonderland. Agora ele terá que lidar com monstros, excêntricos aprendizes de magos e situações misteriosas, e tudo isso sem ter magia. Será que o Yu conseguirá voltar para o mundo dele?",
+   "poster": "/nqrPLxtgjDZjIqXKGqSUuNs4F7D.jpg",
+   "trailer": "ln2sbYZzG6E",
+   "popularidade": 7.8954,
+   "plataformas": [
+    {
+     "id": 337,
+     "nome": "Disney Plus",
+     "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+     "tipo": "assinatura"
+    }
+   ],
+   "justwatch": "https://www.themoviedb.org/tv/136342-deizuni-tsuisutetdowandarando-za-animeshiyon/watch?locale=BR",
+   "temporada": 2,
+   "canais": [
+    "Disney+"
+   ]
+  },
+  {
    "id": "filme-1341138",
    "tmdb": 1341138,
    "imdb": "tt33305867",
@@ -4269,7 +4415,7 @@
    "sinopse": "Três amigas planejam um fim de semana de descanso em um spa de luxo, mas tudo sai do controle quando a integrante mais imprevisível do grupo aparece sem avisar. Entre massagens, bebidas e decisões duvidosas, o que era para ser uma escapada relaxante se transforma no fim de semana mais caótico e divertido de suas vidas.",
    "poster": "/kjYD7jrrkyrPo3ITTQFMjLH2OOI.jpg",
    "trailer": "AhsA9ZqRAXQ",
-   "popularidade": 5.7837,
+   "popularidade": 5.8489,
    "plataformas": [
     {
      "id": 2,
@@ -4306,7 +4452,7 @@
    "sinopse": "Duas décadas depois da última troca de corpos, Cláudio e Helena vivem uma nova fase da vida ao lado da filha Bia, agora adulta e casada com Aquiles. Tudo parece em equilíbrio até que uma situação inesperada abala a dinâmica da família e coloca as relações à prova. Quando o raio parece cair mais uma vez no mesmo lugar, a família toda é levada a aprender a se colocar no lugar do outro, de um jeito bem literal.",
    "poster": "/sudM1v7QIBplgYGexydNv7ZMLxr.jpg",
    "trailer": null,
-   "popularidade": 1.0605,
+   "popularidade": 1.2528,
    "plataformas": [],
    "justwatch": null,
    "duracao": 92,
@@ -4356,7 +4502,7 @@
    "sinopse": "Novas paixões, novas roupas... Nova Emily? Uma impetuosa especialista em marketing conquista o emprego dos sonhos em Paris, ganhando independência na vida e no amor.",
    "poster": "/m1IoMBaQaYQPCRIpsH60XXxx7Vl.jpg",
    "trailer": "lptctjAT-Mk",
-   "popularidade": 43.0791,
+   "popularidade": 40.3915,
    "plataformas": [
     {
      "id": 8,
@@ -4390,7 +4536,7 @@
    "sinopse": "Adyr, uma brilhante cientista que trabalha em uma universidade pública no Rio de Janeiro, desenvolve pesquisas de ponta com psicodélicos para tratar o alcoolismo, a doença que matou seu marido. Quando ela se torna alvo de um grupo interessado em se apropriar de seu trabalho, Adyr precisa lutar para concluir sua pesquisa e para proteger sua vida e a de seu filho, Tom.",
    "poster": "/ApJjwvubKHDxWNh2PcCv2EO5yxQ.jpg",
    "trailer": null,
-   "popularidade": 1.1499,
+   "popularidade": 1.0209,
    "plataformas": [],
    "justwatch": null,
    "duracao": 95,
@@ -4415,7 +4561,7 @@
    "sinopse": "Cinco jovens mulheres, todas chamadas Júlia, encaram verdades profundas quando suas mensagens mais íntimas se tornam públicas.",
    "poster": "/fJVkyK2BH91LXyr1b4fX0E39g7S.jpg",
    "trailer": null,
-   "popularidade": 0.4699,
+   "popularidade": 0.4579,
    "plataformas": [],
    "justwatch": null,
    "duracao": 105,
@@ -4440,7 +4586,7 @@
    "sinopse": "Maya Hart, uma cantora arrogante e em decadência, aceita uma estranha e irrecusável proposta para salvar sua carreira. O que ela não imaginava era que quinze dias em sua cidade natal a fariam reencontrar um amor do passado e embarcar em uma jornada capaz de transformar sua vida para sempre.  Uma comédia romântica cristã sobre fé, amor e recomeços.",
    "poster": "/bydKrBEEGcuNaQp41Ra2Dm3qpgC.jpg",
    "trailer": null,
-   "popularidade": 0.7331,
+   "popularidade": 0.4277,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -4466,7 +4612,7 @@
    "sinopse": "Alvo de uma investigação interna, uma policial de Estocolmo decide descansar numa região conhecida pelo esqui. Até que o desaparecimento de uma garota acaba com essa paz.",
    "poster": "/gCdbDRYwSeKoLbaDSvcum6fl3zv.jpg",
    "trailer": "BY7ChjDm0GY",
-   "popularidade": 6.7254,
+   "popularidade": 6.2567,
    "plataformas": [
     {
      "id": 8,
@@ -4499,7 +4645,7 @@
    "sinopse": "",
    "poster": null,
    "trailer": null,
-   "popularidade": 0.6,
+   "popularidade": 0.5417,
    "plataformas": [
     {
      "id": 1899,
@@ -4530,7 +4676,7 @@
    "sinopse": "Na noite de 13 de novembro de 2022, quatro estudantes universitários foram brutalmente assassinados em uma casa fora do campus, na tranquila cidade universitária de Moscow, Idaho. Com acesso exclusivo e íntimo às pessoas mais próximas das vítimas, Uma Noite em Idaho: Os Assassinatos na Faculdade explora os desdobramentos emocionais dessa tragédia estadunidense e suas consequências contínuas.",
    "poster": "/74KGPlhyBM7AUfYQJ9VWB2sifpu.jpg",
    "trailer": "Ro_qTgaXCPk",
-   "popularidade": 2.7559,
+   "popularidade": 2.4957,
    "plataformas": [
     {
      "id": 119,
@@ -4564,7 +4710,7 @@
    "sinopse": "",
    "poster": "/dJOpHxfczSH3uYK4wC9HsHyIBpN.jpg",
    "trailer": null,
-   "popularidade": 1.6289,
+   "popularidade": 1.7926,
    "plataformas": [
     {
      "id": null,
@@ -4599,7 +4745,7 @@
    "sinopse": "Drogas entregues na porta de casa em apenas 30 minutos. Descubra a dura realidade da alarmante crise de drogas na Coreia do Sul nesta série documental perturbadora.",
    "poster": "/tfPRtC8ttsQ1QyRYPko9Vgmroe6.jpg",
    "trailer": "YB9htITt684",
-   "popularidade": 0.915,
+   "popularidade": 1.0906,
    "plataformas": [
     {
      "id": null,
@@ -4712,7 +4858,7 @@
    "sinopse": "Dez solteiros atraentes curtem um retiro em um paraíso tropical. Mas para ganhar uma bolada em dinheiro, eles vão precisar resistir às tentações carnais.",
    "poster": "/5R1TUuMrf8AConXBbWac9SuYghO.jpg",
    "trailer": "mXUcnZkw_kM",
-   "popularidade": 5.6196,
+   "popularidade": 4.7889,
    "plataformas": [
     {
      "id": 8,
@@ -4745,7 +4891,7 @@
    "sinopse": "Gravado durante uma noite chuvosa, pós primeiro turno das eleições brasileiras.",
    "poster": "/sHrmHcaGGcherzZYs3bJDFPm4r6.jpg",
    "trailer": null,
-   "popularidade": 0.0441,
+   "popularidade": 0.0291,
    "plataformas": [],
    "justwatch": null,
    "duracao": 6,
@@ -4769,7 +4915,7 @@
    "sinopse": "",
    "poster": "/oJBXoZZLVOeAAO5ifwSVEJJTXsr.jpg",
    "trailer": null,
-   "popularidade": 13.8634,
+   "popularidade": 14.3345,
    "plataformas": [
     {
      "id": null,
@@ -4805,7 +4951,7 @@
    "sinopse": "",
    "poster": "/hufdi1NnrWe64GZTx9CdKNuTjax.jpg",
    "trailer": "HejGqY39nds",
-   "popularidade": 3.604,
+   "popularidade": 3.5782,
    "plataformas": [
     {
      "id": null,
@@ -4893,7 +5039,7 @@
    "sinopse": "",
    "poster": "/cjHQIU1UiM6O1bs8ALjOdjDvZwO.jpg",
    "trailer": null,
-   "popularidade": 0.3689,
+   "popularidade": 0.3714,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -4951,7 +5097,8 @@
     "Aventura",
     "Animação",
     "Comédia",
-    "Família"
+    "Família",
+    "Ficção científica"
    ],
    "nota": null,
    "votos": 0,
@@ -4963,39 +5110,6 @@
    "justwatch": null,
    "duracao": 96,
    "classificacao": "L"
-  },
-  {
-   "id": "serie-215307",
-   "tmdb": 215307,
-   "imdb": "tt23743442",
-   "tipo": "serie",
-   "titulo": "The Traitors (UK)",
-   "original": "The Traitors",
-   "data": "2027-01-01",
-   "semana": "2026-w53",
-   "segunda": "2026-12-28",
-   "generos": [
-    "Reality"
-   ],
-   "nota": 7.3,
-   "votos": 67,
-   "sinopse": "Essa é uma competição de suspense psicológico de tirar o fôlego, onde 22 estranhos jogam o jogo definitivo de descobertas, traição e confiança, na esperança de ganhar até £120.000.",
-   "poster": "/6KeLm8fSqBgK0lRNXorwlmcf6j2.jpg",
-   "trailer": "RMNVQuNqmqc",
-   "popularidade": 11.539,
-   "plataformas": [
-    {
-     "id": 1889,
-     "nome": "Universal+ Amazon Channel",
-     "logo": "/j3Q750FwRyIejO5MrNu25Kia57.png",
-     "tipo": "assinatura"
-    }
-   ],
-   "justwatch": "https://www.themoviedb.org/tv/215307-the-traitors/watch?locale=BR",
-   "temporada": 5,
-   "canais": [
-    "BBC One"
-   ]
   },
   {
    "id": "serie-243200",
@@ -5015,7 +5129,7 @@
    "sinopse": "O veterinário pobretão Antón arruma emprego em uma pet shop chique e deixa de tratar animais de fazenda para dar petiscos premium a bichinhos mimados.",
    "poster": "/5MGDcHyLLtrnv1v3vMaoJ8sMj7p.jpg",
    "trailer": "UQI8Ac7OJEA",
-   "popularidade": 7.9636,
+   "popularidade": 6.5708,
    "plataformas": [
     {
      "id": 8,
@@ -5082,41 +5196,7 @@
    "sinopse": "Após um trágico acidente, um homem desesperado recorre ao irmão gêmeo distante e à cunhada, desencadeando uma série de acontecimentos devastadores.",
    "poster": "/3CLcxocShDRiUk2X2HXzjLd7XYF.jpg",
    "trailer": "OCdw-QVXUbU",
-   "popularidade": 4.6248,
-   "plataformas": [
-    {
-     "id": null,
-     "nome": "Netflix",
-     "logo": null,
-     "tipo": "assinatura",
-     "inferido": true
-    }
-   ],
-   "justwatch": null,
-   "temporada": 1,
-   "canais": [
-    "Netflix"
-   ]
-  },
-  {
-   "id": "serie-344580",
-   "tmdb": 344580,
-   "imdb": "tt37961042",
-   "tipo": "serie",
-   "titulo": "Mark Rober: Escola de Inventores",
-   "original": "Mark Rober's SCHOOLED!",
-   "data": "2027-01-01",
-   "semana": "2026-w53",
-   "segunda": "2026-12-28",
-   "generos": [
-    "Reality"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "",
-   "poster": "/c4uU7b8KPDh2xkSvHqzh0izUfYO.jpg",
-   "trailer": "pJ6gLdpL8lM",
-   "popularidade": 3.1138,
+   "popularidade": 4.6652,
    "plataformas": [
     {
      "id": null,
@@ -5150,7 +5230,7 @@
    "sinopse": "Um grupo de italianos e italianas atraentes chega ao paraíso, já prontos para festa. Só que, para ganhar o grande prêmio, terão que abrir mão do que mais gostam: o sexo.",
    "poster": "/1nBoQLJBOj5IMPqdfyQPAw7h1pn.jpg",
    "trailer": "ySuH9sAsVLA",
-   "popularidade": 2.7928,
+   "popularidade": 3.2903,
    "plataformas": [
     {
      "id": 8,
@@ -5161,6 +5241,40 @@
    ],
    "justwatch": "https://www.themoviedb.org/tv/286867-too-hot-to-handle-italia/watch?locale=BR",
    "temporada": 2,
+   "canais": [
+    "Netflix"
+   ]
+  },
+  {
+   "id": "serie-344580",
+   "tmdb": 344580,
+   "imdb": "tt37961042",
+   "tipo": "serie",
+   "titulo": "Mark Rober: Escola de Inventores",
+   "original": "Mark Rober's SCHOOLED!",
+   "data": "2027-01-01",
+   "semana": "2026-w53",
+   "segunda": "2026-12-28",
+   "generos": [
+    "Reality"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "",
+   "poster": "/c4uU7b8KPDh2xkSvHqzh0izUfYO.jpg",
+   "trailer": "pJ6gLdpL8lM",
+   "popularidade": 3.0682,
+   "plataformas": [
+    {
+     "id": null,
+     "nome": "Netflix",
+     "logo": null,
+     "tipo": "assinatura",
+     "inferido": true
+    }
+   ],
+   "justwatch": null,
+   "temporada": 1,
    "canais": [
     "Netflix"
    ]
@@ -5190,6 +5304,40 @@
    "classificacao": "18"
   },
   {
+   "id": "serie-339319",
+   "tmdb": 339319,
+   "imdb": null,
+   "tipo": "serie",
+   "titulo": "Las reglas del boxeador",
+   "original": null,
+   "data": "2027-01-01",
+   "semana": "2026-w53",
+   "segunda": "2026-12-28",
+   "generos": [
+    "Drama"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "",
+   "poster": "/4FbRZYa8GBJ0SnrS0iNNzYNUlLl.jpg",
+   "trailer": null,
+   "popularidade": 0.6173,
+   "plataformas": [
+    {
+     "id": null,
+     "nome": "Disney Plus",
+     "logo": null,
+     "tipo": "assinatura",
+     "inferido": true
+    }
+   ],
+   "justwatch": null,
+   "temporada": 1,
+   "canais": [
+    "Disney+"
+   ]
+  },
+  {
    "id": "cinema-1280623",
    "tmdb": 1280623,
    "imdb": "tt32219564",
@@ -5209,68 +5357,10 @@
    "sinopse": "A história segue uma jovem grávida que, ao visitar sua mãe adoecida, se vê presa em um redemoinho de eventos sobrenaturais e segredos sombrios que a ligam ao passado misterioso da antiga residência.",
    "poster": "/oY2YeqBk1eBXOh0peuXxnz51wBL.jpg",
    "trailer": null,
-   "popularidade": 0.5824,
+   "popularidade": 0.5455,
    "plataformas": [],
    "justwatch": null,
    "duracao": 85,
-   "classificacao": "16"
-  },
-  {
-   "id": "serie-339319",
-   "tmdb": 339319,
-   "imdb": null,
-   "tipo": "serie",
-   "titulo": "Las reglas del boxeador",
-   "original": null,
-   "data": "2027-01-01",
-   "semana": "2026-w53",
-   "segunda": "2026-12-28",
-   "generos": [
-    "Drama"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "",
-   "poster": null,
-   "trailer": null,
-   "popularidade": 0.5255,
-   "plataformas": [
-    {
-     "id": null,
-     "nome": "Disney Plus",
-     "logo": null,
-     "tipo": "assinatura",
-     "inferido": true
-    }
-   ],
-   "justwatch": null,
-   "temporada": 1,
-   "canais": [
-    "Disney+"
-   ]
-  },
-  {
-   "id": "filme-1863395",
-   "tmdb": 1863395,
-   "imdb": null,
-   "tipo": "filme",
-   "titulo": "BOM DIA, CINEMA",
-   "original": null,
-   "data": "2027-01-01",
-   "semana": "2026-w53",
-   "segunda": "2026-12-28",
-   "generos": [
-    "Documentário"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "",
-   "poster": "/oqBlIGvZDeLxIUOzXjbp24lzpA0.jpg",
-   "trailer": null,
-   "popularidade": 0.454,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 15,
    "classificacao": "16"
   },
   {
@@ -5292,7 +5382,7 @@
    "sinopse": "Um homem, uma estrela do cinema e um vinho seco para um último brinde.",
    "poster": "/mlFZbvf8oLjHzbfQ2z4F7ZbMXlO.jpg",
    "trailer": null,
-   "popularidade": 0.3125,
+   "popularidade": 0.3226,
    "plataformas": [],
    "justwatch": null,
    "duracao": 12,
@@ -5343,7 +5433,7 @@
    "sinopse": "",
    "poster": "/hn9ytbmRFkXAgObRplJwSXBuRqx.jpg",
    "trailer": null,
-   "popularidade": 0.1863,
+   "popularidade": 0.1819,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -5365,7 +5455,7 @@
    "sinopse": "",
    "poster": null,
    "trailer": null,
-   "popularidade": 0.048,
+   "popularidade": 0.0361,
    "plataformas": [
     {
      "id": 167,
@@ -5377,6 +5467,28 @@
    "justwatch": "https://www.themoviedb.org/tv/338239-bad-blood/watch?locale=BR",
    "temporada": 1,
    "canais": []
+  },
+  {
+   "id": "cinema-1881050",
+   "tmdb": 1881050,
+   "imdb": null,
+   "tipo": "cinema",
+   "titulo": "Máquina Abdutora",
+   "original": null,
+   "data": "2027-01-01",
+   "semana": "2026-w53",
+   "segunda": "2026-12-28",
+   "generos": [],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "Em Brasília, três rapazes desaparecem misteriosamente em uma mesma noite, no mesmo local. Inicia-se, então, uma busca por suas imagens.",
+   "poster": null,
+   "trailer": null,
+   "popularidade": 0,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 20,
+   "classificacao": null
   },
   {
    "id": "serie-4656",
@@ -5396,7 +5508,7 @@
    "sinopse": "Esta série pioneira da WWE destaca mais de trinta anos de lutas inesquecíveis, momentos marcantes e episódios cheios de grandes estrelas.",
    "poster": "/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
    "trailer": "FVO6mUQMon8",
-   "popularidade": 315.3244,
+   "popularidade": 324.2454,
    "plataformas": [
     {
      "id": 8,
@@ -5433,7 +5545,7 @@
    "sinopse": "No início do século 20, Elizabeth Thatcher, uma jovem professora de família rica, recebe sua primeira designação em sala de aula em uma pequena cidade mineira.",
    "poster": "/uX8MenFl573lHXdT9Th4fddRFyv.jpg",
    "trailer": "48P1jc5tyTw",
-   "popularidade": 57.422,
+   "popularidade": 54.4362,
    "plataformas": [
     {
      "id": 1860,
@@ -5468,7 +5580,7 @@
    "sinopse": "WWE NXT é um programa de wrestling produzido pela World Wrestling Entertainment (WWE). Conta com jovens lutadores do território de desenvolvimento da WWE e profissionais.",
    "poster": "/9nLBX5Bf7PW4FAaWJLXpFFdeTlV.jpg",
    "trailer": null,
-   "popularidade": 137.2349,
+   "popularidade": 129.1117,
    "plataformas": [
     {
      "id": 8,
@@ -5509,7 +5621,7 @@
    "sinopse": "O agente especial Will Trent, do Departamento de Investigação da Georgia (GBI), foi abandonado ao nascer e passou por uma dura fase de amadurecimento no sobrecarregado sistema de assistência social de Atlanta. Mas agora, determinado a usar seu ponto de vista único para garantir que ninguém seja abandonado como ele, Will Trent tem a maior taxa de resolução de casos do GBI.",
    "poster": "/6Xgx6gO6nISLJfdsP2e5ougbdJa.jpg",
    "trailer": "Iy9PoT19ujk",
-   "popularidade": 73.037,
+   "popularidade": 65.8919,
    "plataformas": [
     {
      "id": 8,
@@ -5546,11 +5658,11 @@
     "Mistério"
    ],
    "nota": 8.2,
-   "votos": 739,
+   "votos": 740,
    "sinopse": "Morgan, uma mãe solteira com três filhos e uma mente excepcional, ajuda a resolver um crime insolúvel quando reorganiza algumas evidências durante seu turno como faxineira do departamento de polícia. Quando descobrem que ela tem um talento especial para colocar as coisas em ordem por causa de seu alto potencial intelectual, ela é contratada como consultora para trabalhar com um detetive experiente e fiel às regras, Karadec. Juntos, eles formam uma equipe incomum e imparável.",
    "poster": "/ziLlEnGLackecy13Al5Gn8LHJUI.jpg",
    "trailer": "B5Hn1higb_8",
-   "popularidade": 43.3004,
+   "popularidade": 42.9016,
    "plataformas": [
     {
      "id": 337,
@@ -5581,7 +5693,7 @@
     "Ficção científica"
    ],
    "nota": 7.5,
-   "votos": 568,
+   "votos": 571,
    "sinopse": "O homem mais poderoso do mundo embarca em uma missão frenética para provar que é o salvador da humanidade, antes que o desastre desencadeado por ele destrua tudo.",
    "poster": "/2qelG58fO3tOSPrDVzOW8hfxY3V.jpg",
    "trailer": "job8V254NAE",
@@ -5609,7 +5721,7 @@
    "sinopse": "A equipe do SUR celebra o Orgulho Gay com um carro alegórico chamativo; Jax quer colocar seu relacionamento com Stassi de volta no eixo, mas seu comportamento inadequado uma festa de aniversário pode ser a gota d'água.",
    "poster": "/qovZ9pIWArGLTOguUFIWPccErqW.jpg",
    "trailer": "vxuvhsip7W4",
-   "popularidade": 34.8536,
+   "popularidade": 32.1251,
    "plataformas": [
     {
      "id": 1889,
@@ -5642,7 +5754,7 @@
    "sinopse": "Oitenta cozinheiros desconhecidos, os \"Colheres Pretas\", enfrentam 20 chefs famosos, os \"Colheres Brancas\", em uma competição acirrada entre 100 participantes.",
    "poster": "/sFyYG8sS9c1P3lqRDxzIU1VsWc5.jpg",
    "trailer": "QNAEIuDf-rI",
-   "popularidade": 12.133,
+   "popularidade": 11.8237,
    "plataformas": [
     {
      "id": 8,
@@ -5677,7 +5789,7 @@
    "sinopse": "Um assassino de aluguel e uma vigarista de casamentos se lançam na batalha mais difícil do mundo pelo casamento! Gero é um jovem de um clã de assassinos de aluguel que existe há centenas de anos. Como alguém que nunca foi à escola e viveu lidando com o lado obscuro do negócio, ele se considera \"sem perspectivas com as mulheres\" e o casamento como \"algo que não é para ele\". No entanto, um dia, com medo de que sua linhagem se dissolva, os integrantes de seu clã avisam Gero que, se ele não se casar e não gerar um herdeiro, eles não terão escolha a não ser... forçar sua irmãzinha a fazer \"isso\".",
    "poster": "/bHCm3vz7Mg60wEO6HTm9g2g8IEH.jpg",
    "trailer": "t0Ruh2QBpqg",
-   "popularidade": 9.4327,
+   "popularidade": 9.2699,
    "plataformas": [
     {
      "id": 283,
@@ -5824,7 +5936,7 @@
    "sinopse": "Matt, um viúvo obstinado, é o proprietário de uma oficina de carros clássicos. Quando sua filha separada e seus filhos adolescentes chegam à sua casa, a verdadeira restauração começa.",
    "poster": "/7CGvzN6cjzOkmtoWqQdgEZRhQfy.jpg",
    "trailer": "bl6Ib5T_mBE",
-   "popularidade": 15.5292,
+   "popularidade": 14.7699,
    "plataformas": [
     {
      "id": 337,
@@ -5858,7 +5970,7 @@
    "sinopse": "Há 20 anos, Felix Carmichael é o líder intocável do mais temido império do crime da Grã-Bretanha. Porém, quando uma traição dentro de seu próprio grupo o leva à prisão, Felix arrisca tudo para se vingar e retomar seu trono.",
    "poster": "/bE2bvweqBSLkR8cBqrXtvpWliBo.jpg",
    "trailer": "70C764ig6I8",
-   "popularidade": 7.9058,
+   "popularidade": 7.6996,
    "plataformas": [
     {
      "id": null,
@@ -5872,39 +5984,6 @@
    "temporada": 1,
    "canais": [
     "Apple TV"
-   ]
-  },
-  {
-   "id": "serie-248172",
-   "tmdb": 248172,
-   "imdb": "tt27515995",
-   "tipo": "serie",
-   "titulo": "Baywatch",
-   "original": null,
-   "data": "2027-01-06",
-   "semana": "2027-w01",
-   "segunda": "2027-01-04",
-   "generos": [
-    "Drama"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "",
-   "poster": "/xScACnOUTiIpkKfQzwz0gjjejLP.jpg",
-   "trailer": "-9WoJ3d6WkY",
-   "popularidade": 5.4297,
-   "plataformas": [
-    {
-     "id": 119,
-     "nome": "Amazon Prime Video",
-     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
-     "tipo": "assinatura"
-    }
-   ],
-   "justwatch": "https://www.themoviedb.org/tv/248172-baywatch/watch?locale=BR",
-   "temporada": 1,
-   "canais": [
-    "FOX"
    ]
   },
   {
@@ -5927,7 +6006,7 @@
    "sinopse": "Gyeongseong, 1935. Um pintor é contratado para fazer o retrato de uma mulher fascinante. Conforme o tempo passa, a identidade dela vem à tona em meio a eventos misteriosos, e o artista se vê cada vez mais seduzido.",
    "poster": "/lCYoWlqg4h2ZN1kBz9cxXG7zrvC.jpg",
    "trailer": "VzxMhU5Cx0k",
-   "popularidade": 5.2223,
+   "popularidade": 6.5784,
    "plataformas": [
     {
      "id": null,
@@ -5941,6 +6020,39 @@
    "temporada": 1,
    "canais": [
     "Disney+"
+   ]
+  },
+  {
+   "id": "serie-248172",
+   "tmdb": 248172,
+   "imdb": "tt27515995",
+   "tipo": "serie",
+   "titulo": "Baywatch",
+   "original": null,
+   "data": "2027-01-06",
+   "semana": "2027-w01",
+   "segunda": "2027-01-04",
+   "generos": [
+    "Drama"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "",
+   "poster": "/xScACnOUTiIpkKfQzwz0gjjejLP.jpg",
+   "trailer": "-9WoJ3d6WkY",
+   "popularidade": 5.1768,
+   "plataformas": [
+    {
+     "id": 119,
+     "nome": "Amazon Prime Video",
+     "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+     "tipo": "assinatura"
+    }
+   ],
+   "justwatch": "https://www.themoviedb.org/tv/248172-baywatch/watch?locale=BR",
+   "temporada": 1,
+   "canais": [
+    "FOX"
    ]
   },
   {
@@ -5961,7 +6073,7 @@
    "sinopse": "Marta e Alberto decidem se mudar para Paraty em busca de tranquilidade e tempo a dois, mas veem seus planos mudarem quando os filhos adultos retornam ao lar, reconfigurando a dinâmica familiar.",
    "poster": "/rns8beAPsG8FQWx4SQwpJUJqTu0.jpg",
    "trailer": null,
-   "popularidade": 3.0031,
+   "popularidade": 2.8154,
    "plataformas": [
     {
      "id": null,
@@ -6055,7 +6167,7 @@
    "sinopse": "A equipe do Centro Médico de Emergência de Pittsburgh trabalha para salvar vidas em um departamento de emergência superlotado e carente de recursos.",
    "poster": "/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
    "trailer": "ufR_08V38sQ",
-   "popularidade": 62.1998,
+   "popularidade": 59.7625,
    "plataformas": [
     {
      "id": 1899,
@@ -6091,7 +6203,7 @@
    "sinopse": "Nossos heróis já escaparam das selvas de Jumanji antes, mas desta vez o jogo vem até nós. Jumanji se liberta do console, liberando o caos em nosso mundo.",
    "poster": "/AfkMmf0xkazKDgtFjN0mHcW4DYN.jpg",
    "trailer": "nIw1O3zvOfE",
-   "popularidade": 27.4033,
+   "popularidade": 27.9077,
    "plataformas": [],
    "justwatch": null,
    "duracao": 121,
@@ -6113,7 +6225,7 @@
     "Thriller"
    ],
    "nota": 7,
-   "votos": 88,
+   "votos": 99,
    "sinopse": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio boa demais para ser verdade, os dois se envolvem com o perigoso mundo da máfia russa, e os laços familiares começam a se romper, com consequências que mudam suas vidas para sempre.",
    "poster": "/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
    "trailer": "dUxQ3ltEEwU",
@@ -6175,60 +6287,10 @@
    "sinopse": "Ao ver a mãe idosa sofrendo de demência em estágio avançado, Amanda volta para Londres com a filha adolescente. Amanda e seu padrasto se encontram divididos por um conflito moral: Leslie ainda é capaz de tomar decisões críticas? Se não, quem seria seu novo responsável: o cônjuge, a filha ou uma instituição?",
    "poster": "/1cjodpelW7hTxpyDv3rNk3OW3ZG.jpg",
    "trailer": "AyYaNvtC2i0",
-   "popularidade": 2.9599,
+   "popularidade": 3.1717,
    "plataformas": [],
    "justwatch": null,
    "duracao": 121,
-   "classificacao": null
-  },
-  {
-   "id": "cinema-1454680",
-   "tmdb": 1454680,
-   "imdb": "tt39149806",
-   "tipo": "cinema",
-   "titulo": "Victor, como Hugo",
-   "original": "Victor comme tout le monde",
-   "data": "2027-01-07",
-   "semana": "2027-w01",
-   "segunda": "2027-01-04",
-   "generos": [
-    "Drama",
-    "Comédia"
-   ],
-   "nota": 6.1,
-   "votos": 39,
-   "sinopse": "Imbuído da essência de Victor Hugo, o ator Robert Zucchini busca seu lugar entre o palco e a vida. Todas as noites, ele lota teatros compartilhando seu amor pelas palavras, até o dia em que sua filha, que ele não viu crescer, reaparece...",
-   "poster": "/eQnsG3eFupvzgn6BWuCNAFqlgMT.jpg",
-   "trailer": "XQxxIeqOI10",
-   "popularidade": 1.8558,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 88,
-   "classificacao": null
-  },
-  {
-   "id": "cinema-1291712",
-   "tmdb": 1291712,
-   "imdb": "tt27811248",
-   "tipo": "cinema",
-   "titulo": "As Provadoras de Hitler",
-   "original": "Le assaggiatrici",
-   "data": "2027-01-07",
-   "semana": "2027-w01",
-   "segunda": "2027-01-04",
-   "generos": [
-    "Drama",
-    "História"
-   ],
-   "nota": 6.7,
-   "votos": 279,
-   "sinopse": "Outono de 1943, Segunda Guerra Mundial. Rosa, uma jovem forçada a fugir de Berlim por causa dos bombardeios, refugia-se na casa dos sogros enquanto o marido combate. Ela descobre que o vilarejo vizinho esconde a Toca do Lobo, um dos principais quartéis-generais nazistas, e é forçada pelas SS a servir como “provadora”, degustando as refeições de Hitler para evitar que ele seja envenenado.",
-   "poster": "/gEZil4ruWKPaZGCoo4uYxn7F0be.jpg",
-   "trailer": "DasVReZy2N8",
-   "popularidade": 1.4712,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 123,
    "classificacao": null
   },
   {
@@ -6252,10 +6314,60 @@
    "sinopse": "Miss Moxy, uma gata doméstica, se perde durante as férias e precisa encontrar o caminho de volta para casa com a ajuda das criaturas mais desprezíveis que um gato pode imaginar: um cachorro bobo e um pássaro velho. Durante a jornada, ela amplia sua visão de mundo e descobre o verdadeiro significado de amizade.",
    "poster": "/8YFuRsNOgDHB4hg5pdlDJJ3eM0q.jpg",
    "trailer": "AsMmKpKIvfk",
-   "popularidade": 1.4299,
+   "popularidade": 1.9247,
    "plataformas": [],
    "justwatch": null,
    "duracao": 88,
+   "classificacao": null
+  },
+  {
+   "id": "cinema-1454680",
+   "tmdb": 1454680,
+   "imdb": "tt39149806",
+   "tipo": "cinema",
+   "titulo": "Victor, como Hugo",
+   "original": "Victor comme tout le monde",
+   "data": "2027-01-07",
+   "semana": "2027-w01",
+   "segunda": "2027-01-04",
+   "generos": [
+    "Drama",
+    "Comédia"
+   ],
+   "nota": 6,
+   "votos": 40,
+   "sinopse": "Imbuído da essência de Victor Hugo, o ator Robert Zucchini busca seu lugar entre o palco e a vida. Todas as noites, ele lota teatros compartilhando seu amor pelas palavras, até o dia em que sua filha, que ele não viu crescer, reaparece...",
+   "poster": "/eQnsG3eFupvzgn6BWuCNAFqlgMT.jpg",
+   "trailer": "XQxxIeqOI10",
+   "popularidade": 1.8747,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 88,
+   "classificacao": null
+  },
+  {
+   "id": "cinema-1291712",
+   "tmdb": 1291712,
+   "imdb": "tt27811248",
+   "tipo": "cinema",
+   "titulo": "As Provadoras de Hitler",
+   "original": "Le assaggiatrici",
+   "data": "2027-01-07",
+   "semana": "2027-w01",
+   "segunda": "2027-01-04",
+   "generos": [
+    "Drama",
+    "História"
+   ],
+   "nota": 6.7,
+   "votos": 280,
+   "sinopse": "Outono de 1943, Segunda Guerra Mundial. Rosa, uma jovem forçada a fugir de Berlim por causa dos bombardeios, refugia-se na casa dos sogros enquanto o marido combate. Ela descobre que o vilarejo vizinho esconde a Toca do Lobo, um dos principais quartéis-generais nazistas, e é forçada pelas SS a servir como “provadora”, degustando as refeições de Hitler para evitar que ele seja envenenado.",
+   "poster": "/gEZil4ruWKPaZGCoo4uYxn7F0be.jpg",
+   "trailer": "DasVReZy2N8",
+   "popularidade": 1.4712,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 123,
    "classificacao": null
   },
   {
@@ -6276,7 +6388,7 @@
    "sinopse": "Dez jovens canadenses ousados invadem uma cidade de festas à beira de um lago na Colúmbia Britânica para seu primeiro verão de bebedeira, pegação e decisões ruins, enquanto obedecem à chefe icônica: a única e inigualável Snooki.",
    "poster": "/gItzF0zia8qMaAqniM6mhPgbbsl.jpg",
    "trailer": "MlTMqgas974",
-   "popularidade": 1.1525,
+   "popularidade": 1.0877,
    "plataformas": [
     {
      "id": 531,
@@ -6309,7 +6421,7 @@
    "sinopse": "Ambientado no Recife, cidade entrecortada por rios e manguezais, o filme acompanha Izaquiel, um jovem auxiliar de serviços gerais cuja busca noturna por encontros secretos no mangue o leva até Jeremias, um pescador intrigante e magnético. À medida que uma ameaça externa invade o lugar trazendo violência, os dois embarcam em uma jornada pelas profundezas do manguezal, onde realidade e mito se entrelaçam.",
    "poster": "/rQrDcFyTUdiYdXtNYWpQeeJG4aa.jpg",
    "trailer": null,
-   "popularidade": 0.721,
+   "popularidade": 0.8684,
    "plataformas": [],
    "justwatch": null,
    "duracao": 117,
@@ -6371,11 +6483,11 @@
     "História"
    ],
    "nota": 6.1,
-   "votos": 11,
+   "votos": 12,
    "sinopse": "Londres, 1969. Rupert Murdoch compra o decadente jornal The Sun e entrega ao editor Larry Lamb uma missão aparentemente impossível: tirar do Daily Mirror o posto de jornal mais vendido do país. À frente de uma equipe disposta a romper convenções, Lamb reinventa a linguagem do jornal para conquistar o público. Em meio a manchetes provocadoras e uma disputa feroz por leitores, nasce um novo modelo de imprensa, cujos efeitos se fariam sentir muito além das bancas.",
    "poster": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
    "trailer": "-IK_cCkRqfU",
-   "popularidade": 25.962,
+   "popularidade": 22.9571,
    "plataformas": [],
    "justwatch": null,
    "duracao": 116,
@@ -6399,7 +6511,7 @@
    "sinopse": "Os competidores enfrentam condições extremas na natureza enquanto suas famílias assistem por meio de uma transmissão ao vivo e podem decidir seu destino negociando o envio de suprimentos essenciais ou pressionando o botão \"Extrair\".",
    "poster": "/qSZiSeDSPmEtvKHb61NxzX7dSMf.jpg",
    "trailer": "3xnELnmTxlU",
-   "popularidade": 4.2628,
+   "popularidade": 4.5623,
    "plataformas": [
     {
      "id": 1899,
@@ -6501,7 +6613,7 @@
    "sinopse": "",
    "poster": "/bezR4xJzBIEbLfnX6YfL1AGodXZ.jpg",
    "trailer": null,
-   "popularidade": 0.8019,
+   "popularidade": 0.6652,
    "plataformas": [
     {
      "id": null,
@@ -6564,7 +6676,7 @@
    "sinopse": "Fable é um assassino invencível, capaz de eliminar qualquer alvo em menos de seis segundos. Um dia, a chefia da organização ordena que ele não mate ninguém por um ano e tenha uma vida comum. Assim começa a pausa de um ano, cómica e ligeiramente excêntrica, da matança, de Fable.",
    "poster": "/svJlYlNgkHNi8bvYxZPFXHYI4EM.jpg",
    "trailer": null,
-   "popularidade": 20.3705,
+   "popularidade": 19.5467,
    "plataformas": [
     {
      "id": 337,
@@ -6598,7 +6710,7 @@
    "sinopse": "Akane Osaki, fascinada desde a infância pelas performances mágicas de seu pai, Shinta Arakawa, testemunha um incidente chocante durante sua apresentação decisiva para a promoção a Shin’uchi (nível de mestre). Seis anos depois, agora estudante do ensino médio, ela estabelece como meta tornar-se uma Shin’uchi, avançando no mundo altamente competitivo do rakugo.",
    "poster": "/ix3Jv1p9IOHkssYO5uct86aMJ1q.jpg",
    "trailer": "PZJAOQ-7iJ8",
-   "popularidade": 17.4128,
+   "popularidade": 16.9257,
    "plataformas": [
     {
      "id": 8,
@@ -6757,7 +6869,7 @@
    "sinopse": "Este anime curto de horror utiliza a antiga técnica da \"encenação em papel\" para apresentar algumas das mais bizarras lendas urbanas do Japão numa roupagem mais moderna.",
    "poster": "/buWbX4aFn2IxF928beUUJEAdsO5.jpg",
    "trailer": null,
-   "popularidade": 36.2559,
+   "popularidade": 35.2961,
    "plataformas": [
     {
      "id": 283,
@@ -6793,7 +6905,7 @@
    "sinopse": "Uma série animada que segue Peter Parker em seu caminho para se tornar o Homem-Aranha no MCU, com uma jornada como nunca vimos e um estilo que celebra as raízes dos primeiros quadrinhos do personagem.",
    "poster": "/fEhEJowHEcWgqWknxwbdsiHyGty.jpg",
    "trailer": "uo_2L8p_67E",
-   "popularidade": 17.9467,
+   "popularidade": 19.4922,
    "plataformas": [
     {
      "id": null,
@@ -6863,7 +6975,7 @@
    "sinopse": "",
    "poster": "/2EUz6NNDWkF6b9yf6GcGR8gR4Nw.jpg",
    "trailer": null,
-   "popularidade": 1.8992,
+   "popularidade": 1.8915,
    "plataformas": [
     {
      "id": null,
@@ -6899,7 +7011,7 @@
    "sinopse": "Confinados em uma casa, participantes precisam conviver — e enfrentar diferentes personalidades —, dividir tarefas, participar de competições e enfrentar o temido \"paredão\" até quem um deles se consagre campeão do reality show mais assistido do Brasil desde 2002. E tudo isso permeado por festas, romances e muitas confusões.",
    "poster": "/7n7uoEiIcpZkEFNZ83PFPrQzoaR.jpg",
    "trailer": null,
-   "popularidade": 0.5849,
+   "popularidade": 0.6223,
    "plataformas": [
     {
      "id": 307,
@@ -6932,7 +7044,7 @@
    "sinopse": "Newcastle é a sede dessa turma bronzeada e pronta para noites agitadas, drama e muita loucura. Acompanha oito jovens que irão curtir as melhores férias de todas suas vidas.",
    "poster": "/yYdo6k3QsRuyhgeFqfo3wPABBJc.jpg",
    "trailer": null,
-   "popularidade": 15.9047,
+   "popularidade": 14.1171,
    "plataformas": [
     {
      "id": 531,
@@ -6967,7 +7079,7 @@
    "sinopse": "Um grupo de cientistas faz descobertas revolucionárias ao longo das décadas. Ao mesmo tempo, as leis da ciência começam a cair por terra.",
    "poster": "/rqMYUtyrRJrZ1zKQvBfLgPh1c0T.jpg",
    "trailer": "SdvzhCL7vIA",
-   "popularidade": 26.6425,
+   "popularidade": 25.1751,
    "plataformas": [
     {
      "id": 8,
@@ -7001,7 +7113,7 @@
    "sinopse": "Segredos de família enterrados há décadas vêm à tona quando dois criminosos, Leo Patterson e seu melhor amigo, Ricky Lawless, são assombrados por um assassinato da infância e por um assalto que dá errado, o que os coloca cara a cara com um passado do qual não podem fugir. Um suspense policial eletrizante baseado na série de graphic novels best-seller.",
    "poster": "/6MutvhkYmlBgvW5Vss2PBXwH32f.jpg",
    "trailer": "YJf49_iHCok",
-   "popularidade": 8.7582,
+   "popularidade": 8.5193,
    "plataformas": [
     {
      "id": null,
@@ -7035,7 +7147,7 @@
    "sinopse": "",
    "poster": "/ne3uKRNlkIMBKh61uZZKxkzBuUz.jpg",
    "trailer": "tD7tEBYlC5I",
-   "popularidade": 3.2363,
+   "popularidade": 3.014,
    "plataformas": [
     {
      "id": null,
@@ -7072,7 +7184,7 @@
    "sinopse": "Lawrence é um comerciante viajante que vende várias mercadorias com uma carroça. Certo dia, ele chega a uma vila e conhece uma bela garota com orelhas e cauda de animal! Seu nome é Holo, a Loba Sábia, e ela traz colheitas abundantes. Ela deseja retornar à sua terra natal, e Lawrence se oferece para levá-la. Agora, o comerciante solitário e a loba sábia solitária começam sua jornada para o norte, juntos!",
    "poster": "/vgfhyqA6n8WWiDhHXdVRBMHAqQw.jpg",
    "trailer": "cGGKtSIQhFU",
-   "popularidade": 21.7342,
+   "popularidade": 20.0384,
    "plataformas": [
     {
      "id": 283,
@@ -7143,7 +7255,7 @@
    "sinopse": "Agora um homem procurado, o ex-assassino do governo Adam Clay continua sua vingança contra aqueles que o prejudicaram.",
    "poster": "/6qF4Z9sfP2rDsn8SBdLAiGEaRlQ.jpg",
    "trailer": "5HK3wimDxBI",
-   "popularidade": 12.6056,
+   "popularidade": 12.4649,
    "plataformas": [],
    "justwatch": null,
    "duracao": 116,
@@ -7167,7 +7279,7 @@
    "sinopse": "",
    "poster": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
    "trailer": "uXc8m8lFxqo",
-   "popularidade": 10.0058,
+   "popularidade": 10.3771,
    "plataformas": [],
    "justwatch": null,
    "duracao": 111,
@@ -7193,7 +7305,7 @@
    "sinopse": "No mundo de Orïsha, uma jovem parte em uma missão para recuperar a magia que foi violentamente roubada de seu povo. Ela e seu irmão se aliam à filha e ao filho do rei para lutar contra seu governo brutal.",
    "poster": "/x2oTek9TnFyLSPXwaU5NBjfwZJl.jpg",
    "trailer": "a20LtkPALYM",
-   "popularidade": 6.2474,
+   "popularidade": 7.8565,
    "plataformas": [],
    "justwatch": null,
    "duracao": 146,
@@ -7218,7 +7330,7 @@
    "sinopse": "Três irmãos se reencontram para espalhar as cinzas do pai em um rio remoto. Mas quando o barco quebra, longe de qualquer ajuda e sem sinal de celular, eles descobrem que não estão sozinhos. Um assassino mascarado está à espreita, e no meio do rio não há para onde correr.",
    "poster": "/1IhVTulFu17zsU0yV7u5b3wmvKs.jpg",
    "trailer": "KsIH4VIRoB4",
-   "popularidade": 4.3517,
+   "popularidade": 4.1514,
    "plataformas": [],
    "justwatch": null,
    "duracao": 92,
@@ -7385,7 +7497,7 @@
    "sinopse": "Segue a família McLusky, liderada pelo impiedoso Mike McClusky – corretores poderosos em Kingstown, Michigan, onde o negócio do encarceramento é a única indústria próspera. Abordando temas como o racismo sistêmico, corrupção e desigualdade, a série oferece um olhar severo em sua tentativa de trazer ordem e justiça a uma cidade que não possui nenhum dos dois.",
    "poster": "/aoZm9TTbxHfexecDoEiiYWvft3p.jpg",
    "trailer": "VkQzvwxOp0s",
-   "popularidade": 52.7539,
+   "popularidade": 48.4751,
    "plataformas": [
     {
      "id": 8,
@@ -7405,31 +7517,6 @@
    "canais": [
     "Paramount+"
    ]
-  },
-  {
-   "id": "filme-1378760",
-   "tmdb": 1378760,
-   "imdb": "tt34346117",
-   "tipo": "filme",
-   "titulo": "Instinto de Vingança",
-   "original": "Painter",
-   "data": "2027-01-15",
-   "semana": "2027-w02",
-   "segunda": "2027-01-11",
-   "generos": [
-    "Ação",
-    "Thriller"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "",
-   "poster": "/l9bdGXAu3DYvGoFPV7jcgyu5Z78.jpg",
-   "trailer": "Dp2OqbNz9yQ",
-   "popularidade": 5.3557,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": null,
-   "classificacao": null
   },
   {
    "id": "filme-701244",
@@ -7465,6 +7552,31 @@
    "classificacao": null
   },
   {
+   "id": "filme-1378760",
+   "tmdb": 1378760,
+   "imdb": "tt34346117",
+   "tipo": "filme",
+   "titulo": "Instinto de Vingança",
+   "original": "Painter",
+   "data": "2027-01-15",
+   "semana": "2027-w02",
+   "segunda": "2027-01-11",
+   "generos": [
+    "Ação",
+    "Thriller"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "",
+   "poster": "/l9bdGXAu3DYvGoFPV7jcgyu5Z78.jpg",
+   "trailer": "Dp2OqbNz9yQ",
+   "popularidade": 3.9803,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": null,
+   "classificacao": null
+  },
+  {
    "id": "serie-246929",
    "tmdb": 246929,
    "imdb": "tt31418326",
@@ -7482,7 +7594,7 @@
    "sinopse": "Depois de se ver envolvido num escândalo financeiro, o rei Alfonso XIV decide afastar-se da vida pública durante alguns meses. Entretanto, alguém tem de assumir as rédeas da monarquia e a única alternativa é a sua filha Pilar. A princesa terá de provar ao país que não é a rapariga irresponsável, preguiçosa e inútil que todos pensam. Mas talvez não estejam assim tão enganados.",
    "poster": "/oYz66iyll5q5yImMnzVkvUOxBho.jpg",
    "trailer": null,
-   "popularidade": 3.3483,
+   "popularidade": 3.1841,
    "plataformas": [
     {
      "id": 119,
@@ -7638,7 +7750,7 @@
    "sinopse": "Movida pelo sonho de vingança contra as pessoas que a transformaram em excluída no Japão do período Edo, uma jovem guerreira decide trilhar um caminho sangrento.",
    "poster": "/kgRZ9g4fnDRToxrUsWqEyCW4wbV.jpg",
    "trailer": "3ciOn_4XFfE",
-   "popularidade": 57.0524,
+   "popularidade": 49.2882,
    "plataformas": [
     {
      "id": 8,
@@ -7674,7 +7786,7 @@
    "sinopse": "Situada após a queda do Império, a série segue a ex-cavaleira Jedi Ahsoka Tano enquanto ela investiga uma ameaça emergente a uma galáxia vulnerável.",
    "poster": "/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
    "trailer": "Z6nx8IPg8_Y",
-   "popularidade": 19.7806,
+   "popularidade": 17.4164,
    "plataformas": [
     {
      "id": 337,
@@ -7732,7 +7844,7 @@
    "sinopse": "",
    "poster": "/sLNldjTfJjVWNE9SuIYiaXJf2Yp.jpg",
    "trailer": "59m14njFKqI",
-   "popularidade": 8.3313,
+   "popularidade": 8.6697,
    "plataformas": [
     {
      "id": null,
@@ -7767,7 +7879,7 @@
    "sinopse": "Do criador de Vikings. Em 927 d.C., o debilitado Rei Harald Fairhair da Noruega precisa escolher um sucessor, e seus filhos entram em guerra. Erik Bloodaxe, o herdeiro implacável que segue os costumes pagãos, enfrenta o irmão Haakon, criado como cristão na Inglaterra e de volta à terra natal com uma frota. Ao lado da esposa Gunnhild, Erik luta para manter unido um reino que começa a se fragmentar.",
    "poster": "/tR222Xa2tkQ1BFkg6loDXIccAva.jpg",
    "trailer": "I2jOaPqMZkg",
-   "popularidade": 6.2473,
+   "popularidade": 5.7131,
    "plataformas": [
     {
      "id": null,
@@ -7798,10 +7910,10 @@
    ],
    "nota": null,
    "votos": 0,
-   "sinopse": "Um casal em crise decide abrir a relação e convidar uma outra mulher para uma experiência a três. À partir do ménage inúmeras situações acontecem com reviravoltas, tensão psicológica e erotismo.",
-   "poster": null,
+   "sinopse": "Laura e Diego, em meio ao desgaste do casamento, decidem abrir o relacionamento como uma última tentativa de recuperar a intimidade. A experiência ganha novos contornos quando Júlia, conhecida pelos dois em um aplicativo de relacionamento, entra na história, e o que começa como um acordo entre o casal logo se transforma em um jogo de tensões e revelações, no qual as aparências passam a ser colocadas em xeque.",
+   "poster": "/xddcqFZ0ttym3d7FLCNIM0eoYcP.jpg",
    "trailer": null,
-   "popularidade": 1.0437,
+   "popularidade": 1.0635,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -7822,7 +7934,7 @@
     "Guerra"
    ],
    "nota": 7.8,
-   "votos": 350,
+   "votos": 355,
    "sinopse": "As histórias de três homens cujas vidas estão intimamente ligadas pelo desejo, pela dor e pela herança, ao longo de três épocas diferentes: 1932, 1937 e 2017.",
    "poster": "/kTI5tOaiirNjusWIagVhIeiXuw3.jpg",
    "trailer": "lBVxKt0gKDY",
@@ -7851,7 +7963,7 @@
    "sinopse": "Em busca de uma nova chance, Georgia leva os filhos Ginny e Austin para morar em outra cidade. Só que recomeçar do zero não é tão simples assim.",
    "poster": "/uKval7QmEozy7R05FEvE3H9Qice.jpg",
    "trailer": "dCyvk3uyp5Q",
-   "popularidade": 34.1761,
+   "popularidade": 30.3026,
    "plataformas": [
     {
      "id": 8,
@@ -7885,7 +7997,7 @@
    "sinopse": "Madeline Matlock volta a trabalhar em um prestigiado escritório de advocacia, onde usa suas táticas astutas para ganhar casos e expor irregularidades.",
    "poster": "/7tu7z99YjfLzF9u1SJV6ia87fFp.jpg",
    "trailer": "-StZwoYw2fg",
-   "popularidade": 32.7063,
+   "popularidade": 28.0042,
    "plataformas": [
     {
      "id": 307,
@@ -7915,10 +8027,10 @@
    ],
    "nota": null,
    "votos": 0,
-   "sinopse": "Na Inglaterra medieval do século XIII, um homem enfrenta uma transformação corporal em lobisomem, lidando com as consequências sobrenaturais e os perigos da época.",
+   "sinopse": "Uma história arrepiante sobre devoção, danação e o diabo que existe dentro de nós.",
    "poster": "/qAvCgWOCzBGnhHIEkaWBSxhEEEk.jpg",
    "trailer": "CL1EFACsWag",
-   "popularidade": 18.1061,
+   "popularidade": 22.4918,
    "plataformas": [],
    "justwatch": null,
    "duracao": 120,
@@ -7961,44 +8073,19 @@
    "generos": [
     "História",
     "Drama",
-    "Comédia"
+    "Comédia",
+    "Thriller"
    ],
-   "nota": 5,
-   "votos": 2,
-   "sinopse": "Acompanhe a ascensão da OpenAI e a corrida tecnológica em torno da inteligência artificial ao longo de duas décadas. Após um avanço revolucionário do cientista Ilya Sutskever e do pioneiro Geoffrey Hinton atrair a elite do Vale do Silício, Ilya se une a Sam Altman, Elon Musk e Mira Murati para fundar a empresa. Quando a IA generativa se torna uma realidade poderosa e valiosa, Ilya precisa decidir em quem confiar o controle dessa tecnologia, travando uma batalha decisiva pelo futuro da humanidade.",
+   "nota": 5.7,
+   "votos": 3,
+   "sinopse": "Em novembro de 2023, em meio ao auge do boom global da inteligência artificial, o cofundador da OpenAI, Ilya Sutskever, uniu forças com o conselho administrativo da empresa para tomar uma das decisões mais marcantes que transformaram drasticamente a empresa como a conhecemos hoje: a demissão do atual CEO, Sam Altman. Essa decisão controversa provocaria uma enorme reação negativa, resultando, por fim, no retorno de Altman cinco dias depois.",
    "poster": "/4QmPINfCQiUKnpi2ZJrpQGmMVY4.jpg",
    "trailer": "kHU6xA3l_Fw",
-   "popularidade": 10.5315,
+   "popularidade": 10.871,
    "plataformas": [],
    "justwatch": null,
-   "duracao": 141,
+   "duracao": 140,
    "classificacao": "12"
-  },
-  {
-   "id": "cinema-1084409",
-   "tmdb": 1084409,
-   "imdb": "tt14129116",
-   "tipo": "cinema",
-   "titulo": "Como Nasce um Assassino",
-   "original": "A Talent for Murder",
-   "data": "2027-01-21",
-   "semana": "2027-w03",
-   "segunda": "2027-01-18",
-   "generos": [
-    "Thriller",
-    "Drama",
-    "Crime"
-   ],
-   "nota": 7.2,
-   "votos": 65,
-   "sinopse": "A escritora Patricia Highsmith, autora do clássico O talentoso Ripley, tem um encontro curioso e intenso com um jovem agente literário determinado a convencê-la a lançar mais um livro.",
-   "poster": "/bOHVe8XVlUU21Fjxtbhx4Jknksx.jpg",
-   "trailer": "2AMYg6UmmjM",
-   "popularidade": 9.0707,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 106,
-   "classificacao": null
   },
   {
    "id": "serie-215528",
@@ -8019,7 +8106,7 @@
    "sinopse": "Um super-hacker arruinado e uma assassina letal são recrutados para uma missão arriscada: roubar uma poderosa dinastia corporativa que tem uma fortuna incalculável... e segredos que eles matariam para proteger.",
    "poster": "/iqgZcf5g0KfyAXqyANNun9k2Asg.jpg",
    "trailer": null,
-   "popularidade": 8.8185,
+   "popularidade": 8.4749,
    "plataformas": [
     {
      "id": null,
@@ -8034,34 +8121,6 @@
    "canais": [
     "Apple TV"
    ]
-  },
-  {
-   "id": "cinema-1084728",
-   "tmdb": 1084728,
-   "imdb": "tt32243339",
-   "tipo": "cinema",
-   "titulo": "Asterix: O Reino da Nubia",
-   "original": "Astérix - Le Royaume de Nubie",
-   "data": "2027-01-21",
-   "semana": "2027-w03",
-   "segunda": "2027-01-18",
-   "generos": [
-    "Animação",
-    "Aventura",
-    "Comédia",
-    "Família",
-    "Fantasia"
-   ],
-   "nota": 6,
-   "votos": 22,
-   "sinopse": "A tranquilidade da aldeia de Asterix e Obelix chega ao fim quando, por acidente, uma poção misteriosa transforma todos os moradores em crianças! Com os romanos prontos para atacar, a dupla parte em uma missão até o distante Reino da Núbia em busca de um ingrediente raro, o único capaz de desfazer essa transformação.",
-   "poster": "/uI9U22lV7R5OstzO6QPFgphgO1S.jpg",
-   "trailer": "JaRX_L9nlaQ",
-   "popularidade": 7.1848,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 86,
-   "classificacao": null
   },
   {
    "id": "cinema-269",
@@ -8079,15 +8138,41 @@
     "Romance"
    ],
    "nota": 7.5,
-   "votos": 2141,
+   "votos": 2143,
    "sinopse": "Michel Poiccard é um criminoso, obcecado por Humphrey Bogart, que rouba um carro, mata um policial e vai para Paris, onde conhece uma garota americana que vende jornais na Champs-Élysées. Poiccard tenta persuadi-la a fugir com ele para a Itália, escondendo que é um foragido da justiça.",
    "poster": "/duTBwrPiJV75xGSzq1Xe68UCrdw.jpg",
    "trailer": "UoICuMPOWrk",
-   "popularidade": 6.7356,
+   "popularidade": 6.7136,
    "plataformas": [],
    "justwatch": null,
    "duracao": 90,
    "classificacao": "14"
+  },
+  {
+   "id": "cinema-1461490",
+   "tmdb": 1461490,
+   "imdb": "tt17055444",
+   "tipo": "cinema",
+   "titulo": "Hershey",
+   "original": null,
+   "data": "2027-01-21",
+   "semana": "2027-w03",
+   "segunda": "2027-01-18",
+   "generos": [
+    "Drama",
+    "História",
+    "Romance"
+   ],
+   "nota": 9.1,
+   "votos": 9,
+   "sinopse": "A história real de Milton e Kitty Hershey, que, diante de uma tragédia, decidem deixar sua fortuna acumulada através de chocolates nas mãos de crianças.",
+   "poster": "/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+   "trailer": "NsHJw58wWRg",
+   "popularidade": 3.9784,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 110,
+   "classificacao": null
   },
   {
    "id": "cinema-1336166",
@@ -8107,36 +8192,10 @@
    "sinopse": "Um pai toma uma decisão errônea ao levar seu filho a um festival de hip-hop, o que provoca o caos entre a multidão, a segurança e a dinâmica familiar com os excêntricos companheiros.",
    "poster": "/sZO7LHrza8exExg6hBqdCV5ePCA.jpg",
    "trailer": "M2qnXhL5YxE",
-   "popularidade": 4.4051,
+   "popularidade": 3.8993,
    "plataformas": [],
    "justwatch": null,
    "duracao": 95,
-   "classificacao": null
-  },
-  {
-   "id": "cinema-1461490",
-   "tmdb": 1461490,
-   "imdb": "tt17055444",
-   "tipo": "cinema",
-   "titulo": "Hershey",
-   "original": null,
-   "data": "2027-01-21",
-   "semana": "2027-w03",
-   "segunda": "2027-01-18",
-   "generos": [
-    "Drama",
-    "História",
-    "Romance"
-   ],
-   "nota": 8.9,
-   "votos": 8,
-   "sinopse": "A história real de Milton e Kitty Hershey, que, diante de uma tragédia, decidem deixar sua fortuna acumulada através de chocolates nas mãos de crianças.",
-   "poster": "/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
-   "trailer": "NsHJw58wWRg",
-   "popularidade": 4.0532,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 110,
    "classificacao": null
   },
   {
@@ -8157,8 +8216,42 @@
    "votos": 0,
    "sinopse": "",
    "poster": "/qW4U8JwfLB2OK0q8GnR7koLvE68.jpg",
-   "trailer": null,
+   "trailer": "jf5X8BDJLw4",
    "popularidade": 3.6075,
+   "plataformas": [
+    {
+     "id": null,
+     "nome": "Netflix",
+     "logo": null,
+     "tipo": "assinatura",
+     "inferido": true
+    }
+   ],
+   "justwatch": null,
+   "temporada": 1,
+   "canais": [
+    "Netflix"
+   ]
+  },
+  {
+   "id": "serie-296114",
+   "tmdb": 296114,
+   "imdb": "tt37582710",
+   "tipo": "serie",
+   "titulo": "O Palácio dos Segredos",
+   "original": "Los secretos de la cortesana",
+   "data": "2027-01-21",
+   "semana": "2027-w03",
+   "segunda": "2027-01-18",
+   "generos": [
+    "Drama"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "A filha do pintor da corte entra no palácio real espanhol, onde seu charme cativa o príncipe herdeiro e desperta muita inveja.",
+   "poster": "/ckWL5kX8Dpi9FXW8U4HIy4KFGDy.jpg",
+   "trailer": null,
+   "popularidade": 1.3028,
    "plataformas": [
     {
      "id": null,
@@ -8192,45 +8285,11 @@
    "sinopse": "O Doutor foi um político famoso e importante, que hoje vive solitário e preso a uma cadeira de rodas, cercado por lembranças de um passado misterioso. Lu é sua enfermeira, que sonha ser atriz. José, um rapaz com sonhos de grandeza e histórico obscuro, é seu recém contratado cuidador. Os três vivem em um apartamento nobre e antigo. Atormentado por razões desconhecidas, o Doutor recebe ameaças veladas de seus antigos parceiros políticos, na tentativa de dissuadi-lo da ideia de denunciar crimes de corrupção. A iminência de uma delação leva-os, por fim, a tramar seu assassinato. Enquanto isso, a relação entre estes personagens se entrelaça e se aprofunda, revelando segredos insepultos, alegrias, frustrações, amores impossíveis e delírio, nos conduzindo a um desfecho imprevisível e catártico.",
    "poster": null,
    "trailer": null,
-   "popularidade": 1.3365,
+   "popularidade": 1.0773,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
    "classificacao": null
-  },
-  {
-   "id": "serie-296114",
-   "tmdb": 296114,
-   "imdb": "tt37582710",
-   "tipo": "serie",
-   "titulo": "O Palácio dos Segredos",
-   "original": "Los secretos de la cortesana",
-   "data": "2027-01-21",
-   "semana": "2027-w03",
-   "segunda": "2027-01-18",
-   "generos": [
-    "Drama"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "A filha do pintor da corte entra no palácio real espanhol, onde seu charme cativa o príncipe herdeiro e desperta muita inveja.",
-   "poster": "/ckWL5kX8Dpi9FXW8U4HIy4KFGDy.jpg",
-   "trailer": null,
-   "popularidade": 1.3271,
-   "plataformas": [
-    {
-     "id": null,
-     "nome": "Netflix",
-     "logo": null,
-     "tipo": "assinatura",
-     "inferido": true
-    }
-   ],
-   "justwatch": null,
-   "temporada": 1,
-   "canais": [
-    "Netflix"
-   ]
   },
   {
    "id": "cinema-1508855",
@@ -8298,7 +8357,7 @@
    "sinopse": "Três gerações de mulheres da mesma família, vivendo pela primeira vez sob o mesmo teto, precisam reinventar o significado da palavra lar.",
    "poster": "/fE9DQ8Y00oG7V497Z0pOroGOa0N.jpg",
    "trailer": null,
-   "popularidade": 0.3295,
+   "popularidade": 0.3186,
    "plataformas": [],
    "justwatch": null,
    "duracao": 75,
@@ -8375,12 +8434,47 @@
    ]
   },
   {
+   "id": "serie-216985",
+   "tmdb": 216985,
+   "imdb": "tt28129282",
+   "tipo": "serie",
+   "titulo": "Marselha em Perigo",
+   "original": "Pax Massilia",
+   "data": "2027-01-27",
+   "semana": "2027-w04",
+   "segunda": "2027-01-25",
+   "generos": [
+    "Action & Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "nota": 7.3,
+   "votos": 101,
+   "sinopse": "Quando um traficante de drogas tenta dominar Marselha, um capitão de polícia insubordinado e sua equipe recebem uma nova recruta que tem seus próprios interesses.",
+   "poster": "/4xfZQ7cpwXpo5oWX5Gd0zu0SX2p.jpg",
+   "trailer": null,
+   "popularidade": 7.12,
+   "plataformas": [
+    {
+     "id": 8,
+     "nome": "Netflix",
+     "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+     "tipo": "assinatura"
+    }
+   ],
+   "justwatch": "https://www.themoviedb.org/tv/216985-pax-massilia/watch?locale=BR",
+   "temporada": 3,
+   "canais": [
+    "Netflix"
+   ]
+  },
+  {
    "id": "serie-345332",
    "tmdb": 345332,
    "imdb": "tt40387887",
    "tipo": "serie",
-   "titulo": "Squid Game: The VIP Challenge",
-   "original": null,
+   "titulo": "Round 6: O Desafio VIP",
+   "original": "Squid Game: The VIP Challenge",
    "data": "2027-01-27",
    "semana": "2027-w04",
    "segunda": "2027-01-25",
@@ -8389,10 +8483,10 @@
    ],
    "nota": null,
    "votos": 0,
-   "sinopse": "",
+   "sinopse": "Neste reality implacável inspirado em Round 6, participantes enfrentam celebridades VIP e tentam conquistar um prêmio que pode mudar suas vidas.",
    "poster": null,
    "trailer": null,
-   "popularidade": 1.2765,
+   "popularidade": 1.3369,
    "plataformas": [
     {
      "id": null,
@@ -8423,12 +8517,12 @@
     "Comédia",
     "Drama"
    ],
-   "nota": 6,
-   "votos": 10,
+   "nota": 6.4,
+   "votos": 11,
    "sinopse": "Quando Mona Friedman é escalada para um papel menor em um pequeno teatro comunitário, ela se transforma de uma dona de casa tímida e despretensiosa em uma fervorosa atriz do Método, disposta a qualquer coisa para proteger a integridade artística de seu personagem secundário — mesmo que isso signifique travar uma guerra contra o diretor dominador do espetáculo.",
    "poster": "/kOrkuio6VQZdAuvRnMv4vOAz4RG.jpg",
    "trailer": "lF9n06SMDPU",
-   "popularidade": 15.5916,
+   "popularidade": 14.7261,
    "plataformas": [],
    "justwatch": null,
    "duracao": 105,
@@ -8455,7 +8549,7 @@
    "sinopse": "Uma aventura alucinante repleta de dinossauros e lava, que leva Manny, Sid, Diego, Ellie, Scrat e o resto do bando pelas regiões inexploradas do perigoso Mundo Perdido.",
    "poster": "/lWjA97vk4kXhRF3ecGDEgVswz5p.jpg",
    "trailer": "uYtay82EPfk",
-   "popularidade": 13.2002,
+   "popularidade": 12.5593,
    "plataformas": [],
    "justwatch": null,
    "duracao": 88,
@@ -8481,7 +8575,7 @@
    "sinopse": "Yuri Orlov, o traficante de armas mais famoso do mundo, descobre que tem um filho, Anton, que está tentando superar o pai ao montar um exército de mercenários para lutar nos conflitos do Oriente Médio dos Estados Unidos, desencadeando uma rivalidade entre pai e filho.",
    "poster": "/jwQhMsRwZcCEqNZcnrTmUZect3u.jpg",
    "trailer": "Bk4i7i-HsVk",
-   "popularidade": 4.2077,
+   "popularidade": 4.1043,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -8532,7 +8626,7 @@
    "sinopse": "Em um verão inesquecível na Ilha do Mel, Alice enfrenta desafios românticos, dramas familiares e a eterna busca pela sua identidade e autoaceitação. Entre luais, ondas e descobertas, ela e seus amigos vivem um período de transformações e novas conexões, celebrando a liberdade e o amor em todas as suas formas.",
    "poster": "/axUbbOWRysfUojhgikgcV0zpy3s.jpg",
    "trailer": null,
-   "popularidade": 0.5751,
+   "popularidade": 0.5654,
    "plataformas": [],
    "justwatch": null,
    "duracao": 120,
@@ -8556,7 +8650,7 @@
    "sinopse": "Filme sobre a vida de Tom Jobim",
    "poster": null,
    "trailer": null,
-   "popularidade": 0.4394,
+   "popularidade": 0.4258,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -8615,7 +8709,7 @@
    "sinopse": "",
    "poster": null,
    "trailer": null,
-   "popularidade": 0.6078,
+   "popularidade": 0.6973,
    "plataformas": [
     {
      "id": null,
@@ -8650,7 +8744,7 @@
    "sinopse": "",
    "poster": "/nqx7MU9t7I8VduKlxToNxV2BpNd.jpg",
    "trailer": "yFxvH5XZI1Q",
-   "popularidade": 0.2839,
+   "popularidade": 0.3257,
    "plataformas": [],
    "justwatch": null,
    "duracao": 25,
@@ -8669,12 +8763,12 @@
    "generos": [
     "Reality"
    ],
-   "nota": 5.8,
-   "votos": 237,
+   "nota": 5.9,
+   "votos": 238,
    "sinopse": "Quatro músicos famosos procuram pela melhor voz na América e vão orientar os cantores durante a competição. A América irá decidir qual cantor será digno do grande prêmio.",
    "poster": "/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
    "trailer": "fBh1SHLs02Q",
-   "popularidade": 130.9747,
+   "popularidade": 121.1118,
    "plataformas": [
     {
      "id": 1889,
@@ -8710,7 +8804,7 @@
    "sinopse": "Esta série colorida leva crianças em idade pré-escolar de sala em sala através de uma fantástica casa de bonecas de mini-mundos encantadores e personagens de gatinhos irresistíveis.",
    "poster": "/6KV0mbZrn197zdQiH7rE65cHvNF.jpg",
    "trailer": null,
-   "popularidade": 21.4855,
+   "popularidade": 21.2787,
    "plataformas": [
     {
      "id": 8,
@@ -8740,11 +8834,11 @@
     "Drama"
    ],
    "nota": 7.8,
-   "votos": 95,
+   "votos": 96,
    "sinopse": "Angelo vive uma vida dupla como assassino e pai de família, que funcionou bem até que ele sofreu de início precoce da doença de Alzheimer. Agora seus mundos colidem, colocando sua família em perigo.",
    "poster": "/exoHO1kWoiOlwroAvVUJQc0lc8K.jpg",
    "trailer": "TdenhFzKenM",
-   "popularidade": 17.2898,
+   "popularidade": 15.6226,
    "plataformas": [
     {
      "id": 1899,
@@ -8782,7 +8876,7 @@
    "sinopse": "",
    "poster": "/xsJgjfGTn9ygX7WdpJnegMeB22D.jpg",
    "trailer": null,
-   "popularidade": 0.3291,
+   "popularidade": 0.3798,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -8802,7 +8896,7 @@
     "Drama"
    ],
    "nota": 7.3,
-   "votos": 238,
+   "votos": 240,
    "sinopse": "Uma família romeno-norueguesa se muda para uma pequena cidade e vê a educação de seus filhos ser questionada quando contusões são encontradas no corpo da filha mais velha.",
    "poster": "/rIhqYAVPmMQaTCiBJI5o21KDFM2.jpg",
    "trailer": "frg59VOungA",
@@ -8856,7 +8950,7 @@
    "sinopse": "Quando o recluso arquiteto Tate Gordon se muda para uma pequena cidade litorânea para concluir seu mais recente projeto, ele conhece uma jovem fascinante que o tira de sua concha e o coloca no centro de um mistério mortal que paira sobre a cidade.",
    "poster": "/13Cm9f2IErhJF0sAgrJp48JLSb4.jpg",
    "trailer": "Fso81Ypg9T4",
-   "popularidade": 5.141,
+   "popularidade": 5.4136,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -8882,7 +8976,7 @@
    "sinopse": "Uma nova adaptação em formato anime a partir da icônica Saga East Blue.",
    "poster": "/xGcPlcZ3fx3DlEGYB7ybky3V6Rh.jpg",
    "trailer": "Dh8wBxUv3Is",
-   "popularidade": 3.5243,
+   "popularidade": 3.1925,
    "plataformas": [
     {
      "id": null,
@@ -8950,20 +9044,54 @@
    "votos": 0,
    "sinopse": "Em uma Manhattan de um futuro próximo, a lealdade corporativa e a tradição cultural remodelam completamente o cotidiano. Quando um estranho misterioso se infiltra em uma empresa influente logo após a morte de um funcionário, ele passa a expor o sistema violento e implacável oculto sob uma fachada impecável.",
    "poster": "/keQnXKzum19FU03HnxYuylALAzJ.jpg",
-   "trailer": "jQHoAsDcjVU",
-   "popularidade": 2.9788,
+   "trailer": "kFaq56Xp_Z8",
+   "popularidade": 2.809,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
    "classificacao": null
   },
   {
+   "id": "serie-310456",
+   "tmdb": 310456,
+   "imdb": "tt38936304",
+   "tipo": "serie",
+   "titulo": "The Sticks",
+   "original": null,
+   "data": "2027-02-04",
+   "semana": "2027-w05",
+   "segunda": "2027-02-01",
+   "generos": [
+    "Drama"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "",
+   "poster": null,
+   "trailer": null,
+   "popularidade": 1.7926,
+   "plataformas": [
+    {
+     "id": null,
+     "nome": "Netflix",
+     "logo": null,
+     "tipo": "assinatura",
+     "inferido": true
+    }
+   ],
+   "justwatch": null,
+   "temporada": 1,
+   "canais": [
+    "Netflix"
+   ]
+  },
+  {
    "id": "cinema-1433027",
    "tmdb": 1433027,
    "imdb": "tt28766782",
    "tipo": "cinema",
-   "titulo": "What Happened to Doris?",
-   "original": null,
+   "titulo": "A Entidade",
+   "original": "What Happened to Doris?",
    "data": "2027-02-04",
    "semana": "2027-w05",
    "segunda": "2027-02-01",
@@ -8976,7 +9104,7 @@
    "sinopse": "Nos subúrbios de Los Angeles, no ano de 1974, uma mãe solteira enfrenta ataques violentos de uma entidade invisível. Quando ninguém acredita nela, ela busca ajuda de investigadores paranormais, dando início a um notório caso sobrenatural documentado.",
    "poster": "/umSN8hRPvWxAHdTx4ZuTmT1BZlG.jpg",
    "trailer": "4qSjCu3RvJw",
-   "popularidade": 2.017,
+   "popularidade": 1.738,
    "plataformas": [],
    "justwatch": null,
    "duracao": 92,
@@ -9000,7 +9128,7 @@
    "sinopse": "Céline chega à Armênia para legalizar a morte do marido, Arto, e descobre que ele mentiu: lutou na guerra, assumiu outra identidade e é considerado um desertor. Assim começa uma jornada pelo passado de Arto, enquanto ela conhece pessoas e assombrações de uma guerra sem fim.",
    "poster": "/3JVAXZw7IH8dWBMskDALBbkFHC5.jpg",
    "trailer": "rvBYxv8GurE",
-   "popularidade": 1.1401,
+   "popularidade": 1.0573,
    "plataformas": [],
    "justwatch": null,
    "duracao": 104,
@@ -9059,7 +9187,7 @@
    "sinopse": "Um grupo de amigos codependentes enfrenta as complexidades da ambição, do amor e das verdades difíceis da vida adulta em uma frenética cidade.",
    "poster": "/6xrLXEQABvoVwGka9KDDAOt4lFs.jpg",
    "trailer": "DnBAmvw_Yow",
-   "popularidade": 9.1212,
+   "popularidade": 8.5215,
    "plataformas": [
     {
      "id": 1899,
@@ -9093,7 +9221,7 @@
    "sinopse": "",
    "poster": "/2itSpL4aBPoJXQ4QVtBFxQyz0j0.jpg",
    "trailer": null,
-   "popularidade": 1.6335,
+   "popularidade": 1.565,
    "plataformas": [
     {
      "id": null,
@@ -9149,6 +9277,39 @@
    ]
   },
   {
+   "id": "filme-1288115",
+   "tmdb": 1288115,
+   "imdb": "tt32333336",
+   "tipo": "filme",
+   "titulo": "Vermelho, Branco e Casamento Real",
+   "original": "Red, White & Royal Wedding",
+   "data": "2027-02-10",
+   "semana": "2027-w06",
+   "segunda": "2027-02-08",
+   "generos": [
+    "Romance",
+    "Comédia"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "O príncipe Henry e Alex Claremont-Diaz retornam, e o \"felizes para sempre\" se mostra mais complicado do que eles imaginavam. Enquanto o casal se estabelece em sua vida a dois na cidade de Nova York, as responsabilidades reais de Henry e as ambições políticas de Alex ameaçam levá-los em direções opostas. Paralelamente, os preparativos para o luxuoso casamento real da princesa Beatrice servem de cenário exuberante enquanto Henry e Alex navegam pelo delicado equilíbrio entre a felicidade privada e o dever público.",
+   "poster": "/AdxWdWlWlfaVoshx4ClJpg23UvP.jpg",
+   "trailer": null,
+   "popularidade": 3.8352,
+   "plataformas": [
+    {
+     "id": null,
+     "nome": "Amazon Prime Video",
+     "logo": null,
+     "tipo": "assinatura",
+     "inferido": true
+    }
+   ],
+   "justwatch": null,
+   "duracao": null,
+   "classificacao": "16"
+  },
+  {
    "id": "serie-289549",
    "tmdb": 289549,
    "imdb": "tt36501178",
@@ -9201,7 +9362,7 @@
    "sinopse": "",
    "poster": "/4zhQFOzxQ2fmXQvd4WOotwOyq1V.jpg",
    "trailer": null,
-   "popularidade": 3.1994,
+   "popularidade": 3.1037,
    "plataformas": [
     {
      "id": null,
@@ -9238,7 +9399,7 @@
    "sinopse": "Após o abandono repentino da mãe, dois irmãos jovens tentam sobreviver sozinhos em uma casa cada vez mais sufocante. Enquanto a falta de dinheiro e a incapacidade de cuidar do lar aumentam a pressão sobre Nino, o irmão mais velho, uma presença do folclore brasileiro passa a rondar a casa: a Cabra Cabriola, criatura metade homem, metade cabra, capaz de imitar a voz do primeiro amor de suas vítimas. E aqueles meninos parecem ser o alvo perfeito.",
    "poster": "/lD3I3FOGSyNwD9D9S8B2pP60bTP.jpg",
    "trailer": null,
-   "popularidade": 0.3152,
+   "popularidade": 0.3276,
    "plataformas": [],
    "justwatch": null,
    "duracao": 20,
@@ -9263,8 +9424,8 @@
    "votos": 0,
    "sinopse": "",
    "poster": "/qmVseldcsVO6ibt3pbJ47e2F5BH.jpg",
-   "trailer": "gDJ-ini7fF0",
-   "popularidade": 8.138,
+   "trailer": "rUDxKRL2MPU",
+   "popularidade": 8.8646,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -9289,7 +9450,7 @@
    "sinopse": "O casal Patrick e Abigail viaja para um retiro espiritual no Novo México em busca de cura após uma tragédia. Disposto a tudo para ajudar a esposa, Patrick passa a desconfiar das intenções e dos métodos pouco convencionais da enigmática líder do grupo, enquanto Abigail se deixa envolver cada vez mais por ela. Com a paranoia crescendo, o casal precisa descobrir se as terapias oferecidas trazem de fato a cura que procuram ou se escondem um segredo aterrorizante que ameaça consumi-los.",
    "poster": "/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
    "trailer": "0z9o6EP6wvw",
-   "popularidade": 2.3577,
+   "popularidade": 2.5866,
    "plataformas": [],
    "justwatch": null,
    "duracao": 109,
@@ -9313,7 +9474,7 @@
    "sinopse": "Uma jovem jornalista prepara um podcast sobre o primeiro serial killer da história recente da Espanha em meio a um clima tenso, já que ele está prestes a ser solto após cumprir sua pena. Para ter acesso aos protagonistas da história, ela busca ajuda de uma jornalista experiente que cobriu o caso na juventude.",
    "poster": null,
    "trailer": null,
-   "popularidade": 1.8988,
+   "popularidade": 1.769,
    "plataformas": [
     {
      "id": null,
@@ -9349,7 +9510,7 @@
    "sinopse": "Em uma jornada pelo tempo, Fafá mergulha nas histórias de seu avô Duda para explorar suas raízes culturais e confrontar a perseguição enfrentada pelo povo negro e suas crenças ao longo da história brasileira.",
    "poster": "/afLEgDB7eIKI2xc4zFGuW7IFKVU.jpg",
    "trailer": null,
-   "popularidade": 0.0694,
+   "popularidade": 0.0954,
    "plataformas": [],
    "justwatch": null,
    "duracao": 10,
@@ -9375,7 +9536,7 @@
    "sinopse": "Uma animação de super-heróis para adultos e conta a história de Mark Grayson, de 17 anos, um cara como qualquer outro de sua idade, exceto que seu pai é o super-herói mais poderoso do planeta, Omni-Man. Porém, à medida que Mark desenvolve seus próprios poderes, ele descobre que o legado de seu pai pode não ser tão heroico quanto parece.",
    "poster": "/qhb7RWU9ad9a5m3HbeRRXzjaMXf.jpg",
    "trailer": "-bfAVpuko5o",
-   "popularidade": 62.4176,
+   "popularidade": 58.2679,
    "plataformas": [
     {
      "id": 119,
@@ -9443,7 +9604,7 @@
    "sinopse": "",
    "poster": "/2dIJFgUeT0IAJ4naW6BJCAnOqXr.jpg",
    "trailer": null,
-   "popularidade": 2.7969,
+   "popularidade": 2.5129,
    "plataformas": [
     {
      "id": null,
@@ -9475,7 +9636,7 @@
     "Ficção científica"
    ],
    "nota": 8.2,
-   "votos": 23347,
+   "votos": 23350,
    "sinopse": "A princesa Leia é mantida refém pelas forças imperiais comandadas por Darth Vader. Luke Skywalker e Han Solo precisam libertá-la e restaurar a liberdade e a justiça na galáxia.",
    "poster": "/dw7X9YPjjAfIxKHW04V64Bb9TB0.jpg",
    "trailer": "i-vsILeJ8_8",
@@ -9500,11 +9661,11 @@
     "Mistério"
    ],
    "nota": 7.8,
-   "votos": 744,
+   "votos": 745,
    "sinopse": "Um assassinato hediondo deixa o escritório da Promotoria de Justiça de Chicago de cabeça para baixo quando um dos funcionários é suspeito do crime, o que deixa o acusado lutando para manter sua família unida.",
    "poster": "/bBX1PjeHpm00bhz6AbEcY0a41Ir.jpg",
    "trailer": "ZNSY3lMioHs",
-   "popularidade": 19.5355,
+   "popularidade": 16.8952,
    "plataformas": [
     {
      "id": 350,
@@ -9518,6 +9679,60 @@
    "canais": [
     "Apple TV"
    ]
+  },
+  {
+   "id": "cinema-1084409",
+   "tmdb": 1084409,
+   "imdb": "tt14129116",
+   "tipo": "cinema",
+   "titulo": "Como Nasce um Assassino",
+   "original": "A Talent for Murder",
+   "data": "2027-02-18",
+   "semana": "2027-w07",
+   "segunda": "2027-02-15",
+   "generos": [
+    "Thriller",
+    "Drama",
+    "Crime"
+   ],
+   "nota": 7.2,
+   "votos": 65,
+   "sinopse": "A escritora Patricia Highsmith, autora do clássico O talentoso Ripley, tem um encontro curioso e intenso com um jovem agente literário determinado a convencê-la a lançar mais um livro.",
+   "poster": "/bOHVe8XVlUU21Fjxtbhx4Jknksx.jpg",
+   "trailer": "2AMYg6UmmjM",
+   "popularidade": 9.4007,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 106,
+   "classificacao": null
+  },
+  {
+   "id": "cinema-1084728",
+   "tmdb": 1084728,
+   "imdb": "tt32243339",
+   "tipo": "cinema",
+   "titulo": "Asterix: O Reino da Nubia",
+   "original": "Astérix - Le Royaume de Nubie",
+   "data": "2027-02-18",
+   "semana": "2027-w07",
+   "segunda": "2027-02-15",
+   "generos": [
+    "Animação",
+    "Aventura",
+    "Comédia",
+    "Família",
+    "Fantasia"
+   ],
+   "nota": 6,
+   "votos": 23,
+   "sinopse": "A tranquilidade da aldeia de Asterix e Obelix chega ao fim quando, por acidente, uma poção misteriosa transforma todos os moradores em crianças! Com os romanos prontos para atacar, a dupla parte em uma missão até o distante Reino da Núbia em busca de um ingrediente raro, o único capaz de desfazer essa transformação.",
+   "poster": "/uI9U22lV7R5OstzO6QPFgphgO1S.jpg",
+   "trailer": "JaRX_L9nlaQ",
+   "popularidade": 7.1848,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 86,
+   "classificacao": null
   },
   {
    "id": "cinema-1466228",
@@ -9546,28 +9761,28 @@
    "classificacao": null
   },
   {
-   "id": "cinema-1125822",
-   "tmdb": 1125822,
-   "imdb": "tt27725750",
+   "id": "cinema-1511780",
+   "tmdb": 1511780,
+   "imdb": "tt34888026",
    "tipo": "cinema",
-   "titulo": "Amor Fora do Mapa",
-   "original": "Eternal Return",
+   "titulo": "Mulher Desconhecida",
+   "original": "Kvinde ukendt",
    "data": "2027-02-18",
    "semana": "2027-w07",
    "segunda": "2027-02-15",
    "generos": [
-    "Romance",
-    "Fantasia"
+    "Drama",
+    "Thriller"
    ],
-   "nota": 7,
-   "votos": 1,
-   "sinopse": "Siga Cass. Ela atingiu um ponto pessoal de invulnerabilidade emocional, até conhecer Virgil. Junto com seu parceiro Malcolm, eles tentarão viajar no tempo para despertar o amor em Cass.",
-   "poster": "/2uifxB5QsZoxgy1keRHTXJh1rwt.jpg",
-   "trailer": "2iIBYPng3uI",
-   "popularidade": 2.5654,
+   "nota": null,
+   "votos": 0,
+   "sinopse": "Marie, uma jovem babá e empregada doméstica, está prestes a se casar com seu patrão, Christian, um viúvo rico e mais velho. No entanto, ela esconde um segredo: durante a Segunda Guerra Mundial, teve um relacionamento com um soldado alemão. Agora, com o passado ameaçando vir à tona, ela se vê forçada a fazer de tudo para preservar seu novo status de senhora da casa em meio ao caos do pós-guerra.",
+   "poster": "/moWsebxgJjFB19CcZMvDjHEEbGp.jpg",
+   "trailer": null,
+   "popularidade": 2.3702,
    "plataformas": [],
    "justwatch": null,
-   "duracao": 115,
+   "duracao": 134,
    "classificacao": null
   },
   {
@@ -9593,31 +9808,6 @@
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
-   "classificacao": null
-  },
-  {
-   "id": "cinema-1511780",
-   "tmdb": 1511780,
-   "imdb": "tt34888026",
-   "tipo": "cinema",
-   "titulo": "Mulher Desconhecida",
-   "original": "Kvinde ukendt",
-   "data": "2027-02-18",
-   "semana": "2027-w07",
-   "segunda": "2027-02-15",
-   "generos": [
-    "Drama",
-    "Thriller"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "Marie, uma jovem babá e empregada doméstica, está prestes a se casar com seu patrão, Christian, um viúvo rico e mais velho. No entanto, ela esconde um segredo: durante a Segunda Guerra Mundial, teve um relacionamento com um soldado alemão. Agora, com o passado ameaçando vir à tona, ela se vê forçada a fazer de tudo para preservar seu novo status de senhora da casa em meio ao caos do pós-guerra.",
-   "poster": "/moWsebxgJjFB19CcZMvDjHEEbGp.jpg",
-   "trailer": null,
-   "popularidade": 2.1112,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 134,
    "classificacao": null
   },
   {
@@ -9663,7 +9853,7 @@
    "sinopse": "",
    "poster": null,
    "trailer": null,
-   "popularidade": 1.7543,
+   "popularidade": 1.7531,
    "plataformas": [
     {
      "id": null,
@@ -9678,6 +9868,28 @@
    "canais": [
     "Netflix"
    ]
+  },
+  {
+   "id": "cinema-1798438",
+   "tmdb": 1798438,
+   "imdb": null,
+   "tipo": "cinema",
+   "titulo": "Ykamiabas",
+   "original": null,
+   "data": "2027-02-18",
+   "semana": "2027-w07",
+   "segunda": "2027-02-15",
+   "generos": [],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "Em uma pesquisa iniciada a partir de um presente misterioso, uma estudante de História mergulha em uma experiência do resgate mitológico das mulheres guerreiras que teriam migrado da Trácia (região dividida hoje como Bulgária, Grécia e Turquia) até o Amazonas. O que parecia ser uma simples busca por respostas se transforma em uma jornada imersiva no mundo das Ykamiabas.",
+   "poster": null,
+   "trailer": null,
+   "popularidade": 0.186,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 105,
+   "classificacao": null
   },
   {
    "id": "cinema-1643909",
@@ -9697,33 +9909,11 @@
    "sinopse": "Juraci, uma senhora que leva uma vida solitária em seu apartamento, vê sua rotina mudar com a chegada de Ícaro, um estudante migrante, no apartamento à frente.",
    "poster": "/15hBSGhMrLMAEm5OcmsZAJjTStF.jpg",
    "trailer": "t1c50sqDtdU",
-   "popularidade": 0.2445,
+   "popularidade": 0.1748,
    "plataformas": [],
    "justwatch": null,
    "duracao": 21,
    "classificacao": "L"
-  },
-  {
-   "id": "cinema-1798438",
-   "tmdb": 1798438,
-   "imdb": null,
-   "tipo": "cinema",
-   "titulo": "Ykamiabas",
-   "original": null,
-   "data": "2027-02-18",
-   "semana": "2027-w07",
-   "segunda": "2027-02-15",
-   "generos": [],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "Em uma pesquisa iniciada a partir de um presente misterioso, uma estudante de História mergulha em uma experiência do resgate mitológico das mulheres guerreiras que teriam migrado da Trácia (região dividida hoje como Bulgária, Grécia e Turquia) até o Amazonas. O que parecia ser uma simples busca por respostas se transforma em uma jornada imersiva no mundo das Ykamiabas.",
-   "poster": null,
-   "trailer": null,
-   "popularidade": 0.1332,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": 105,
-   "classificacao": null
   },
   {
    "id": "filme-1450771",
@@ -9813,7 +10003,7 @@
    "sinopse": "Daryl Dixon chega à costa da França e luta para entender como chegou lá e por quê. A série acompanha a sua jornada por uma França quebrada, mas resiliente, enquanto ele tenta encontrar um caminho de volta para casa. As conexões que ele forma no caminho, no entanto, complicam os seus planos.",
    "poster": "/72kaL0YYGYyPCDSEkW9QXyQZrzl.jpg",
    "trailer": "iTOaFootkSk",
-   "popularidade": 26.3594,
+   "popularidade": 23.526,
    "plataformas": [
     {
      "id": 119,
@@ -9847,7 +10037,7 @@
    "sinopse": "A detetive Renée Ballard mergulha em uma rede de assassinatos e corrupção enquanto procura um serial killer e descobre uma conspiração policial sinistra que ameaça tudo aquilo em que ela acredita. Atormentada pelos próprios demônios, Ballard terá que ser mais esperta do que criminosos e colegas para finalmente conseguir justiça pelas vítimas e suas famílias.",
    "poster": "/v2x8iQMJnZIufc2xHww2oSdQLyn.jpg",
    "trailer": "9nKRJGXgK0Q",
-   "popularidade": 13.525,
+   "popularidade": 11.7293,
    "plataformas": [
     {
      "id": 119,
@@ -9880,7 +10070,7 @@
    "sinopse": "Após sua vida pessoal desmoronar, uma jovem médica busca um novo começo assumindo o pronto-socorro no hospital mais caótico e difícil de Berlim. Enfrentando a resistência dos colegas e um sistema decadente, ela precisa unir sua equipe rebelde para salvar vidas.",
    "poster": "/5QcTso23aDaPXnmnotJXT1wXo2I.jpg",
    "trailer": "VXNlCOtVDnE",
-   "popularidade": 5.3851,
+   "popularidade": 5.2718,
    "plataformas": [
     {
      "id": 350,
@@ -9914,7 +10104,7 @@
    "sinopse": "Um arquiteto aceita construir um bunker de sobrevivência para um bilionário da tecnologia, uma decisão controversa que gera uma crise profunda no casamento de 17 anos com sua esposa.",
    "poster": "/gPo96q7vKzoCiZlLH4T78FYStk0.jpg",
    "trailer": "6Z-78xNh2KI",
-   "popularidade": 4.9569,
+   "popularidade": 5.1065,
    "plataformas": [],
    "justwatch": null,
    "duracao": 126,
@@ -9939,7 +10129,7 @@
    "sinopse": "Lizzy Lee é uma jovem coreano-americana que passou a vida inteira seguindo o caminho escolhido por sua família. Tudo muda quando ela conquista uma vaga em uma competição televisionada mundialmente para formar o próximo grande girl group de K-pop. Decidida a correr atrás do sonho que precisa manter em segredo, ela viaja para Seul, na Coreia do Sul. Cercada por artistas extraordinárias de várias partes do mundo, todas disputando apenas quatro vagas cobiçadas, Lizzy terá que superar seus próprios limites, assumir sua verdadeira identidade e provar que tem o que é preciso para estrear e conquistar seu lugar nos palcos globais.",
    "poster": "/9MED2GFhwsMJvYKEc9Wt7aB0S2a.jpg",
    "trailer": "_eco9F8FXK0",
-   "popularidade": 4.0517,
+   "popularidade": 4.5705,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -9994,7 +10184,7 @@
    "sinopse": "",
    "poster": "/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
    "trailer": "mdGrH_f4wJw",
-   "popularidade": 3.6061,
+   "popularidade": 3.367,
    "plataformas": [],
    "justwatch": null,
    "duracao": 102,
@@ -10018,7 +10208,7 @@
    "sinopse": "",
    "poster": "/tkfqRt8bmBbZl2LSzJRxB0LK0QT.jpg",
    "trailer": null,
-   "popularidade": 1.6901,
+   "popularidade": 1.8794,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -10042,11 +10232,35 @@
    "sinopse": "Anos depois de abrir mão de ser a garota de programa mais famosa do Brasil, Raquel vê desmoronar o casamento com o ex-cliente Huldson. Disposta a tudo para recuperar o controle da própria história, ela resgata a poderosa Bruna Surfistinha e vai confrontar os limites entre sua identidade e o desafio de ser uma mulher livre.",
    "poster": "/d6Mq47QP3mzI4PFZ0BIpjqBYpy9.jpg",
    "trailer": null,
-   "popularidade": 0.9656,
+   "popularidade": 1.2325,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
    "classificacao": "16"
+  },
+  {
+   "id": "cinema-1492727",
+   "tmdb": 1492727,
+   "imdb": null,
+   "tipo": "cinema",
+   "titulo": "Amigos em Fuga",
+   "original": null,
+   "data": "2027-02-25",
+   "semana": "2027-w08",
+   "segunda": "2027-02-22",
+   "generos": [
+    "Comédia"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "Jeff e Johnny são dois amigos que compartilham o sonho de ingressar na polícia do Rio de Janeiro. Após sofrerem bullying durante o treinamento devido à sua orientação sexual, eles decidem provar seu valor e conquistar respeito ao solucionar um crime de grande repercussão. Desafiados a desbaratar o perigoso \"Bando da Onça\", a dupla se infiltra na quadrilha, enfrentando fugas atrapalhadas e situações inusitadas. O plano culmina em uma armadilha estratégica preparada para um grande evento de moda, onde os aspirantes a oficiais tentam, finalmente, consolidar suas carreiras.",
+   "poster": "/w4lwP3p9ftuWtnSIZ7NMl05AMmG.jpg",
+   "trailer": null,
+   "popularidade": 0.7018,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": null,
+   "classificacao": null
   },
   {
    "id": "cinema-1387778",
@@ -10068,34 +10282,10 @@
    "sinopse": "",
    "poster": "/5U5eCCWqklThjQZLuAWuNY4kFCc.jpg",
    "trailer": null,
-   "popularidade": 0.7418,
+   "popularidade": 0.6948,
    "plataformas": [],
    "justwatch": null,
    "duracao": 112,
-   "classificacao": null
-  },
-  {
-   "id": "cinema-1492727",
-   "tmdb": 1492727,
-   "imdb": null,
-   "tipo": "cinema",
-   "titulo": "Amigos em Fuga",
-   "original": null,
-   "data": "2027-02-25",
-   "semana": "2027-w08",
-   "segunda": "2027-02-22",
-   "generos": [
-    "Comédia"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "Jeff e Johnny são dois amigos que compartilham o sonho de ingressar na polícia do Rio de Janeiro. Após sofrerem bullying durante o treinamento devido à sua orientação sexual, eles decidem provar seu valor e conquistar respeito ao solucionar um crime de grande repercussão. Desafiados a desbaratar o perigoso \"Bando da Onça\", a dupla se infiltra na quadrilha, enfrentando fugas atrapalhadas e situações inusitadas. O plano culmina em uma armadilha estratégica preparada para um grande evento de moda, onde os aspirantes a oficiais tentam, finalmente, consolidar suas carreiras.",
-   "poster": "/w4lwP3p9ftuWtnSIZ7NMl05AMmG.jpg",
-   "trailer": null,
-   "popularidade": 0.7318,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": null,
    "classificacao": null
   },
   {
@@ -10166,7 +10356,7 @@
    "sinopse": "",
    "poster": "/tWcVlqq310tjlt1fMnssZkP9E7r.jpg",
    "trailer": null,
-   "popularidade": 11.1661,
+   "popularidade": 10.7591,
    "plataformas": [
     {
      "id": null,
@@ -10205,7 +10395,7 @@
    "sinopse": "Ambientada na década de 1950, acompanhe Soldier Boy e Clara Vought sobre um mistério de assassinato durante os primeiros dias de Vought.",
    "poster": "/AiF56UETmvvgkh4jToIvRrQHKen.jpg",
    "trailer": "TAGL8r0Ywic",
-   "popularidade": 8.6002,
+   "popularidade": 7.7424,
    "plataformas": [
     {
      "id": null,
@@ -10268,7 +10458,7 @@
    "sinopse": "",
    "poster": "/xTFj4zxTIz7oRqnqWntpGC5j1kO.jpg",
    "trailer": "A643rogutGM",
-   "popularidade": 3.3083,
+   "popularidade": 3.8766,
    "plataformas": [],
    "justwatch": null,
    "duracao": 130,
@@ -10292,7 +10482,7 @@
    "sinopse": "Em Santos, nos anos 90, Graziela e Chorão vivem um intenso romance marcado por arte, música e rebeldia. Unidos pela paixão e pelo sonho do sucesso, eles enfrentam os desafios da fama, os conflitos internos e as dores do crescimento.",
    "poster": "/eluRWw3ZGeAOsN3ElDDNdJhcKDq.jpg",
    "trailer": null,
-   "popularidade": 0.9888,
+   "popularidade": 0.9283,
    "plataformas": [],
    "justwatch": null,
    "duracao": 113,
@@ -10316,7 +10506,7 @@
    "sinopse": "novo longa estrelado por Maurício Manfrini e Fabiana Karla",
    "poster": null,
    "trailer": null,
-   "popularidade": 0.6928,
+   "popularidade": 0.665,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -10340,7 +10530,7 @@
    "sinopse": "Após serem jurados de morte por um traficante, os golpistas Perereca e Moqueca fogem para bem longe, indo parar em uma pequena cidade do interior chamada Xantózinho do Sul. Por coincidência, o novo padre da paróquia local está chegando também e Perereca resolve assumir sua identidade de olho nas doações para a igreja.",
    "poster": "/xFhXB2JPIf0OVGNZWEI6SwqXis9.jpg",
    "trailer": null,
-   "popularidade": 0.4911,
+   "popularidade": 0.5289,
    "plataformas": [],
    "justwatch": null,
    "duracao": 109,
@@ -10392,6 +10582,31 @@
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
+   "classificacao": null
+  },
+  {
+   "id": "cinema-1125822",
+   "tmdb": 1125822,
+   "imdb": "tt27725750",
+   "tipo": "cinema",
+   "titulo": "Amor Fora do Mapa",
+   "original": "Eternal Return",
+   "data": "2027-03-11",
+   "semana": "2027-w10",
+   "segunda": "2027-03-08",
+   "generos": [
+    "Romance",
+    "Fantasia"
+   ],
+   "nota": 7,
+   "votos": 1,
+   "sinopse": "Siga Cass. Ela atingiu um ponto pessoal de invulnerabilidade emocional, até conhecer Virgil. Junto com seu parceiro Malcolm, eles tentarão viajar no tempo para despertar o amor em Cass.",
+   "poster": "/2uifxB5QsZoxgy1keRHTXJh1rwt.jpg",
+   "trailer": "2iIBYPng3uI",
+   "popularidade": 2.704,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 115,
    "classificacao": null
   },
   {
@@ -10449,7 +10664,7 @@
    "sinopse": "Sonic, acompanhado por uma nova heroína chamada Amy, enfrenta um novo inimigo tecnológico conhecido como Metal Sonic.",
    "poster": "/sWdxmQYKCyMNLoyidU3qvKQb7YV.jpg",
    "trailer": "lbnbHkpQRPw",
-   "popularidade": 46.746,
+   "popularidade": 40.0316,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -10498,7 +10713,7 @@
    "sinopse": "A história de vida de Jessé Gomes da Silva Filho, hoje conhecido como Zeca Pagodinho, desde a origem humilde nos subúrbios do Rio de Janeiro até a consagração como um dos maiores nomes da música brasileira.",
    "poster": null,
    "trailer": null,
-   "popularidade": 1.1605,
+   "popularidade": 0.9629,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -10544,7 +10759,7 @@
    "sinopse": "Após a morte de sua irmã, um jovem recluso afasta-se até mesmo de seu melhor amigo, que carrega secretamente a verdade. Em meio a omissão, luto e culpa, figuras misteriosas manipulam tal momento de fragilidade para colocar essa grande amizade à prova.",
    "poster": "/mvupIyTd7H6YV7PKKeKVQWtQ8qi.jpg",
    "trailer": null,
-   "popularidade": 0.0407,
+   "popularidade": 0.059,
    "plataformas": [],
    "justwatch": null,
    "duracao": 23,
@@ -10570,7 +10785,7 @@
    "sinopse": "Um grupo de excluídos, criminosos e desajustados acaba salvando o continente quando uma relíquia arcana capaz de remodelar a realidade cai nas mãos erradas.",
    "poster": "/qJTZanXDiJKABLNGRM9LmSg8YT7.jpg",
    "trailer": "Ri2wNyvSpiY",
-   "popularidade": 12.9573,
+   "popularidade": 11.3561,
    "plataformas": [
     {
      "id": 119,
@@ -10605,7 +10820,7 @@
    "sinopse": "",
    "poster": "/te3tfcwTadbDU3sCo72fBbOgbtH.jpg",
    "trailer": "7-H5jiGZeTM",
-   "popularidade": 23.0808,
+   "popularidade": 21.2251,
    "plataformas": [],
    "justwatch": null,
    "duracao": 113,
@@ -10656,7 +10871,7 @@
    "sinopse": "",
    "poster": "/wo6gbvAxX3wbrHwmQwB48uZMveO.jpg",
    "trailer": null,
-   "popularidade": 11.7937,
+   "popularidade": 10.6402,
    "plataformas": [
     {
      "id": 119,
@@ -10718,7 +10933,7 @@
    "sinopse": "",
    "poster": null,
    "trailer": null,
-   "popularidade": 4.8124,
+   "popularidade": 4.3818,
    "plataformas": [
     {
      "id": null,
@@ -10803,7 +11018,7 @@
    "sinopse": "EM BREVE DISPONÍVEL NO YOUTUBE  Um grupo de jovens vai para uma trilha de sua cidade que se diz amaldiçoada para provar que tudo isso é um mito, mas o que eles encontram os surpreende mais.",
    "poster": "/d1XvdD1SylDbgXovDJZVGuN9S1I.jpg",
    "trailer": null,
-   "popularidade": 0.0647,
+   "popularidade": 0.0726,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -10828,7 +11043,7 @@
    "sinopse": "A chegada de Suzane Von Richthofen abala a ordem em Tremembé e inicia uma disputa com Elize Matsunaga, enquanto Jatobá, Nardoni, Roger, Daniel e Cristian Cravinhos, entre outros criminosos, desafiam o sistema, em meio a conflitos internos e externos.",
    "poster": "/eVqBFACBpovk0sEtjx3HEb3jOYS.jpg",
    "trailer": null,
-   "popularidade": 4.5791,
+   "popularidade": 4.8163,
    "plataformas": [
     {
      "id": 119,
@@ -10861,7 +11076,7 @@
    "sinopse": "Entre no universo do noticiário da manhã na TV. Estrelando Reese Witherspoon, Jennifer Aniston e Steve Carell, este drama autêntico mostra os bastidores da TV sob a perspectiva de quem ajuda a América a acordar.",
    "poster": "/y9x2R87yt2U616736NJrP0d56dt.jpg",
    "trailer": "iJjp5p51Cow",
-   "popularidade": 45.2594,
+   "popularidade": 41.2868,
    "plataformas": [
     {
      "id": 350,
@@ -10894,7 +11109,7 @@
    "sinopse": "Quando o pedido desesperado de uma antiga paixão o leva a cruzar o mundo em busca de seu antigo mentor — e pai dela, Dalton acaba envolvido em um torneio clandestino e mortal, no qual a única regra é sobreviver.",
    "poster": "/29GtsuyFmG08ICTilxQcilJciyE.jpg",
    "trailer": null,
-   "popularidade": 6.2312,
+   "popularidade": 4.9652,
    "plataformas": [
     {
      "id": null,
@@ -10926,7 +11141,7 @@
    "sinopse": "Ao romper um pacto de sangue, Íris sente as consequências dessa decisão no próprio corpo e percebe que certos vínculos não desaparecem com o fim de um relacionamento.",
    "poster": "/qRGUQshoVMUsDxGfoulXHH0HQpe.jpg",
    "trailer": null,
-   "popularidade": 0.2145,
+   "popularidade": 0.1916,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -10999,7 +11214,7 @@
    "sinopse": "Genésio, um ator fracassado que vagueia pelo Piauí com seu monólogo da Paixão de Cristo, esbarra em uma pequena vila que espera o retorno do filho de Deus e se aproveita da fé alheia, se passando por Jesus.",
    "poster": "/1S48pzxQ2SD6JRhbkOFMhXCZtBo.jpg",
    "trailer": null,
-   "popularidade": 0.5965,
+   "popularidade": 0.6684,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -11023,7 +11238,7 @@
    "sinopse": "Um garoto de oito anos, diagnosticado com câncer, escreve cartas para Deus como forma de compartilhar suas preces e esperanças. Quando assume a rota do bairro, um novo carteiro herda as cartas que o antigo funcionário vinha acumulando e, tocado pelas palavras do menino, decide intervir, iniciando uma jornada que transforma a vida de todos ao seu redor.",
    "poster": "/b0E7c5oqnZX5IhgKxjYPOrgHT2n.jpg",
    "trailer": null,
-   "popularidade": 0.3889,
+   "popularidade": 0.4412,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -11048,8 +11263,8 @@
    "votos": 0,
    "sinopse": "",
    "poster": "/qmVseldcsVO6ibt3pbJ47e2F5BH.jpg",
-   "trailer": "gDJ-ini7fF0",
-   "popularidade": 8.138,
+   "trailer": "rUDxKRL2MPU",
+   "popularidade": 8.8646,
    "plataformas": [
     {
      "id": null,
@@ -11108,7 +11323,7 @@
    "sinopse": "",
    "poster": "/mWv4HUYAUkjLAPnmkiyoCU2cx0Q.jpg",
    "trailer": "UdLKENyhjKM",
-   "popularidade": 2.8437,
+   "popularidade": 3.2363,
    "plataformas": [],
    "justwatch": null,
    "duracao": 88,
@@ -11133,7 +11348,7 @@
    "sinopse": "MC Sabrina, jovem funkeira, é conhecida por agitar bailes nas favelas cariocas. Seu talento está no sangue: ela é filha da MC Priscila, uma funkeira pioneira que não soube administrar seu sucesso e perdeu tudo. Morando juntas no Morro dos Prazeres, mãe e filha tem uma relação conflituosa, que fica ainda mais complicada quando Sabrina desperta a atenção de Alberto, um produtor musical de sucesso. Ele promete transformá-la numa estrela, mas para isso Sabrina terá que mudar de imagem, abandonando suas raízes.",
    "poster": "/203s85Wlw0WloJJ1Pc6pWSGsRkB.jpg",
    "trailer": null,
-   "popularidade": 0.9528,
+   "popularidade": 1.0008,
    "plataformas": [],
    "justwatch": null,
    "duracao": 107,
@@ -11157,7 +11372,31 @@
    "sinopse": "",
    "poster": null,
    "trailer": null,
-   "popularidade": 0.9005,
+   "popularidade": 0.9123,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": null,
+   "classificacao": null
+  },
+  {
+   "id": "cinema-1361883",
+   "tmdb": 1361883,
+   "imdb": null,
+   "tipo": "cinema",
+   "titulo": "Estranho Amor",
+   "original": null,
+   "data": "2027-04-08",
+   "semana": "2027-w14",
+   "segunda": "2027-04-05",
+   "generos": [
+    "Drama"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "Vânia é uma jovem do interior que se apaixona por Paulo, um homem aparentemente perfeito e bastante admirado. Os dois se casam e Paulo revela-se um abusador cruel na intimidade, agredindo a esposa com frequência. Depois do trauma, ela entra na faculdade de Direito e decide se tornar delegada para combater casos parecidos e proteger mulheres presas em ciclos de violência.",
+   "poster": null,
+   "trailer": null,
+   "popularidade": 0.8756,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -11188,30 +11427,6 @@
    "classificacao": null
   },
   {
-   "id": "cinema-1361883",
-   "tmdb": 1361883,
-   "imdb": null,
-   "tipo": "cinema",
-   "titulo": "Estranho Amor",
-   "original": null,
-   "data": "2027-04-08",
-   "semana": "2027-w14",
-   "segunda": "2027-04-05",
-   "generos": [
-    "Drama"
-   ],
-   "nota": null,
-   "votos": 0,
-   "sinopse": "Vânia é uma jovem do interior que se apaixona por Paulo, um homem aparentemente perfeito e bastante admirado. Os dois se casam e Paulo revela-se um abusador cruel na intimidade, agredindo a esposa com frequência. Depois do trauma, ela entra na faculdade de Direito e decide se tornar delegada para combater casos parecidos e proteger mulheres presas em ciclos de violência.",
-   "poster": null,
-   "trailer": null,
-   "popularidade": 0.8087,
-   "plataformas": [],
-   "justwatch": null,
-   "duracao": null,
-   "classificacao": null
-  },
-  {
    "id": "serie-291368",
    "tmdb": 291368,
    "imdb": "tt23099476",
@@ -11229,7 +11444,7 @@
    "sinopse": "Mágica. Dinheiro. Tigres enormes. Siegfried e Roy são artistas mundialmente famosos que levam ilusões ao extremo, tanto em suas vidas pessoais quanto em seus espetáculos em Las Vegas até que uma noite fatídica deflagra um mistério trágico.",
    "poster": "/pQ2ZCQOhhssfmKb3MbZg0xJlJEW.jpg",
    "trailer": null,
-   "popularidade": 2.686,
+   "popularidade": 2.6175,
    "plataformas": [
     {
      "id": null,
@@ -11264,7 +11479,7 @@
    "sinopse": "",
    "poster": "/4mNVblPF1tTRok3PINiQnZW7RMl.jpg",
    "trailer": null,
-   "popularidade": 1.3666,
+   "popularidade": 1.4225,
    "plataformas": [],
    "justwatch": null,
    "duracao": 88,
@@ -11289,7 +11504,7 @@
    "sinopse": "Um oncologista da rede pública que enfrenta um drama pessoal ao lidar com o câncer dentro da própria família, ao mesmo tempo em que atua em um cenário marcado pelos desafios que antecederam a consolidação do SUS.",
    "poster": null,
    "trailer": null,
-   "popularidade": 0.2713,
+   "popularidade": 0.2945,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -11316,7 +11531,7 @@
    "sinopse": "Drac e Mavis tiraram umas férias da Transilvânia e montaram um resort novo para humanos e monstros, em pleno deserto da Califórnia. Vampiros e muito sol… o que poderia dar errado!?",
    "poster": "/tsTRKaAVSuPuNs8HPniSOIh62Sc.jpg",
    "trailer": null,
-   "popularidade": 1.3541,
+   "popularidade": 0.9924,
    "plataformas": [
     {
      "id": null,
@@ -11352,7 +11567,7 @@
    "sinopse": "",
    "poster": "/hpL58seyWxFiqYEA3zAN7CBJ37q.jpg",
    "trailer": "ykEF7XkoZUY",
-   "popularidade": 10.8821,
+   "popularidade": 9.5981,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -11376,7 +11591,7 @@
    "sinopse": "Acompanhe um dia na vida de duas mulheres em busca de si mesmas: Julia, uma escritora que se prepara para oferecer uma elaborada Festa de 4 de Julho; e Taylor, uma jovem mãe de três filhos que luta para manter o equilíbrio.",
    "poster": "/xFFnbhUIddss60t9LQuouqdMcuU.jpg",
    "trailer": null,
-   "popularidade": 1.0277,
+   "popularidade": 0.9499,
    "plataformas": [],
    "justwatch": null,
    "duracao": 99,
@@ -11400,7 +11615,7 @@
    "sinopse": "Geni é prostituta em uma cidade ribeirinha, localizada no coração da Floresta Amazônica. Amada pelos desvalidos e odiada pela sociedade, ela vê a região sendo invadida pelas tropas de um tirano, conhecido como Comandante, que chega em um imponente zepelim. Ele obriga todos a fugirem rio adentro, mas quando conhece Geni ela percebe que talvez haja uma chance de virar o jogo.",
    "poster": null,
    "trailer": null,
-   "popularidade": 0.4721,
+   "popularidade": 0.4374,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -11424,7 +11639,7 @@
    "sinopse": "Hannah Wells dá aulas ao capitão do hóquei, Garrett Graham, em troca de dicas para conquistar o paquera. O acordo vira uma conexão quando eles encaram o passado. Os amigos Logan, Dean, Tucker e Allie vivem a vida universitária e o amor.",
    "poster": "/iQ1WbmoC08ql4qRZkfUD2LlzNOL.jpg",
    "trailer": "wAozjf2frxw",
-   "popularidade": 37.4974,
+   "popularidade": 37.2558,
    "plataformas": [
     {
      "id": 119,
@@ -11438,6 +11653,31 @@
    "canais": [
     "Prime Video"
    ]
+  },
+  {
+   "id": "cinema-1559269",
+   "tmdb": 1559269,
+   "imdb": "tt38629979",
+   "tipo": "cinema",
+   "titulo": "Everybody Wants to Fuck Me",
+   "original": "Everybody Wants to F*** Me",
+   "data": "2027-04-29",
+   "semana": "2027-w17",
+   "segunda": "2027-04-26",
+   "generos": [
+    "Comédia",
+    "Thriller"
+   ],
+   "nota": null,
+   "votos": 0,
+   "sinopse": "",
+   "poster": "/drBcCBZv8oYaqlKoFMoAKg17KVq.jpg",
+   "trailer": null,
+   "popularidade": 2.0843,
+   "plataformas": [],
+   "justwatch": null,
+   "duracao": 97,
+   "classificacao": null
   },
   {
    "id": "cinema-1436369",
@@ -11483,7 +11723,7 @@
    "sinopse": "",
    "poster": "/yxHZQFdZghldjvmYZKIrKf7zy1D.jpg",
    "trailer": "4nqSLB4iz8w",
-   "popularidade": 3.2486,
+   "popularidade": 2.8706,
    "plataformas": [
     {
      "id": null,
@@ -11517,7 +11757,7 @@
    "sinopse": "",
    "poster": "/obcEXMMrwSRIloR77egWSwOjZM2.jpg",
    "trailer": null,
-   "popularidade": 4.712,
+   "popularidade": 4.5873,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -11541,7 +11781,7 @@
    "sinopse": "",
    "poster": "/ii1EjWJOKUEcAopweLudZe2q0vk.jpg",
    "trailer": null,
-   "popularidade": 3.5914,
+   "popularidade": 3.2733,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -11566,7 +11806,7 @@
    "sinopse": "Dois vigaristas que operam um falso negócio de investigação paranormal são arrastados para um pesadelo aterrorizante após encontrarem uma entidade maligna real.",
    "poster": "/xOIlWYYR3lOJWuMTjAU5U1MDlpS.jpg",
    "trailer": null,
-   "popularidade": 3.1509,
+   "popularidade": 3.0636,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -11591,7 +11831,7 @@
    "sinopse": "",
    "poster": "/nKfekSQAlXd11EDJGrC8yDNS80P.jpg",
    "trailer": null,
-   "popularidade": 1.3521,
+   "popularidade": 1.3057,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -11641,7 +11881,7 @@
    "sinopse": "",
    "poster": "/qv5bf7IXmVHpGE0TpYKA8tD2NFi.jpg",
    "trailer": null,
-   "popularidade": 2.141,
+   "popularidade": 2.0431,
    "plataformas": [],
    "justwatch": null,
    "duracao": 109,
@@ -11665,7 +11905,7 @@
    "sinopse": "Cinebiografia de Guido Schaffer, um jovem surfista carioca que abandonou a carreira de médico e o noivado para se dedicar ao seminário. Às vésperas de receber a ordenação, no entanto, Guido morreu afogado na praia do Recreio.",
    "poster": null,
    "trailer": null,
-   "popularidade": 0.8865,
+   "popularidade": 0.8056,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -11689,7 +11929,7 @@
    "sinopse": "Ao descobrir uma gravidez inesperada, Anne precisa lidar com as expectativas dos pais.",
    "poster": null,
    "trailer": null,
-   "popularidade": 0.4588,
+   "popularidade": 0.4209,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -11712,7 +11952,7 @@
     "Família"
    ],
    "nota": 8.8,
-   "votos": 224,
+   "votos": 225,
    "sinopse": "Após um cataclismo global, uma jovem descobre ser o novo Avatar - agora rotulada como a Destruidora, não uma salvadora. Caçada por humanos e espíritos, ela e sua gêmea há muito perdida precisam descobrir suas origens e salvar a humanidade do colapso.",
    "poster": "/l8qbsNAr1CZK2tZ60l5lrJdT5mW.jpg",
    "trailer": "nhdh962_ee0",
@@ -11755,7 +11995,7 @@
    "sinopse": "",
    "poster": "/gl5ROXpHwYozJbsD6z4e1E4jBWn.jpg",
    "trailer": null,
-   "popularidade": 2.528,
+   "popularidade": 2.4617,
    "plataformas": [
     {
      "id": 1860,
@@ -11815,7 +12055,7 @@
    "sinopse": "O músico de blues Al Cook vive em um apartamento repleto de memórias. Lá fora, o mundo segue em frente sem ele. Mas quando sua casa é destinada à demolição, das ruínas de sua existência, um sonho há muito esquecido ressurge repentinamente.",
    "poster": "/dm8HprLOd4uKCuik8gpXhpc8LwB.jpg",
    "trailer": "-M4x9qXC71k",
-   "popularidade": 1.7684,
+   "popularidade": 1.7709,
    "plataformas": [],
    "justwatch": null,
    "duracao": 86,
@@ -11843,7 +12083,7 @@
    "sinopse": "",
    "poster": "/2unM0Z2AeTJGCQg11MB0PkvkrwE.jpg",
    "trailer": null,
-   "popularidade": 0.2755,
+   "popularidade": 0.3438,
    "plataformas": [],
    "justwatch": null,
    "duracao": 83,
@@ -11867,7 +12107,7 @@
    "sinopse": "Madalena é uma jovem se formando na faculdade e decide retornar para sua antiga cidade e ver velhos amigos. O que poderia dar de errado?",
    "poster": "/zuMOBTmbwPxC9cx512cNOchj2Wx.jpg",
    "trailer": null,
-   "popularidade": 0.8285,
+   "popularidade": 0.6539,
    "plataformas": [],
    "justwatch": null,
    "duracao": 7,
@@ -11893,7 +12133,7 @@
    "sinopse": "Prequel de Rambo: Programado para matar, focado no ingresso de Rambo no exército e em suas experiências na Guerra do Vietnã.",
    "poster": "/nNgeEw5b9cc1UFTEyLhlAQT3UG9.jpg",
    "trailer": null,
-   "popularidade": 1.6599,
+   "popularidade": 1.5988,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -11920,7 +12160,7 @@
    "sinopse": "Dois anos depois de Soluço, Banguela, Astrid e seus amigos unirem vikings e dragões, a harmonia reina na ilha de Berk. O chefe Stoico, o Imenso, começa agora a preparar Soluço para liderar, mesmo que o próprio Soluço não esteja muito seguro desse plano. Ele preferiria muito mais viajar pelo mundo com Banguela, ajudando a resolver conflitos entre humanos e dragões além de Berk, e esse objetivo o levará a uma descoberta que mudará sua vida.",
    "poster": "/5yQbBX2mZTHAl3WqvOkcpSACDHM.jpg",
    "trailer": "M34P44nuRRc",
-   "popularidade": 15.9146,
+   "popularidade": 16.1932,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -11945,7 +12185,7 @@
    "sinopse": "",
    "poster": "/g1VFBWfNGbOOwRUgzL1f2Ix4nKA.jpg",
    "trailer": null,
-   "popularidade": 1.7161,
+   "popularidade": 1.6356,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -11972,7 +12212,7 @@
    "sinopse": "Perseguido pela Sociedade Aranha de Miguel O'Hara e traído por seus amigos, Miles se vê nos cantos mais sombrios do Aranhaverso, em busca de um caminho de volta para casa. Sabendo que sua família não apenas foi desestruturada, mas também colocada em perigo por causa de sua missão, Miles precisa correr contra o tempo e viajar pelos lugares mais selvagens do espaço e do tempo para lutar por tudo aquilo que mais ama e reunir novamente as pessoas que são mais importantes para ele.",
    "poster": "/y4q9nknOlOd9e9rgf0tSKCi7rvl.jpg",
    "trailer": "oKQZYx3It_k",
-   "popularidade": 26.2096,
+   "popularidade": 22.0933,
    "plataformas": [],
    "justwatch": null,
    "duracao": null,
@@ -11996,7 +12236,7 @@
    "sinopse": "Um jovem apenas viciado em sexo, vê uma grande oportunidade de tornar-se um crítico de cinema.",
    "poster": null,
    "trailer": null,
-   "popularidade": 0.026,
+   "popularidade": 0.0091,
    "plataformas": [],
    "justwatch": null,
    "duracao": 90,
